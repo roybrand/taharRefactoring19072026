@@ -1,0 +1,123 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35506.116
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "TaharWeb", "TaharWeb\", "{03A8F7E1-3E87-439A-B65A-47E6CFFA53B1}"
+	ProjectSection(WebsiteProperties) = preProject
+		SccProjectName = "SAK"
+		SccAuxPath = "SAK"
+		SccLocalPath = "SAK"
+		SccProvider = "SAK"
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		ProjectReferences = "{EEE10A46-3284-42E0-B01A-9B361BD03F65}|BLLibrary.dll;{5554DE75-D540-442D-86E4-C16721CEAAA4}|DALLibrary.dll;{032150d5-f95b-4ce2-a378-0b565e65a750}|ADClalit.dll;{714b030e-d662-4082-b60b-aff568c6c400}|Tahar.Utilities.LoginManagment.dll;{43e3a414-bfc6-4083-8029-d989f6421097}|HandShakeLib_net48.dll;"
+		Debug.AspNetCompiler.VirtualPath = "/TaharWeb"
+		Debug.AspNetCompiler.PhysicalPath = "TaharWeb\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\TaharWeb\"
+		Debug.AspNetCompiler.Updateable = "false"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/TaharWeb"
+		Release.AspNetCompiler.PhysicalPath = "TaharWeb\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\TaharWeb\"
+		Release.AspNetCompiler.Updateable = "false"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "5012"
+		VWDDynamicPort = "true"
+		SlnRelativePath = "TaharWeb\"
+		DefaultWebSiteLanguage = "Visual C#"
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DALLibrary", "DALLibrary\DALLibrary.csproj", "{5554DE75-D540-442D-86E4-C16721CEAAA4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BLLibrary", "BLLibrary\BLLibrary.csproj", "{EEE10A46-3284-42E0-B01A-9B361BD03F65}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BL_MergePDFFilesForOrders", "BL_MergePDFFilesForOrders\BL_MergePDFFilesForOrders.csproj", "{82DB53C7-7BD6-4AC8-9C39-1A615FDAB858}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ADClalit", "ADClalit\ADClalit.csproj", "{032150D5-F95B-4CE2-A378-0B565E65A750}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tahar.Utilities", "Tahar.Utilities", "{CAAA3B32-C275-49F8-BD2D-5953E68A86AD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tahar.Utilities.LoginManagment", "Tahar.Utilities.LoginManagment\Tahar.Utilities.LoginManagment.csproj", "{714B030E-D662-4082-B60B-AFF568C6C400}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HandShakeLib_net48", "HandShakeLib\HandShakeLib_net48\HandShakeLib_net48.csproj", "{43E3A414-BFC6-4083-8029-D989F6421097}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{03A8F7E1-3E87-439A-B65A-47E6CFFA53B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03A8F7E1-3E87-439A-B65A-47E6CFFA53B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03A8F7E1-3E87-439A-B65A-47E6CFFA53B1}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{03A8F7E1-3E87-439A-B65A-47E6CFFA53B1}.Debug|x86.Build.0 = Debug|Any CPU
+		{03A8F7E1-3E87-439A-B65A-47E6CFFA53B1}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{03A8F7E1-3E87-439A-B65A-47E6CFFA53B1}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{03A8F7E1-3E87-439A-B65A-47E6CFFA53B1}.Release|x86.ActiveCfg = Debug|Any CPU
+		{03A8F7E1-3E87-439A-B65A-47E6CFFA53B1}.Release|x86.Build.0 = Debug|Any CPU
+		{5554DE75-D540-442D-86E4-C16721CEAAA4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5554DE75-D540-442D-86E4-C16721CEAAA4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5554DE75-D540-442D-86E4-C16721CEAAA4}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{5554DE75-D540-442D-86E4-C16721CEAAA4}.Debug|x86.Build.0 = Debug|Any CPU
+		{5554DE75-D540-442D-86E4-C16721CEAAA4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5554DE75-D540-442D-86E4-C16721CEAAA4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5554DE75-D540-442D-86E4-C16721CEAAA4}.Release|x86.ActiveCfg = Release|Any CPU
+		{5554DE75-D540-442D-86E4-C16721CEAAA4}.Release|x86.Build.0 = Release|Any CPU
+		{EEE10A46-3284-42E0-B01A-9B361BD03F65}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EEE10A46-3284-42E0-B01A-9B361BD03F65}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EEE10A46-3284-42E0-B01A-9B361BD03F65}.Debug|x86.ActiveCfg = Debug|x86
+		{EEE10A46-3284-42E0-B01A-9B361BD03F65}.Debug|x86.Build.0 = Debug|x86
+		{EEE10A46-3284-42E0-B01A-9B361BD03F65}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EEE10A46-3284-42E0-B01A-9B361BD03F65}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EEE10A46-3284-42E0-B01A-9B361BD03F65}.Release|x86.ActiveCfg = Release|x86
+		{EEE10A46-3284-42E0-B01A-9B361BD03F65}.Release|x86.Build.0 = Release|x86
+		{82DB53C7-7BD6-4AC8-9C39-1A615FDAB858}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{82DB53C7-7BD6-4AC8-9C39-1A615FDAB858}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{82DB53C7-7BD6-4AC8-9C39-1A615FDAB858}.Debug|x86.ActiveCfg = Debug|x86
+		{82DB53C7-7BD6-4AC8-9C39-1A615FDAB858}.Debug|x86.Build.0 = Debug|x86
+		{82DB53C7-7BD6-4AC8-9C39-1A615FDAB858}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{82DB53C7-7BD6-4AC8-9C39-1A615FDAB858}.Release|Any CPU.Build.0 = Release|Any CPU
+		{82DB53C7-7BD6-4AC8-9C39-1A615FDAB858}.Release|x86.ActiveCfg = Release|x86
+		{82DB53C7-7BD6-4AC8-9C39-1A615FDAB858}.Release|x86.Build.0 = Release|x86
+		{032150D5-F95B-4CE2-A378-0B565E65A750}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{032150D5-F95B-4CE2-A378-0B565E65A750}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{032150D5-F95B-4CE2-A378-0B565E65A750}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{032150D5-F95B-4CE2-A378-0B565E65A750}.Debug|x86.Build.0 = Debug|Any CPU
+		{032150D5-F95B-4CE2-A378-0B565E65A750}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{032150D5-F95B-4CE2-A378-0B565E65A750}.Release|Any CPU.Build.0 = Release|Any CPU
+		{032150D5-F95B-4CE2-A378-0B565E65A750}.Release|x86.ActiveCfg = Release|Any CPU
+		{032150D5-F95B-4CE2-A378-0B565E65A750}.Release|x86.Build.0 = Release|Any CPU
+		{714B030E-D662-4082-B60B-AFF568C6C400}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{714B030E-D662-4082-B60B-AFF568C6C400}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{714B030E-D662-4082-B60B-AFF568C6C400}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{714B030E-D662-4082-B60B-AFF568C6C400}.Debug|x86.Build.0 = Debug|Any CPU
+		{714B030E-D662-4082-B60B-AFF568C6C400}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{714B030E-D662-4082-B60B-AFF568C6C400}.Release|Any CPU.Build.0 = Release|Any CPU
+		{714B030E-D662-4082-B60B-AFF568C6C400}.Release|x86.ActiveCfg = Release|Any CPU
+		{714B030E-D662-4082-B60B-AFF568C6C400}.Release|x86.Build.0 = Release|Any CPU
+		{43E3A414-BFC6-4083-8029-D989F6421097}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43E3A414-BFC6-4083-8029-D989F6421097}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43E3A414-BFC6-4083-8029-D989F6421097}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{43E3A414-BFC6-4083-8029-D989F6421097}.Debug|x86.Build.0 = Debug|Any CPU
+		{43E3A414-BFC6-4083-8029-D989F6421097}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43E3A414-BFC6-4083-8029-D989F6421097}.Release|Any CPU.Build.0 = Release|Any CPU
+		{43E3A414-BFC6-4083-8029-D989F6421097}.Release|x86.ActiveCfg = Release|Any CPU
+		{43E3A414-BFC6-4083-8029-D989F6421097}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{714B030E-D662-4082-B60B-AFF568C6C400} = {CAAA3B32-C275-49F8-BD2D-5953E68A86AD}
+		{43E3A414-BFC6-4083-8029-D989F6421097} = {CAAA3B32-C275-49F8-BD2D-5953E68A86AD}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7DCF3EC3-2157-4805-B440-9CABB0C7F089}
+	EndGlobalSection
+EndGlobal

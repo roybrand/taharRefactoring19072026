@@ -1,0 +1,845 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{5554DE75-D540-442D-86E4-C16721CEAAA4}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>DALLibrary</RootNamespace>
+    <AssemblyName>DALLibrary</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <UpgradeBackupLocation />
+    <PublishUrl>http://localhost/DALLibrary/</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Web</InstallFrom>
+    <UpdateEnabled>true</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>true</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <TargetFrameworkProfile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <Prefer32Bit>false</Prefer32Bit>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=6.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.6.0.0\lib\net461\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Data.OracleClient" />
+    <Reference Include="System.Memory, Version=4.0.1.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.4\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encodings.Web, Version=6.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encodings.Web.6.0.0\lib\net461\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=6.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Json.6.0.0\lib\net461\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DataSets\dsAccidents.cs">
+      <DependentUpon>dsAccidents.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsAccidents.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsAccidents.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsBLOrdersForSearch.cs">
+      <DependentUpon>dsBLOrdersForSearch.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsBLOrdersForSearch.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsBLOrdersForSearch.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsBugSystem_Tasks.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsBugSystem_Tasks.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsClinicsSeferNet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsClinicsSeferNet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsDemographyData.cs">
+      <DependentUpon>dsDemographyData.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsDemographyData.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsDemographyData.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsDTMPayments.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsDTMPayments.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsFDClaims.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsFDClaims.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsFDSearchParamas.cs">
+      <DependentUpon>dsFDSearchParamas.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsFDSearchParamas.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsFDSearchParamas.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsHospitalVisits.cs">
+      <DependentUpon>dsHospitalVisits.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsHospitalVisits.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsHospitalVisits.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsPatientClinics.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsPatientClinics.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsPatientClinicsCommunity.cs">
+      <DependentUpon>dsPatientClinicsCommunity.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsPatientClinicsCommunity.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsPatientClinicsCommunity.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsPatientRentgenInstitutes.cs">
+      <DependentUpon>dsPatientRentgenInstitutes.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsPatientRentgenInstitutes.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsPatientRentgenInstitutes.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsPhysioTherapy.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsPhysioTherapy.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsRequestAdditionalTarifs.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsRequestAdditionalTarifs.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsRequestAddress4Answers.cs">
+      <DependentUpon>dsRequestAddress4Answers.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsRequestAddress4Answers.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsRequestAddress4Answers.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsRequests.cs">
+      <DependentUpon>dsRequests.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsRequests.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsRequests.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsRequestsForSearch.cs">
+      <DependentUpon>dsRequestsForSearch.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsRequestsForSearch.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsRequestsForSearch.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsRequestShippingTarifs.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsRequestShippingTarifs.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsRequestsTransferTo.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsRequestsTransferTo.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsRequirementAdditionalTarifs.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsRequirementAdditionalTarifs.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsRequirementForSearch.cs">
+      <DependentUpon>dsRequirementForSearch.xsd</DependentUpon>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="DataSets\dsRequirementForSearch.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsRequirementForSearch.xsd</DependentUpon>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="DataSets\dsRequirementForSearchOld.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsRequirementForSearchOld.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsRequirements.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsRequirements.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsRequirementsPayments.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsRequirementsPayments.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsRequirementSteps.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsRequirementSteps.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsTbl_Requesters.cs">
+      <DependentUpon>dsTbl_Requesters.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsTbl_Requesters.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsTbl_Requesters.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsTbl_RequestersAdditionalAddresses.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsTbl_RequestersAdditionalAddresses.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsTbl_RequestersForSearch.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsTbl_RequestersForSearch.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsTbl_RequestersSub.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsTbl_RequestersSub.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsTbl_StatusRequirementInner.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsTbl_StatusRequirementInner.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsTbl_SugLettersRequestHistory.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsTbl_SugLettersRequestHistory.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsTbl_SugTaarif.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsTbl_SugTaarif.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsTbl_Taarifim.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsTbl_Taarifim.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsTbl_Users.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsTbl_Users.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSets\dsTiudRafuiPages.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsTiudRafuiPages.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DBConnectStatic.cs" />
+    <Compile Include="DBConnect.cs" />
+    <Compile Include="DBOracleConnect.cs" />
+    <Compile Include="dlBLOrdersManage.cs" />
+    <Compile Include="dlFDClaimsManage.cs" />
+    <Compile Include="dlOTProcess.cs" />
+    <Compile Include="dlRequestsDBML.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dlRequestsDBML.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="dlRequirementsDBML.cs">
+      <DependentUpon>dlRequirementsDBML.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="dlRequirementsDBML.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dlRequirementsDBML.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="dlBugSystem.cs" />
+    <Compile Include="dlMSMQ.cs" />
+    <Compile Include="dlPDFFiles.cs" />
+    <Compile Include="dlRequests.cs" />
+    <Compile Include="dlRequirements.cs" />
+    <Compile Include="dlRequirementsOld.cs" />
+    <Compile Include="dlRiskAnalisys.cs" />
+    <Compile Include="dlSecurity.cs" />
+    <Compile Include="dlStatisticReports.cs" />
+    <Compile Include="dlSysTableFiles.cs" />
+    <Compile Include="dlSysTablesForms.cs" />
+    <Compile Include="dlSysTablesGeneral.cs" />
+    <Compile Include="dlSysTablesGeneralDBML.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dlSysTablesGeneralDBML.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="dlSysTablesRequests.cs" />
+    <Compile Include="dlSysTablesRequirements.cs" />
+    <Compile Include="LogUtility.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="Settings.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="DataSets\dsAccidents.xsc">
+      <DependentUpon>dsAccidents.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsAccidents.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsAccidents.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsAccidents.xss">
+      <DependentUpon>dsAccidents.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsBLOrdersForSearch.xsc">
+      <DependentUpon>dsBLOrdersForSearch.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsBLOrdersForSearch.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsBLOrdersForSearch.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsBLOrdersForSearch.xss">
+      <DependentUpon>dsBLOrdersForSearch.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsBugSystem_Tasks.xsc">
+      <DependentUpon>dsBugSystem_Tasks.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsBugSystem_Tasks.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsBugSystem_Tasks.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsBugSystem_Tasks.xss">
+      <DependentUpon>dsBugSystem_Tasks.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsClinicsSeferNet.xsc">
+      <DependentUpon>dsClinicsSeferNet.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsClinicsSeferNet.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsClinicsSeferNet.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsClinicsSeferNet.xss">
+      <DependentUpon>dsClinicsSeferNet.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsDemographyData.xsc">
+      <DependentUpon>dsDemographyData.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsDemographyData.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsDemographyData.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsDemographyData.xss">
+      <DependentUpon>dsDemographyData.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsDTMPayments.xsc">
+      <DependentUpon>dsDTMPayments.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsDTMPayments.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsDTMPayments.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsDTMPayments.xss">
+      <DependentUpon>dsDTMPayments.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsFDSearchParamas.xsc">
+      <DependentUpon>dsFDSearchParamas.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsFDSearchParamas.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsFDSearchParamas.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsFDSearchParamas.xss">
+      <DependentUpon>dsFDSearchParamas.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsHospitalVisits.xsc">
+      <DependentUpon>dsHospitalVisits.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsHospitalVisits.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsHospitalVisits.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsHospitalVisits.xss">
+      <DependentUpon>dsHospitalVisits.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsPatientClinics.xsc">
+      <DependentUpon>dsPatientClinics.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsPatientClinics.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsPatientClinics.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsPatientClinics.xss">
+      <DependentUpon>dsPatientClinics.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsPatientClinicsCommunity.xsc">
+      <DependentUpon>dsPatientClinicsCommunity.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsPatientClinicsCommunity.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsPatientClinicsCommunity.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsPatientClinicsCommunity.xss">
+      <DependentUpon>dsPatientClinicsCommunity.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsPatientRentgenInstitutes.xsc">
+      <DependentUpon>dsPatientRentgenInstitutes.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsPatientRentgenInstitutes.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsPatientRentgenInstitutes.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsPatientRentgenInstitutes.xss">
+      <DependentUpon>dsPatientRentgenInstitutes.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsPhysioTherapy.xsc">
+      <DependentUpon>dsPhysioTherapy.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsPhysioTherapy.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsPhysioTherapy.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsPhysioTherapy.xss">
+      <DependentUpon>dsPhysioTherapy.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsRequestAdditionalTarifs.xsc">
+      <DependentUpon>dsRequestAdditionalTarifs.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsRequestAdditionalTarifs.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsRequestAdditionalTarifs.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsRequestAdditionalTarifs.xss">
+      <DependentUpon>dsRequestAdditionalTarifs.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsRequestAddress4Answers.xsc">
+      <DependentUpon>dsRequestAddress4Answers.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsRequestAddress4Answers.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsRequestAddress4Answers.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsRequestAddress4Answers.xss">
+      <DependentUpon>dsRequestAddress4Answers.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsRequests.xsc">
+      <DependentUpon>dsRequests.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsRequests.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsRequests.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsRequests.xss">
+      <DependentUpon>dsRequests.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsRequestsForSearch.xsc">
+      <DependentUpon>dsRequestsForSearch.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsRequestsForSearch.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsRequestsForSearch.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsRequestsForSearch.xss">
+      <DependentUpon>dsRequestsForSearch.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsRequestShippingTarifs.xsc">
+      <DependentUpon>dsRequestShippingTarifs.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsRequestShippingTarifs.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsRequestShippingTarifs.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsRequestShippingTarifs.xss">
+      <DependentUpon>dsRequestShippingTarifs.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsRequestsTransferTo.xsc">
+      <DependentUpon>dsRequestsTransferTo.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsRequestsTransferTo.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsRequestsTransferTo.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsRequestsTransferTo.xss">
+      <DependentUpon>dsRequestsTransferTo.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsRequirementAdditionalTarifs.xsc">
+      <DependentUpon>dsRequirementAdditionalTarifs.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsRequirementAdditionalTarifs.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsRequirementAdditionalTarifs.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsRequirementAdditionalTarifs.xss">
+      <DependentUpon>dsRequirementAdditionalTarifs.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsRequirementForSearch.xsc">
+      <DependentUpon>dsRequirementForSearch.xsd</DependentUpon>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="DataSets\dsRequirementForSearch.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsRequirementForSearch.Designer.cs</LastGenOutput>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="DataSets\dsRequirementForSearch.xss">
+      <DependentUpon>dsRequirementForSearch.xsd</DependentUpon>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="DataSets\dsRequirementForSearchOld.xsc">
+      <DependentUpon>dsRequirementForSearchOld.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsRequirementForSearchOld.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsRequirementForSearchOld.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsRequirementForSearchOld.xss">
+      <DependentUpon>dsRequirementForSearchOld.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsRequirements.xsc">
+      <DependentUpon>dsRequirements.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsRequirements.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsRequirements.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsRequirements.xss">
+      <DependentUpon>dsRequirements.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsRequirementsPayments.xsc">
+      <DependentUpon>dsRequirementsPayments.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsRequirementsPayments.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsRequirementsPayments.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsRequirementsPayments.xss">
+      <DependentUpon>dsRequirementsPayments.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsRequirementSteps.xsc">
+      <DependentUpon>dsRequirementSteps.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsRequirementSteps.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsRequirementSteps.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsRequirementSteps.xss">
+      <DependentUpon>dsRequirementSteps.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsTbl_Requesters.xsc">
+      <DependentUpon>dsTbl_Requesters.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsTbl_Requesters.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsTbl_Requesters.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsTbl_Requesters.xss">
+      <DependentUpon>dsTbl_Requesters.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsTbl_RequestersAdditionalAddresses.xsc">
+      <DependentUpon>dsTbl_RequestersAdditionalAddresses.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsTbl_RequestersAdditionalAddresses.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsTbl_RequestersAdditionalAddresses.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsTbl_RequestersAdditionalAddresses.xss">
+      <DependentUpon>dsTbl_RequestersAdditionalAddresses.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsTbl_RequestersForSearch.xsc">
+      <DependentUpon>dsTbl_RequestersForSearch.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsTbl_RequestersForSearch.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsTbl_RequestersForSearch.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsTbl_RequestersForSearch.xss">
+      <DependentUpon>dsTbl_RequestersForSearch.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsTbl_RequestersSub.xsc">
+      <DependentUpon>dsTbl_RequestersSub.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsTbl_RequestersSub.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsTbl_RequestersSub.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsTbl_RequestersSub.xss">
+      <DependentUpon>dsTbl_RequestersSub.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsTbl_StatusRequirementInner.xsc">
+      <DependentUpon>dsTbl_StatusRequirementInner.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsTbl_StatusRequirementInner.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsTbl_StatusRequirementInner.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsTbl_StatusRequirementInner.xss">
+      <DependentUpon>dsTbl_StatusRequirementInner.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsTbl_SugLettersRequestHistory.xsc">
+      <DependentUpon>dsTbl_SugLettersRequestHistory.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsTbl_SugLettersRequestHistory.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsTbl_SugLettersRequestHistory.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsTbl_SugLettersRequestHistory.xss">
+      <DependentUpon>dsTbl_SugLettersRequestHistory.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsTbl_SugTaarif.xsc">
+      <DependentUpon>dsTbl_SugTaarif.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsTbl_SugTaarif.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsTbl_SugTaarif.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsTbl_SugTaarif.xss">
+      <DependentUpon>dsTbl_SugTaarif.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsTbl_Taarifim.xsc">
+      <DependentUpon>dsTbl_Taarifim.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsTbl_Taarifim.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsTbl_Taarifim.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsTbl_Taarifim.xss">
+      <DependentUpon>dsTbl_Taarifim.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsTbl_Users.xsc">
+      <DependentUpon>dsTbl_Users.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsTbl_Users.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsTbl_Users.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsTbl_Users.xss">
+      <DependentUpon>dsTbl_Users.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsTiudRafuiPages.xsc">
+      <DependentUpon>dsTiudRafuiPages.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsTiudRafuiPages.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsTiudRafuiPages.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsTiudRafuiPages.xss">
+      <DependentUpon>dsTiudRafuiPages.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsFDClaims.xsc">
+      <DependentUpon>dsFDClaims.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets\dsFDClaims.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsFDClaims.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets\dsFDClaims.xss">
+      <DependentUpon>dsFDClaims.xsd</DependentUpon>
+    </None>
+    <None Include="dlRequestsDBML.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>dlRequestsDBML.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="dlRequirementsDBML.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>dlRequirementsDBML.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="dlSysTablesGeneralDBML.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>dlSysTablesGeneralDBML.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Oracle.DataAccess.Common.Configuration.Section.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Oracle.ManagedDataAccess.Client.Configuration.Section.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{3259AA49-8AA1-44D3-9025-A0B520596A8C}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="dlRequirementsDBML.dbml.layout">
+      <DependentUpon>dlRequirementsDBML.dbml</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="dlSysTablesGeneralDBML.dbml.layout">
+      <DependentUpon>dlSysTablesGeneralDBML.dbml</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="dlRequestsDBML.dbml.layout">
+      <DependentUpon>dlRequestsDBML.dbml</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Tahar.Utilities.LoginManagment\Tahar.Utilities.LoginManagment.csproj">
+      <Project>{714B030E-D662-4082-B60B-AFF568C6C400}</Project>
+      <Name>Tahar.Utilities.LoginManagment</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="..\packages\System.Text.Json.6.0.0\build\System.Text.Json.targets" Condition="Exists('..\packages\System.Text.Json.6.0.0\build\System.Text.Json.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\System.Text.Json.6.0.0\build\System.Text.Json.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\System.Text.Json.6.0.0\build\System.Text.Json.targets'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

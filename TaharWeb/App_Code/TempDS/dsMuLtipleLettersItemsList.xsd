@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsMuLtipleLettersItemsList" targetNamespace="http://tempuri.org/dsMuLtipleLettersItemsList.xsd" xmlns:mstns="http://tempuri.org/dsMuLtipleLettersItemsList.xsd" xmlns="http://tempuri.org/dsMuLtipleLettersItemsList.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsMuLtipleLettersItemsList" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_DataSetName="dsMuLtipleLettersItemsList" msprop:Generator_UserDSName="dsMuLtipleLettersItemsList">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="ItemsList" msprop:Generator_TableClassName="ItemsListDataTable" msprop:Generator_TableVarName="tableItemsList" msprop:Generator_TablePropName="ItemsList" msprop:Generator_RowDeletingName="ItemsListRowDeleting" msprop:Generator_RowChangingName="ItemsListRowChanging" msprop:Generator_RowEvHandlerName="ItemsListRowChangeEventHandler" msprop:Generator_RowDeletedName="ItemsListRowDeleted" msprop:Generator_UserTableName="ItemsList" msprop:Generator_RowChangedName="ItemsListRowChanged" msprop:Generator_RowEvArgName="ItemsListRowChangeEvent" msprop:Generator_RowClassName="ItemsListRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ItemID" msprop:Generator_ColumnVarNameInTable="columnItemID" msprop:Generator_ColumnPropNameInRow="ItemID" msprop:Generator_ColumnPropNameInTable="ItemIDColumn" msprop:Generator_UserColumnName="ItemID" type="xs:long" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://www.clalit.org.il/HospPatientVisits/1.0" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://www.clalit.org.il/HospPatientVisits/1.0" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://www.clalit.org.il/HospPatientVisits/1.0">
+      <s:element name="HospPatientVisitsRequest">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="MessageInfo" type="tns:HospPatientVisits.MessageInfo" />
+            <s:element minOccurs="0" maxOccurs="1" name="Parameters" type="tns:HospPatientVisits.Parameters" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="HospPatientVisits.MessageInfo">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="RequestID" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="RequestDatetime" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="RequestingApplication" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="ServingApplication" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="RequestingSite" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="ServingSite" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="HospPatientVisits.Parameters">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="PatientId" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="EncounterNo" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="InstituteID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="UnitID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="EncounterCategoryCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="EncounterTypeID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="DiaryCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="FromDate" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="ToDate" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="Translation" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="HospPatientVisitsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="StatusCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="StatusDescription" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="MessageInfo" type="tns:HospPatientVisits.MessageInfo" />
+            <s:element minOccurs="0" maxOccurs="1" name="Results" type="tns:HospPatientVisits.Results" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="HospPatientVisits.Results">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="PatientId" type="s:long" />
+          <s:element minOccurs="1" maxOccurs="1" name="CheckNumber" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="LastName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="LastNameEng" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="LastNameEng_TranslationType" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="FirstName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FirstNameEng" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FirstNameEng_TranslationType" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="FatherName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FatherNameEng" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FatherNameEng_TranslationType" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="MotherName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MotherNameEng" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MotherNameEng_TranslationType" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="PreviousFamilyName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PreviousPatientID" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="GenderID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="BirthDate" type="s:date" />
+          <s:element minOccurs="0" maxOccurs="1" name="DeathDate" type="s:date" />
+          <s:element minOccurs="0" maxOccurs="1" name="FamilyStatusSign" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="NationalitySign" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="OriginID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ImmigrationYear" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="FatherOriginID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="MotherOriginID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="InsuranceCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="Communications" type="tns:ArrayOfHospPatientVisitsCommunication" />
+          <s:element minOccurs="0" maxOccurs="1" name="Visits" type="tns:HospPatientVisits.Visits" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfHospPatientVisitsCommunication">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Communication" type="tns:HospPatientVisits.Communication" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="HospPatientVisits.Communication">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="CommunicationTypeName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CommunicationData" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="IsOfficial" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="HospPatientVisits.Visits">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="EncountersCount" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ActiveEncountersCount" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Visit" type="tns:HospPatientVisits.Visit" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="HospPatientVisits.Visit">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="EncounterNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EncounterTypeCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="EncounterDate" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="DischargeDate" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="InsuranceCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="FactorPayerCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="FactorPayerName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EncounterCategoryCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="SystemCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ConfidentialVisit" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="EncounterCauseCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ReceiveTypeCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ClinicCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="RegionCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="DoctorID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="DoctorLicenceNo" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="DischargeStateCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DischargeStateDesc" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="IsAppeared" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="IsAppointment" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="PatientComplaintID" type="s:short" />
+          <s:element minOccurs="0" maxOccurs="1" name="PatientComplaintName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SourceEncounterNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SourceEncounterCategoryCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="AdmissionInsuranceCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="AdmissionInsuranceName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ReferralId" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ReferralEffectiveTime" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="IsReferralDocExist" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ReferrerTypeCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ReferrerTypeDesc" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ReferrerId" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ReferrerName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="TargetInstituteCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="TargetInstituteDesc" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PriorityCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PriorityDesc" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MobilityCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MobilityDesc" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ShiftCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ShiftDesc" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Units" type="tns:ArrayOfHospPatientVisitsUnit" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfHospPatientVisitsUnit">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Unit" type="tns:HospPatientVisits.Unit" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="HospPatientVisits.Unit">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="UnitID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="UnitCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="UnitName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="TransferNo" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ReceiveDate" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="UnitDischargeDate" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="DiaryName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SubjectCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SubjectDesc" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="HospPatientVisitsQuerySoapIn">
+    <wsdl:part name="HospPatientVisitsQueryRequest" element="tns:HospPatientVisitsRequest" />
+  </wsdl:message>
+  <wsdl:message name="HospPatientVisitsQuerySoapOut">
+    <wsdl:part name="HospPatientVisitsQueryResult" element="tns:HospPatientVisitsResponse" />
+  </wsdl:message>
+  <wsdl:portType name="HospPatientVisitsService">
+    <wsdl:operation name="HospPatientVisitsQuery">
+      <wsdl:input message="tns:HospPatientVisitsQuerySoapIn" />
+      <wsdl:output message="tns:HospPatientVisitsQuerySoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="HospPatientVisitsService" type="tns:HospPatientVisitsService">
+    <wsdl:documentation>
+      <wsi:Claim conformsTo="http://ws-i.org/profiles/basic/1.1" xmlns:wsi="http://ws-i.org/schemas/conformanceClaim/" />
+    </wsdl:documentation>
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="HospPatientVisitsQuery">
+      <soap:operation soapAction="http://www.clalit.org.il/HospPatientVisits/1.0/HospPatientVisitsQuery" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="HospPatientVisitsService">
+    <wsdl:port name="HospPatientVisitsService" binding="tns:HospPatientVisitsService">
+      <soap:address location="http://onlinetest:8089/Clalit.HospPatientVisits/HospPatientVisitsService.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

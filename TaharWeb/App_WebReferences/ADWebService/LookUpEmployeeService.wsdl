@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://www.clalit.org.il/LookUpEmployeeData/1.0" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://www.clalit.org.il/LookUpEmployeeData/1.0" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://www.clalit.org.il/LookUpEmployeeData/1.0">
+      <s:element name="LookUpEmployee">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ClalitOnLine">
+              <s:complexType>
+                <s:sequence>
+                  <s:element minOccurs="0" maxOccurs="1" name="MessageInfo" type="tns:LookUpEmployeeData.MessageInfo" />
+                  <s:element minOccurs="0" maxOccurs="1" name="Parameters" type="tns:LookUpEmployeeData.Parameters" />
+                  <s:element minOccurs="0" maxOccurs="1" name="Results" type="tns:LookUpEmployeeData.Results" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="LookUpEmployeeData.MessageInfo">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="MessageID" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="DateSent" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="InstituteCode" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Application" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="LookUpEmployeeData.Parameters">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="FullDomainName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="IDNumber" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="IDCheckNumber" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="Groups" type="tns:ArrayOfString" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfString">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Group" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="LookUpEmployeeData.Results">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="FirstName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="LastName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="IDNumber" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="IDCheckNumber" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Email" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="HomeTelephone" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="BusinessTelephone" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MobileTelephone" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Description" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Title" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Office" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PwdExpirationDate" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PwdExpirationDays" nillable="true" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="RoleCode1" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="RoleCode2" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="RoleName2" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MatchedGroups" type="tns:ArrayOfString1" />
+          <s:element minOccurs="0" maxOccurs="1" name="Assignation1" type="tns:LookUpEmployeeData.Assignation1" />
+          <s:element minOccurs="0" maxOccurs="1" name="Assignation2" type="tns:LookUpEmployeeData.Assignation2" />
+          <s:element minOccurs="0" maxOccurs="1" name="Roles" type="tns:ArrayOfLookUpEmployeeDataRole" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfString1">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="GroupName" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="LookUpEmployeeData.Assignation1">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="CompanyCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DivisionCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UnitCode" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="LookUpEmployeeData.Assignation2">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="CompanyCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DivisionCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UnitCode" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfLookUpEmployeeDataRole">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Role" type="tns:LookUpEmployeeData.Role" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="LookUpEmployeeData.Role">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="RoleCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="RoleName" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="LookUpEmployeeResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ClalitOnLineResponse">
+              <s:complexType>
+                <s:sequence>
+                  <s:element minOccurs="1" maxOccurs="1" name="StatusCode" type="s:int" />
+                  <s:element minOccurs="0" maxOccurs="1" name="StatusDescription" type="s:string" />
+                  <s:element minOccurs="0" maxOccurs="1" name="MessageInfo" type="tns:LookUpEmployeeData.MessageInfo" />
+                  <s:element minOccurs="0" maxOccurs="1" name="Parameters" type="tns:LookUpEmployeeData.Parameters" />
+                  <s:element minOccurs="0" maxOccurs="1" name="Results" type="tns:LookUpEmployeeData.Results" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="LookUpEmployeeSoapIn">
+    <wsdl:part name="parameters" element="tns:LookUpEmployee" />
+  </wsdl:message>
+  <wsdl:message name="LookUpEmployeeSoapOut">
+    <wsdl:part name="parameters" element="tns:LookUpEmployeeResponse" />
+  </wsdl:message>
+  <wsdl:portType name="LookUpEmployeeService">
+    <wsdl:operation name="LookUpEmployee">
+      <wsdl:input message="tns:LookUpEmployeeSoapIn" />
+      <wsdl:output message="tns:LookUpEmployeeSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="LookUpEmployeeService" type="tns:LookUpEmployeeService">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="LookUpEmployee">
+      <soap:operation soapAction="http://www.clalit.org.il/LookUpEmployeeData/1.0/LookUpEmployee" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="LookUpEmployeeService">
+    <wsdl:port name="LookUpEmployeeService" binding="tns:LookUpEmployeeService">
+      <soap:address location="http://mkwebt094.clalit.org.il:8199/Clalit.LookUpEmployeeData/LookUpEmployeeService.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

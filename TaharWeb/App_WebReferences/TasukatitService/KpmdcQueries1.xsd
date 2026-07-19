@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://www.clalit.org.il/InterfaceForKPMDC2/1.0" elementFormDefault="qualified" targetNamespace="http://www.clalit.org.il/InterfaceForKPMDC2/1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="GetPatientMarkers">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" maxOccurs="1" name="Request" type="tns:GetPatientMarkers_Req" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:complexType name="GetPatientMarkers_Req">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="1" name="MessageHeader" type="tns:MessageHeader" />
+      <xs:element minOccurs="0" maxOccurs="1" name="Parameters" type="tns:ParametersPatientMarkers" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MessageHeader">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="1" name="ExtensionData" type="tns:ExtensionDataObject" />
+      <xs:element minOccurs="0" maxOccurs="1" name="SourceMessageId" type="xs:string" />
+      <xs:element minOccurs="1" maxOccurs="1" name="SourceApplicationCode" type="xs:int" />
+      <xs:element minOccurs="1" maxOccurs="1" name="SourceSIteId" type="xs:int" />
+      <xs:element minOccurs="0" maxOccurs="1" name="ProcessFlowId" type="xs:string" />
+      <xs:element minOccurs="0" maxOccurs="1" name="RequestContext" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ExtensionDataObject" />
+  <xs:complexType name="ParametersPatientMarkers">
+    <xs:sequence>
+      <xs:element minOccurs="1" maxOccurs="1" name="PatientID" type="xs:long" />
+      <xs:element minOccurs="1" maxOccurs="1" name="FromDate" nillable="true" type="xs:dateTime" />
+      <xs:element minOccurs="1" maxOccurs="1" name="EndDate" nillable="true" type="xs:dateTime" />
+      <xs:element minOccurs="0" maxOccurs="1" name="MarkerCodes" type="tns:ArrayOfInt" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ArrayOfInt">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="int" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="GetPatientMarkersResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" maxOccurs="1" name="GetPatientMarkersResult" type="tns:GetPatientMarkers_Res" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:complexType name="GetPatientMarkers_Res">
+    <xs:sequence>
+      <xs:element minOccurs="1" maxOccurs="1" name="StatusCode" type="xs:int" />
+      <xs:element minOccurs="0" maxOccurs="1" name="StatusDescription" type="xs:string" />
+      <xs:element minOccurs="0" maxOccurs="1" name="MessageHeader" type="tns:MessageHeader" />
+      <xs:element minOccurs="0" maxOccurs="1" name="Results" type="tns:ResultsPatientMarkers" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ResultsPatientMarkers">
+    <xs:sequence>
+      <xs:element minOccurs="1" maxOccurs="1" name="PatientId" type="xs:long" />
+      <xs:element minOccurs="1" maxOccurs="1" name="PatientSB" type="xs:long" />
+      <xs:element minOccurs="0" maxOccurs="1" name="Markers" type="tns:ArrayOfMarker" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ArrayOfMarker">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Marker" nillable="true" type="tns:Marker" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Marker">
+    <xs:sequence>
+      <xs:element minOccurs="1" maxOccurs="1" name="MarkerCode" nillable="true" type="xs:int" />
+      <xs:element minOccurs="0" maxOccurs="1" name="MarkerDescription" type="xs:string" />
+      <xs:element minOccurs="0" maxOccurs="1" name="measurementDetails1" type="xs:string" />
+      <xs:element minOccurs="0" maxOccurs="1" name="measurementDetails2" type="xs:string" />
+      <xs:element minOccurs="0" maxOccurs="1" name="ExaminationRemark" type="xs:string" />
+      <xs:element minOccurs="1" maxOccurs="1" name="UpdateDate" nillable="true" type="xs:dateTime" />
+      <xs:element minOccurs="1" maxOccurs="1" name="ClinicCode" nillable="true" type="xs:int" />
+      <xs:element minOccurs="0" maxOccurs="1" name="ClinicName" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="GetFilteredDiagnosisByDocProf">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" maxOccurs="1" name="Request" type="tns:GetFilteredDiagnosisByDocProf_Req" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:complexType name="GetFilteredDiagnosisByDocProf_Req">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="1" name="MessageHeader" type="tns:MessageHeader" />
+      <xs:element minOccurs="0" maxOccurs="1" name="Parameters" type="tns:ParametersGetFilteredDiagnosisByDocProf" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ParametersGetFilteredDiagnosisByDocProf">
+    <xs:sequence>
+      <xs:element minOccurs="1" maxOccurs="1" name="PatientID" type="xs:long" />
+      <xs:element minOccurs="0" maxOccurs="1" name="ProfessionCode" type="tns:ArrayOfInt" />
+      <xs:element minOccurs="1" maxOccurs="1" name="FromDate" type="xs:dateTime" />
+      <xs:element minOccurs="1" maxOccurs="1" name="EndDate" nillable="true" type="xs:dateTime" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="GetFilteredDiagnosisByDocProfResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" maxOccurs="1" name="GetFilteredDiagnosisByDocProfResult" type="tns:GetFilteredDiagnosisByDocProf_Res" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:complexType name="GetFilteredDiagnosisByDocProf_Res">
+    <xs:sequence>
+      <xs:element minOccurs="1" maxOccurs="1" name="StatusCode" type="xs:int" />
+      <xs:element minOccurs="0" maxOccurs="1" name="StatusDescription" type="xs:string" />
+      <xs:element minOccurs="0" maxOccurs="1" name="MessageHeader" type="tns:MessageHeader" />
+      <xs:element minOccurs="0" maxOccurs="1" name="Results" type="tns:ResultsGetFilteredDiagnosisByDocProf" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ResultsGetFilteredDiagnosisByDocProf">
+    <xs:sequence>
+      <xs:element minOccurs="1" maxOccurs="1" name="PatientId" type="xs:long" />
+      <xs:element minOccurs="1" maxOccurs="1" name="PatientSB" type="xs:long" />
+      <xs:element minOccurs="0" maxOccurs="1" name="Diagnosises" type="tns:ArrayOfDiagnosis" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ArrayOfDiagnosis">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Diagnosis" nillable="true" type="tns:Diagnosis" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Diagnosis">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="1" name="DiagnosesCode" type="xs:string" />
+      <xs:element minOccurs="0" maxOccurs="1" name="DiagnosesDesc" type="xs:string" />
+      <xs:element minOccurs="1" maxOccurs="1" name="DoctorProfessionCode" nillable="true" type="xs:int" />
+      <xs:element minOccurs="0" maxOccurs="1" name="DoctorExpertise" type="xs:string" />
+      <xs:element minOccurs="1" maxOccurs="1" name="UpdateDate" nillable="true" type="xs:dateTime" />
+      <xs:element minOccurs="1" maxOccurs="1" name="DoctorLicense" nillable="true" type="xs:long" />
+      <xs:element minOccurs="0" maxOccurs="1" name="DoctorName" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="GetPatientPregnancies">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" maxOccurs="1" name="Request" type="tns:GetPatientPregnancies_Req" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:complexType name="GetPatientPregnancies_Req">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="1" name="MessageHeader" type="tns:MessageHeader" />
+      <xs:element minOccurs="0" maxOccurs="1" name="Parameters" type="tns:ParametersPregnancy" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ParametersPregnancy">
+    <xs:sequence>
+      <xs:element minOccurs="1" maxOccurs="1" name="PatientID" type="xs:long" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="GetPatientPregnanciesResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" maxOccurs="1" name="GetPatientPregnanciesResult" type="tns:GetPatientPregnancies_Res" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:complexType name="GetPatientPregnancies_Res">
+    <xs:sequence>
+      <xs:element minOccurs="1" maxOccurs="1" name="StatusCode" type="xs:int" />
+      <xs:element minOccurs="0" maxOccurs="1" name="StatusDescription" type="xs:string" />
+      <xs:element minOccurs="0" maxOccurs="1" name="MessageHeader" type="tns:MessageHeader" />
+      <xs:element minOccurs="1" maxOccurs="1" name="PatientID" type="xs:long" />
+      <xs:element minOccurs="0" maxOccurs="1" name="Results" type="tns:ResultsPregnancy" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ResultsPregnancy">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="1" name="Pregnancies" type="tns:ArrayOfPregnancy" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ArrayOfPregnancy">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="pregnancy" nillable="true" type="tns:pregnancy" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="pregnancy">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="1" name="PregNo" type="xs:string" />
+      <xs:element minOccurs="0" maxOccurs="1" name="LastMP" type="xs:string" />
+      <xs:element minOccurs="0" maxOccurs="1" name="PreEndDate" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="GetPatientLastTasVisit">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" maxOccurs="1" name="Request" type="tns:GetPatientLastTasVisit_Req" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:complexType name="GetPatientLastTasVisit_Req">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="1" name="MessageHeader" type="tns:MessageHeader" />
+      <xs:element minOccurs="0" maxOccurs="1" name="Parameters" type="tns:ParametersGetPatientLastTasVisit" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ParametersGetPatientLastTasVisit">
+    <xs:sequence>
+      <xs:element minOccurs="1" maxOccurs="1" name="PatientID" type="xs:long" />
+      <xs:element minOccurs="1" maxOccurs="1" name="PatientSB" type="xs:short" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="GetPatientLastTasVisitResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" maxOccurs="1" name="GetPatientLastTasVisitResult" type="tns:GetPatientLastTasVisit_Res" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:complexType name="GetPatientLastTasVisit_Res">
+    <xs:sequence>
+      <xs:element minOccurs="1" maxOccurs="1" name="StatusCode" type="xs:int" />
+      <xs:element minOccurs="0" maxOccurs="1" name="StatusDescription" type="xs:string" />
+      <xs:element minOccurs="0" maxOccurs="1" name="MessageHeader" type="tns:MessageHeader" />
+      <xs:element minOccurs="0" maxOccurs="1" name="Result" type="tns:ResultGetPatientLastTasVisit" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ResultGetPatientLastTasVisit">
+    <xs:sequence>
+      <xs:element minOccurs="1" maxOccurs="1" name="ClinicCode" type="xs:int" />
+      <xs:element minOccurs="1" maxOccurs="1" name="VsDate" type="xs:dateTime" />
+    </xs:sequence>
+  </xs:complexType>
+</xs:schema>

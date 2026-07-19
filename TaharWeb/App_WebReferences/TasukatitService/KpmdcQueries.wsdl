@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://www.clalit.org.il/InterfaceForKPMDC2/1.0" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" targetNamespace="http://www.clalit.org.il/InterfaceForKPMDC2/1.0" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/Imports">
+      <xsd:import schemaLocation="https://onlinepreprod.clalit.org.il:4433/Clalit.InterfaceForKPMDC2/KpmdcQueries.svc?xsd=xsd0" namespace="http://www.clalit.org.il/InterfaceForKPMDC2/1.0" />
+      <xsd:import schemaLocation="https://onlinepreprod.clalit.org.il:4433/Clalit.InterfaceForKPMDC2/KpmdcQueries.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/Clalit.Infrastructure.Entities.Faults" />
+      <xsd:import schemaLocation="https://onlinepreprod.clalit.org.il:4433/Clalit.InterfaceForKPMDC2/KpmdcQueries.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IKpmdcQueries_GetPatientMarkers_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetPatientMarkers" />
+  </wsdl:message>
+  <wsdl:message name="IKpmdcQueries_GetPatientMarkers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetPatientMarkersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IKpmdcQueries_GetPatientMarkers_IntegrationFaultFault_FaultMessage">
+    <wsdl:part xmlns:q1="http://schemas.datacontract.org/2004/07/Clalit.Infrastructure.Entities.Faults" name="detail" element="q1:IntegrationFault" />
+  </wsdl:message>
+  <wsdl:message name="IKpmdcQueries_GetPatientMarkers_ResourceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q2="http://schemas.datacontract.org/2004/07/Clalit.Infrastructure.Entities.Faults" name="detail" element="q2:ResourceFault" />
+  </wsdl:message>
+  <wsdl:message name="IKpmdcQueries_GetPatientMarkers_ValidationFaultFault_FaultMessage">
+    <wsdl:part xmlns:q3="http://schemas.datacontract.org/2004/07/Clalit.Infrastructure.Entities.Faults" name="detail" element="q3:ValidationFault" />
+  </wsdl:message>
+  <wsdl:message name="IKpmdcQueries_GetFilteredDiagnosisByDocProf_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetFilteredDiagnosisByDocProf" />
+  </wsdl:message>
+  <wsdl:message name="IKpmdcQueries_GetFilteredDiagnosisByDocProf_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetFilteredDiagnosisByDocProfResponse" />
+  </wsdl:message>
+  <wsdl:message name="IKpmdcQueries_GetFilteredDiagnosisByDocProf_ValidationFaultFault_FaultMessage">
+    <wsdl:part xmlns:q4="http://schemas.datacontract.org/2004/07/Clalit.Infrastructure.Entities.Faults" name="detail" element="q4:ValidationFault" />
+  </wsdl:message>
+  <wsdl:message name="IKpmdcQueries_GetFilteredDiagnosisByDocProf_IntegrationFaultFault_FaultMessage">
+    <wsdl:part xmlns:q5="http://schemas.datacontract.org/2004/07/Clalit.Infrastructure.Entities.Faults" name="detail" element="q5:IntegrationFault" />
+  </wsdl:message>
+  <wsdl:message name="IKpmdcQueries_GetFilteredDiagnosisByDocProf_ResourceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q6="http://schemas.datacontract.org/2004/07/Clalit.Infrastructure.Entities.Faults" name="detail" element="q6:ResourceFault" />
+  </wsdl:message>
+  <wsdl:message name="IKpmdcQueries_GetPatientPregnancies_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetPatientPregnancies" />
+  </wsdl:message>
+  <wsdl:message name="IKpmdcQueries_GetPatientPregnancies_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetPatientPregnanciesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IKpmdcQueries_GetPatientPregnancies_ResourceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q7="http://schemas.datacontract.org/2004/07/Clalit.Infrastructure.Entities.Faults" name="detail" element="q7:ResourceFault" />
+  </wsdl:message>
+  <wsdl:message name="IKpmdcQueries_GetPatientPregnancies_ValidationFaultFault_FaultMessage">
+    <wsdl:part xmlns:q8="http://schemas.datacontract.org/2004/07/Clalit.Infrastructure.Entities.Faults" name="detail" element="q8:ValidationFault" />
+  </wsdl:message>
+  <wsdl:message name="IKpmdcQueries_GetPatientPregnancies_IntegrationFaultFault_FaultMessage">
+    <wsdl:part xmlns:q9="http://schemas.datacontract.org/2004/07/Clalit.Infrastructure.Entities.Faults" name="detail" element="q9:IntegrationFault" />
+  </wsdl:message>
+  <wsdl:message name="IKpmdcQueries_GetPatientLastTasVisit_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetPatientLastTasVisit" />
+  </wsdl:message>
+  <wsdl:message name="IKpmdcQueries_GetPatientLastTasVisit_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetPatientLastTasVisitResponse" />
+  </wsdl:message>
+  <wsdl:message name="IKpmdcQueries_GetPatientLastTasVisit_ResourceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q10="http://schemas.datacontract.org/2004/07/Clalit.Infrastructure.Entities.Faults" name="detail" element="q10:ResourceFault" />
+  </wsdl:message>
+  <wsdl:message name="IKpmdcQueries_GetPatientLastTasVisit_IntegrationFaultFault_FaultMessage">
+    <wsdl:part xmlns:q11="http://schemas.datacontract.org/2004/07/Clalit.Infrastructure.Entities.Faults" name="detail" element="q11:IntegrationFault" />
+  </wsdl:message>
+  <wsdl:message name="IKpmdcQueries_GetPatientLastTasVisit_ValidationFaultFault_FaultMessage">
+    <wsdl:part xmlns:q12="http://schemas.datacontract.org/2004/07/Clalit.Infrastructure.Entities.Faults" name="detail" element="q12:ValidationFault" />
+  </wsdl:message>
+  <wsdl:portType name="IKpmdcQueries">
+    <wsdl:operation name="GetPatientMarkers">
+      <wsdl:input wsaw:Action="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetPatientMarkers" message="tns:IKpmdcQueries_GetPatientMarkers_InputMessage" />
+      <wsdl:output wsaw:Action="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/IKpmdcQueries/GetPatientMarkersResponse" message="tns:IKpmdcQueries_GetPatientMarkers_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/IKpmdcQueries/GetPatientMarkersIntegrationFaultFault" name="IntegrationFaultFault" message="tns:IKpmdcQueries_GetPatientMarkers_IntegrationFaultFault_FaultMessage" />
+      <wsdl:fault wsaw:Action="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/IKpmdcQueries/GetPatientMarkersResourceFaultFault" name="ResourceFaultFault" message="tns:IKpmdcQueries_GetPatientMarkers_ResourceFaultFault_FaultMessage" />
+      <wsdl:fault wsaw:Action="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/IKpmdcQueries/GetPatientMarkersValidationFaultFault" name="ValidationFaultFault" message="tns:IKpmdcQueries_GetPatientMarkers_ValidationFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetFilteredDiagnosisByDocProf">
+      <wsdl:input wsaw:Action="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetFilteredDiagnosisByDocProf" message="tns:IKpmdcQueries_GetFilteredDiagnosisByDocProf_InputMessage" />
+      <wsdl:output wsaw:Action="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/IKpmdcQueries/GetFilteredDiagnosisByDocProfResponse" message="tns:IKpmdcQueries_GetFilteredDiagnosisByDocProf_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/IKpmdcQueries/GetFilteredDiagnosisByDocProfValidationFaultFault" name="ValidationFaultFault" message="tns:IKpmdcQueries_GetFilteredDiagnosisByDocProf_ValidationFaultFault_FaultMessage" />
+      <wsdl:fault wsaw:Action="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/IKpmdcQueries/GetFilteredDiagnosisByDocProfIntegrationFaultFault" name="IntegrationFaultFault" message="tns:IKpmdcQueries_GetFilteredDiagnosisByDocProf_IntegrationFaultFault_FaultMessage" />
+      <wsdl:fault wsaw:Action="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/IKpmdcQueries/GetFilteredDiagnosisByDocProfResourceFaultFault" name="ResourceFaultFault" message="tns:IKpmdcQueries_GetFilteredDiagnosisByDocProf_ResourceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPatientPregnancies">
+      <wsdl:input wsaw:Action="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetPatientPregnancies" message="tns:IKpmdcQueries_GetPatientPregnancies_InputMessage" />
+      <wsdl:output wsaw:Action="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/IKpmdcQueries/GetPatientPregnanciesResponse" message="tns:IKpmdcQueries_GetPatientPregnancies_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/IKpmdcQueries/GetPatientPregnanciesResourceFaultFault" name="ResourceFaultFault" message="tns:IKpmdcQueries_GetPatientPregnancies_ResourceFaultFault_FaultMessage" />
+      <wsdl:fault wsaw:Action="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/IKpmdcQueries/GetPatientPregnanciesValidationFaultFault" name="ValidationFaultFault" message="tns:IKpmdcQueries_GetPatientPregnancies_ValidationFaultFault_FaultMessage" />
+      <wsdl:fault wsaw:Action="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/IKpmdcQueries/GetPatientPregnanciesIntegrationFaultFault" name="IntegrationFaultFault" message="tns:IKpmdcQueries_GetPatientPregnancies_IntegrationFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPatientLastTasVisit">
+      <wsdl:input wsaw:Action="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetPatientLastTasVisit" message="tns:IKpmdcQueries_GetPatientLastTasVisit_InputMessage" />
+      <wsdl:output wsaw:Action="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/IKpmdcQueries/GetPatientLastTasVisitResponse" message="tns:IKpmdcQueries_GetPatientLastTasVisit_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/IKpmdcQueries/GetPatientLastTasVisitResourceFaultFault" name="ResourceFaultFault" message="tns:IKpmdcQueries_GetPatientLastTasVisit_ResourceFaultFault_FaultMessage" />
+      <wsdl:fault wsaw:Action="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/IKpmdcQueries/GetPatientLastTasVisitIntegrationFaultFault" name="IntegrationFaultFault" message="tns:IKpmdcQueries_GetPatientLastTasVisit_IntegrationFaultFault_FaultMessage" />
+      <wsdl:fault wsaw:Action="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/IKpmdcQueries/GetPatientLastTasVisitValidationFaultFault" name="ValidationFaultFault" message="tns:IKpmdcQueries_GetPatientLastTasVisit_ValidationFaultFault_FaultMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+</wsdl:definitions>

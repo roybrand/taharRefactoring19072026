@@ -1,0 +1,70 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using BLLibrary;
+using System.Data;
+
+public partial class Controls_RequirementListsForReminderLetter : System.Web.UI.UserControl
+{
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        if (!IsPostBack)
+            FormInit();
+    }
+    private void FormInit()
+    {
+        bool isPreview = Request["isTest"] != null ? true : false;
+        if (isPreview)
+        {
+            tblTest.Visible = true;
+            grdResult.Visible = false;
+        }
+        else
+        {
+            tblTest.Visible = false;
+            BuildData();
+        }
+
+    }
+    private void BuildData()
+    {
+        if (Request["ParamsList"] != null)
+        {
+            char[] delimiter = new char[1] { ';' };
+            string[] ParamsArray = Request["ParamsList"].Split(delimiter);
+            int ReminderCentralID = 0;
+            for (int i = 0; i < ParamsArray.Length; i++)
+            {
+                if (ParamsArray[i].ToLower().IndexOf("reminderid") > -1)
+                {
+                    string[] ParamValue = ParamsArray[i].Split(new char[1] { '=' });
+                    try
+                    {
+                        ReminderCentralID = int.Parse(ParamValue[1]);
+                    }
+                    catch
+                    {
+
+                    }
+                }
+            }
+            if (ReminderCentralID > 0)
+            {
+                blRequirements objblRequirements = new blRequirements();
+                DataView vResult = new DataView(objblRequirements.GetRequirementsFromRequirementReminderMerukaz(ReminderCentralID).Tables[0]);
+                if (Session["MosadType"].ToString().Equals("1"))
+                {
+                    grdResult.Columns[3].HeaderText = "תיק מבוקש";
+                }
+                else
+                    grdResult.Columns[3].HeaderText = "סוג תיק";
+                grdResult.DataSource = vResult;
+                grdResult.DataBind();
+            }
+        }
+
+    }
+}

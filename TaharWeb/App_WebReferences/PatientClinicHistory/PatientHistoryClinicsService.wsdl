@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://www.clalit.org.il/PatientHistoryClinics/1.0" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://www.clalit.org.il/PatientHistoryClinics/1.0" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://www.clalit.org.il/PatientHistoryClinics/1.0">
+      <s:element name="PatientHistoryClinicsRequest">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="MessageInfo" type="tns:PatientHistoryClinics.MessageInfo" />
+            <s:element minOccurs="0" maxOccurs="1" name="Parameters" type="tns:PatientHistoryClinics.Parameters" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="PatientHistoryClinics.MessageInfo">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="RequestID" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="RequestDatetime" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="RequestingApplication" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="ServingApplication" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="RequestingSite" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="ServingSite" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="PatientHistoryClinics.Parameters">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="PatientID" type="s:long" />
+          <s:element minOccurs="1" maxOccurs="1" name="CardType" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="PatientHistoryClinicsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="StatusCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="StatusDescription" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="MessageInfo" type="tns:PatientHistoryClinics.MessageInfo" />
+            <s:element minOccurs="0" maxOccurs="1" name="Results" type="tns:PatientHistoryClinics.Results" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="PatientHistoryClinics.Results">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="PatientID" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="CheckNumber" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="LastName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FirstName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Switches" type="tns:PatientHistoryClinics.Switches" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="PatientHistoryClinics.Switches">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="SwitchesAmount" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Switche" type="tns:PatientHistoryClinics.Switche" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="PatientHistoryClinics.Switche">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ClinicCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="AreaCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="JobCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="JobName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ClinicJoinDate" type="s:dateTime" />
+        </s:sequence>
+      </s:complexType>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="PatientHistoryClinicsQuerySoapIn">
+    <wsdl:part name="request" element="tns:PatientHistoryClinicsRequest" />
+  </wsdl:message>
+  <wsdl:message name="PatientHistoryClinicsQuerySoapOut">
+    <wsdl:part name="PatientHistoryClinicsQueryResult" element="tns:PatientHistoryClinicsResponse" />
+  </wsdl:message>
+  <wsdl:portType name="PatientHistoryClinicsServiceContract">
+    <wsdl:operation name="PatientHistoryClinicsQuery">
+      <wsdl:input message="tns:PatientHistoryClinicsQuerySoapIn" />
+      <wsdl:output message="tns:PatientHistoryClinicsQuerySoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="PatientHistoryClinicsServiceContract" type="tns:PatientHistoryClinicsServiceContract">
+    <wsdl:documentation>
+      <wsi:Claim conformsTo="http://ws-i.org/profiles/basic/1.1" xmlns:wsi="http://ws-i.org/schemas/conformanceClaim/" />
+    </wsdl:documentation>
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="PatientHistoryClinicsQuery">
+      <soap:operation soapAction="http://www.clalit.org.il/PatientHistoryClinics/1.0/PatientHistoryClinicsQuery" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="PatientHistoryClinicsService">
+    <wsdl:port name="PatientHistoryClinicsServiceContract" binding="tns:PatientHistoryClinicsServiceContract">
+      <soap:address location="http://onlinetest.clalit.org.il:8089/Clalit.PatientHistoryClinics/PatientHistoryClinicsService.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

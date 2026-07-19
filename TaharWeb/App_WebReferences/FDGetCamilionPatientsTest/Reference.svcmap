@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="67b8f23f-37e0-4564-bc19-104359657fa6" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="https://sonlinepreprod.clalit.org.il:4433/HospitalizedDemogAndDiagnosis/HospitalizedDiagnosisQuery.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="HospitalizedDiagnosisQuery.xsd" MetadataType="Schema" ID="88191dc4-a399-4537-876a-8c6bc8df9916" SourceId="1" SourceUrl="http://onlinepreprod.clalit.org.il:8199/HospitalizedDemogAndDiagnosis/HospitalizedDiagnosisQuery.svc?xsd=xsd1" />
+    <MetadataFile FileName="HospitalizedDiagnosisQuery1.xsd" MetadataType="Schema" ID="85967367-186b-4e5f-8d71-aa2e1f21963e" SourceId="1" SourceUrl="http://onlinepreprod.clalit.org.il:8199/HospitalizedDemogAndDiagnosis/HospitalizedDiagnosisQuery.svc?xsd=xsd0" />
+    <MetadataFile FileName="HospitalizedDiagnosisQuery.wsdl" MetadataType="Wsdl" ID="e3487e48-a4da-4b9a-afb2-dac667a006c4" SourceId="1" SourceUrl="http://onlinepreprod.clalit.org.il:8199/HospitalizedDemogAndDiagnosis/HospitalizedDiagnosisQuery.svc?wsdl=wsdl0" />
+    <MetadataFile FileName="HospitalizedDiagnosisQuery2.xsd" MetadataType="Schema" ID="01f2789a-20ec-44fa-a4c3-f42af8505e29" SourceId="1" SourceUrl="http://onlinepreprod.clalit.org.il:8199/HospitalizedDemogAndDiagnosis/HospitalizedDiagnosisQuery.svc?xsd=xsd3" />
+    <MetadataFile FileName="HospitalizedDiagnosisQuery1.wsdl" MetadataType="Wsdl" ID="3917a63b-6797-418c-adae-f1c1126d1235" SourceId="1" SourceUrl="http://onlinepreprod.clalit.org.il:8199/HospitalizedDemogAndDiagnosis/HospitalizedDiagnosisQuery.svc?wsdl" />
+    <MetadataFile FileName="HospitalizedDiagnosisQuery5.xsd" MetadataType="Schema" ID="2a772714-ca56-48fb-946c-9cf789493ad5" SourceId="1" SourceUrl="http://onlinepreprod.clalit.org.il:8199/HospitalizedDemogAndDiagnosis/HospitalizedDiagnosisQuery.svc?xsd=xsd5" />
+    <MetadataFile FileName="HospitalizedDiagnosisQuery3.xsd" MetadataType="Schema" ID="3b85dd6c-caa0-43f5-a4b6-58c45a0662b5" SourceId="1" SourceUrl="http://onlinepreprod.clalit.org.il:8199/HospitalizedDemogAndDiagnosis/HospitalizedDiagnosisQuery.svc?xsd=xsd4" />
+    <MetadataFile FileName="HospitalizedDiagnosisQuery.disco" MetadataType="Disco" ID="f3bf4c90-c5eb-4a6a-b5b8-019b015181c1" SourceId="1" SourceUrl="http://onlinepreprod.clalit.org.il:8199/HospitalizedDemogAndDiagnosis/HospitalizedDiagnosisQuery.svc?disco" />
+    <MetadataFile FileName="HospitalizedDiagnosisQuery4.xsd" MetadataType="Schema" ID="af11fb2a-4085-446e-a9ee-8d7706452edc" SourceId="1" SourceUrl="http://onlinepreprod.clalit.org.il:8199/HospitalizedDemogAndDiagnosis/HospitalizedDiagnosisQuery.svc?xsd=xsd2" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

@@ -1,0 +1,273 @@
+﻿using System;
+using System.IO;
+using System.Data;
+using System.Data.OleDb;
+using System.Configuration;
+using Excel = Microsoft.Office.Interop.Excel;
+using System.Reflection;
+using System.Windows.Forms;
+using ADODB;
+using System.Diagnostics;
+using System.IO;
+using System.Data;
+
+
+
+/// <summary>
+/// Summary description for ExcelComponents.
+/// </summary>
+public class ExcelReportsComponent
+{
+    public string SourceDir;
+    public string DestinationDir;
+    public ExcelReportsComponent()
+    {
+        //
+        // TODO: Add constructor logic here
+        //
+    }
+
+    private void CheckUserDir()
+    {
+        if (!Directory.Exists(DestinationDir))
+            Directory.CreateDirectory(DestinationDir);
+    }
+
+    #region Using Recordset adodb object
+    public string CreateExcelReport(string FileName, string[] HeaderTitles,string[] ReportHeaderTypes, string UserName, out string DestFileName,int ReportType)
+    {
+        int processID = 0;    
+        SourceDir = ConfigurationManager.AppSettings["SourceExcelDirectory"].ToString();
+        DestFileName = "";
+        DestinationDir = SourceDir + "UsersReports\\" + UserName;
+        CheckUserDir();
+        string ExcelFileName = "";
+        string FirstFileTemp = DestinationDir + "\\" + FileName.Replace(".xlsx", "1.xlsx");
+
+
+        if (File.Exists(DestinationDir + "\\" + FileName))
+            File.Delete(DestinationDir + "\\" + FileName);
+
+
+        File.Copy(SourceDir + "\\emptyexcel.xlsx", FirstFileTemp, true);
+
+
+        // connection to excel as table 
+        ADODB.Connection Conn = new ADODB.Connection();
+        ADODB.Recordset objRSResult = null;
+       
+
+        Conn.Open(ConfigurationManager.ConnectionStrings["OleDBConnectionString"].ToString(), "", "", 0);
+        Conn.CursorLocation = ADODB.CursorLocationEnum.adUseClient;
+
+        object ReAff;
+        ADODB.Command myComm = new Command();
+
+        myComm.CommandText = "spGetDataForExcelReport";
+        myComm.CommandType = ADODB.CommandTypeEnum.adCmdStoredProc;
+        ADODB.Parameter Param = myComm.CreateParameter("@UserName", DataTypeEnum.adVarChar, ParameterDirectionEnum.adParamInput, 30, UserName);
+        myComm.Parameters.Append(Param);
+        ADODB.Parameter Param1 = myComm.CreateParameter("@ReportType", DataTypeEnum.adInteger, ParameterDirectionEnum.adParamInput, 0, ReportType);
+        myComm.Parameters.Append(Param1);
+       
+        myComm.ActiveConnection = Conn;
+
+        objRSResult = myComm.Execute(out ReAff);
+
+
+
+
+        Excel.Application xl;
+        Excel.Workbook wb;
+        Excel.Workbook wbModel;
+
+
+        System.Globalization.CultureInfo oldCI = System.Threading.Thread.CurrentThread.CurrentCulture;
+        System.Threading.Thread.CurrentThread.CurrentCulture = new System.Globalization.CultureInfo("en-US");
+        xl = new Excel.Application();
+   
+        try
+        {
+            string FirstFileName = DestinationDir + "\\" + FileName;
+
+
+           
+            xl.Visible = false;
+
+            bool isNotify = false;
+
+            wb = xl.Workbooks.Open(FirstFileTemp, 0, true, 5, "", "", true, Missing.Value, Missing.Value, Missing.Value, isNotify, Missing.Value, Missing.Value, Missing.Value, Missing.Value);
+
+
+
+            Excel.Sheets mysheets = wb.Worksheets;
+            Excel.Worksheet sheet = (Excel.Worksheet)mysheets.get_Item(1);
+            // get its name 
+            string SheetName = sheet.Name;
+
+            // insert data from record set to excel
+            Excel.Range myRange = (Excel.Range)sheet.Range[sheet.Cells[2, 1], sheet.Cells[2, HeaderTitles.Length]];  //sheet.get_Range("B4", "Z4");
+            int RowCount = objRSResult.RecordCount;
+            int ColumnCount = HeaderTitles.Length;
+            myRange.CopyFromRecordset(objRSResult, RowCount, ColumnCount);
+
+            wb.SaveAs(FirstFileName);
+            File.Delete(FirstFileTemp);
+
+            // open model source excel
+            wbModel = xl.Workbooks.Open(FirstFileName, 0, true, 5, "", "", true, Missing.Value, Missing.Value, Missing.Value, isNotify, Missing.Value, Missing.Value, Missing.Value, Missing.Value);
+
+            Excel.Sheets Modelws = wbModel.Worksheets;
+            Excel.Worksheet currentsheet = (Excel.Worksheet)Modelws.get_Item(1);
+
+            DestFileName = FileName.Replace(" ", "_").Replace(".xlsx","") + "_" + DateTime.Now.ToString("ddMMyyyy_HHmmss") + ".xlsx";
+
+            string UserFile = DestinationDir + "\\" + DestFileName;
+
+        
+
+            //currentsheet.Cells[1, 7] = "משתמש: ";
+            //currentsheet.Cells[1, 6] = ""; //GlobalVar.UserFullName;
+            //currentsheet.Cells[1, 5] = "תאריך הפקה: ";
+            //currentsheet.Cells[1, 4] = DateTime.Now.ToString("MM/dd/yyyy");
+            //currentsheet.Cells[1, 3] = "סיווג: ";
+            //currentsheet.Cells[1, 2] = "עיסקי";
+            //((Excel.Range)currentsheet.Cells[1, 1]).Columns.HorizontalAlignment = Excel.XlHAlign.xlHAlignRight;
+            //SetColumnWidth(currentsheet, 7, 15, 1);
+            //SetColumnWidth(currentsheet, 6, 15, 1);
+            //SetColumnWidth(currentsheet, 5, 15, 1);
+            //SetColumnWidth(currentsheet, 4, 15, 1);
+            //SetColumnWidth(currentsheet, 3, 15, 1);
+            //SetColumnWidth(currentsheet, 2, 15, 1);
+
+            for (int Index = 0; Index < HeaderTitles.Length; Index++)
+            {
+                currentsheet.Cells[1, Index + 1] = HeaderTitles[Index];
+                SetColumnWidth(currentsheet, Index + 1, 15, 1);
+                switch (ReportHeaderTypes[Index].ToLower())
+                {
+                    case "d": ((Excel.Range)currentsheet.Range[currentsheet.Cells[2, Index + 1], currentsheet.Cells[RowCount + 1, Index + 1]]).EntireColumn.NumberFormat = "DD/MM/YYYY";
+                        break;
+                    case "n0": ((Excel.Range)currentsheet.Range[currentsheet.Cells[2, Index + 1], currentsheet.Cells[RowCount + 1, Index + 1]]).EntireColumn.NumberFormat = "#,##0";
+                        break;
+                    case "n2": ((Excel.Range)currentsheet.Range[currentsheet.Cells[2, Index + 1], currentsheet.Cells[RowCount + 1, Index + 1]]).EntireColumn.NumberFormat = "#,##0.00";
+                        break;
+                    default: ((Excel.Range)currentsheet.Range[currentsheet.Cells[2, Index + 1], currentsheet.Cells[RowCount + 1, Index + 1]]).EntireColumn.NumberFormat = "Text";
+                        break;
+                }
+                ;
+            }
+
+
+            Excel.Range r = (Excel.Range)currentsheet.Range[currentsheet.Cells[1, 1], currentsheet.Cells[1, HeaderTitles.Length ]]; // currentsheet.get_Range("B3", "M3");
+
+            r.EntireRow.AutoFit();
+            r.EntireRow.Font.Color = System.Drawing.ColorTranslator.ToOle(System.Drawing.Color.White);
+            r.Interior.Color = System.Drawing.ColorTranslator.ToOle(System.Drawing.Color.DarkBlue);
+            r.VerticalAlignment = Excel.XlVAlign.xlVAlignTop;
+
+
+            bool isSave = false;
+            wbModel.SaveCopyAs(UserFile);
+            wbModel.Close(isSave, null, null);
+            ExcelFileName = UserFile;
+            objRSResult.Close();
+            objRSResult = null;
+            xl.Quit();
+            Conn.Close();
+            Conn = null;
+
+            // open user excel
+           //  wbModel = xl.Workbooks.Open(UserFile, 0, true, 5, "", "", true, Missing.Value, Missing.Value, Missing.Value, isNotify, Missing.Value, Missing.Value, Missing.Value, Missing.Value);
+
+
+
+           // xl.Visible = true;
+            GeneralFunctions obj = new GeneralFunctions();
+            processID = obj.GetExcelProcessId(xl);
+            if (processID != 0)
+            {
+                try
+                {
+                    Process process = Process.GetProcessById(processID);
+                    if (process != null)
+                        process.Kill();
+                }
+                catch
+                {
+
+                }
+            }
+
+        }
+        catch (Exception theException)
+        {
+            GeneralFunctions obj = new GeneralFunctions();
+            processID = obj.GetExcelProcessId(xl);
+            if (processID != 0)
+            {
+                try
+                {
+                    Process process = Process.GetProcessById(processID);
+                    if (process != null)
+                        process.Kill();
+                }
+                catch
+                {
+
+                }
+            }
+            //-----------------------------------------------
+            // kill process for asp_wp 
+            //Process[] proccesslist = Process.GetProcessesByName("aspnet_wp");
+            //foreach (Process myprocess in proccesslist)
+            //{
+            //    myprocess.Kill();
+            //}
+            //-------------------------------------------
+        }
+        finally
+        {
+
+           
+
+
+        }
+
+
+        System.Threading.Thread.CurrentThread.CurrentCulture = oldCI;
+        return ExcelFileName;
+    }
+
+
+    #endregion
+
+  
+
+
+
+    private static void SetColumnWidth(Excel.Worksheet ws, int col, int width, int row)
+    {
+        ((Excel.Range)ws.Cells[row, col]).EntireColumn.ColumnWidth = width;
+        ((Excel.Range)ws.Cells[row, col]).Columns.Font.Bold = true;
+        ((Excel.Range)ws.Cells[row, col]).WrapText = true;
+
+    }
+    private static void SetColumnWidthNoBold(Excel.Worksheet ws, int col, int width, int row)
+    {
+        ((Excel.Range)ws.Cells[row, col]).EntireColumn.ColumnWidth = width;
+        ((Excel.Range)ws.Cells[row, col]).WrapText = true;
+
+    }
+    private static void SetRowHeigth(Excel.Worksheet ws, int col, int height, int row)
+    {
+        ((Excel.Range)ws.Cells[row, col]).RowHeight = height;
+        ((Excel.Range)ws.Cells[row, col]).Columns.Font.Bold = true;
+
+    }
+    // autofit to content
+    private static void AutoFitColumn(Excel.Worksheet ws, int col)
+    { ((Excel.Range)ws.Cells[1, col]).EntireColumn.AutoFit(); }
+
+
+}

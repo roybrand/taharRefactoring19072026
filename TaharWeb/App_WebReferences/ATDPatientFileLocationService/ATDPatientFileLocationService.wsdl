@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://www.clalit.org.il/ATDPatientFileLocation/1.0" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://www.clalit.org.il/ATDPatientFileLocation/1.0" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://www.clalit.org.il/ATDPatientFileLocation/1.0">
+      <s:element name="ATDPatientFileLocationRequest">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="MessageInfo" type="tns:ATDPatientFileLocation.MessageInfo" />
+            <s:element minOccurs="0" maxOccurs="1" name="Parameters" type="tns:ATDPatientFileLocation.Parameters" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ATDPatientFileLocation.MessageInfo">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="RequestID" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="RequestDatetime" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="RequestingApplication" type="s:unsignedInt" />
+          <s:element minOccurs="0" maxOccurs="1" name="ServingApplication" type="s:unsignedInt" />
+          <s:element minOccurs="1" maxOccurs="1" name="RequestingSite" type="s:unsignedInt" />
+          <s:element minOccurs="0" maxOccurs="1" name="RequestingSiteName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ServingSite" type="s:unsignedInt" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserCode" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="UnitCode" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ATDPatientFileLocation.Parameters">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="PatientId" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="LastName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FirstName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FatherName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="BirthDate" type="s:date" />
+          <s:element minOccurs="0" maxOccurs="1" name="Sex" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="ArchiveCode" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="FileType" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="ATDPatientFileLocationResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="StatusCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="StatusDescription" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="MessageInfo" type="tns:ATDPatientFileLocation.MessageInfo" />
+            <s:element minOccurs="0" maxOccurs="1" name="Results" type="tns:ATDPatientFileLocation.Results" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ATDPatientFileLocation.Results">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="EmergencyRoomLastVisit" type="s:date" />
+          <s:element minOccurs="0" maxOccurs="1" name="HospitalizationLastVisit" type="s:date" />
+          <s:element minOccurs="0" maxOccurs="1" name="OutpatientClinicLastVisit" type="s:date" />
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Result" type="tns:ATDPatientFileLocation.Result" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ATDPatientFileLocation.Result">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="FileType" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="ArchiveCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ArchiveDesc" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="SiteCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteDesc" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="LocationCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="LocationDesc" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ReasonFileNotInPlaceCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ReasonFileNotInPlaceDesc" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="ATDPatientFileLocationQuerySoapIn">
+    <wsdl:part name="ATDPatientFileLocationQueryRequest" element="tns:ATDPatientFileLocationRequest" />
+  </wsdl:message>
+  <wsdl:message name="ATDPatientFileLocationQuerySoapOut">
+    <wsdl:part name="ATDPatientFileLocationQueryResult" element="tns:ATDPatientFileLocationResponse" />
+  </wsdl:message>
+  <wsdl:portType name="ATDPatientFileLocationService">
+    <wsdl:operation name="ATDPatientFileLocationQuery">
+      <wsdl:input message="tns:ATDPatientFileLocationQuerySoapIn" />
+      <wsdl:output message="tns:ATDPatientFileLocationQuerySoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="ATDPatientFileLocationService" type="tns:ATDPatientFileLocationService">
+    <wsdl:documentation>
+      <wsi:Claim conformsTo="http://ws-i.org/profiles/basic/1.1" xmlns:wsi="http://ws-i.org/schemas/conformanceClaim/" />
+    </wsdl:documentation>
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ATDPatientFileLocationQuery">
+      <soap:operation soapAction="http://www.clalit.org.il/ATDPatientFileLocation/1.0/ATDPatientFileLocationQuery" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="ATDPatientFileLocationService">
+    <wsdl:port name="ATDPatientFileLocationService" binding="tns:ATDPatientFileLocationService">
+      <soap:address location="http://onlinetest:8089/Clalit.ATDPatientFileLocation/ATDPatientFileLocationService.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

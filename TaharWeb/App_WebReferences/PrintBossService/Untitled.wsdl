@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap1="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tns="http://xmlns.example.com/1560873786898" xmlns:ns0="http://www.clalit.org.il/PrintBos/PrintBosQuery/1.0" name="Untitled" targetNamespace="http://xmlns.example.com/1560873786898" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xs:schema xmlns="http://www.clalit.org.il/PrintBos/PrintBosQuery/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" attributeFormDefault="unqualified" elementFormDefault="qualified" targetNamespace="http://www.clalit.org.il/PrintBos/PrintBosQuery/1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+      <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+      <xs:complexType name="Credentials">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Password" type="xs:string" />
+          <xs:element minOccurs="0" name="Token" type="xs:string" />
+          <xs:element minOccurs="0" name="UserName" type="xs:string" />
+        </xs:sequence>
+      </xs:complexType>
+      <xs:complexType name="MessageInfo">
+        <xs:sequence>
+          <xs:element name="RequestID" type="xs:string" />
+          <xs:element name="RequestDatetime" type="xs:dateTime" />
+          <xs:element name="RequestingApplication" type="xs:int" />
+          <xs:element name="ServingApplication" type="xs:int" />
+          <xs:element name="RequestingSite" type="xs:int" />
+          <xs:element name="ServingSite" type="xs:int" />
+        </xs:sequence>
+      </xs:complexType>
+      <xs:complexType name="Parameters">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Credentials" type="ns0:Credentials" />
+          <xs:element minOccurs="0" name="timeout" type="xs:string" />
+          <xs:element name="Jobs" type="ns0:Request.Jobs" />
+        </xs:sequence>
+      </xs:complexType>
+      <xs:complexType name="Request.ControlData">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="item">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element minOccurs="0" name="Name" type="xs:string" />
+                <xs:element minOccurs="0" name="Value" type="xs:string" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:sequence>
+      </xs:complexType>
+      <xs:complexType name="Request.Job">
+        <xs:sequence>
+          <xs:element name="body" type="xs:string" />
+          <xs:element minOccurs="0" name="compressedContent" type="xs:string" />
+          <xs:element minOccurs="0" name="compressedReplyContent" type="xs:string" />
+          <xs:element minOccurs="0" name="contentEncoding" type="xs:string" />
+          <xs:element minOccurs="0" name="DocName" type="xs:string" />
+          <xs:element minOccurs="0" name="FilePath" type="xs:string" />
+          <xs:element minOccurs="0" name="ControlData" type="ns0:Request.ControlData" />
+          <xs:element minOccurs="0" name="queueName" type="xs:string" />
+          <xs:element minOccurs="0" name="userName" type="xs:string" />
+          <xs:element minOccurs="0" name="typeOfReplyTransmission" type="xs:string" />
+          <xs:element minOccurs="0" name="typeOfTransmission" type="xs:string" />
+        </xs:sequence>
+      </xs:complexType>
+      <xs:complexType name="Request.Jobs">
+        <xs:sequence>
+          <xs:element maxOccurs="unbounded" name="job" type="ns0:Request.Job" />
+        </xs:sequence>
+      </xs:complexType>
+      <xs:complexType name="Response.SingleResult">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="body" type="xs:string" />
+          <xs:element minOccurs="0" name="byteStream" type="xs:string" />
+          <xs:element minOccurs="0" name="compressedContent" type="xs:string" />
+          <xs:element minOccurs="0" name="contentEncoding" type="xs:string" />
+          <xs:element minOccurs="0" name="filePath" type="xs:string" />
+          <xs:element minOccurs="0" name="hasRendersDetails" type="xs:string" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="infoItems" type="xs:string" />
+          <xs:element minOccurs="0" name="jobId" type="xs:string" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="rendersDetails" type="xs:string" />
+          <xs:element minOccurs="0" name="statusCode" type="xs:string" />
+          <xs:element minOccurs="0" name="statusMessage" type="xs:string" />
+          <xs:element minOccurs="0" name="totalPages" type="xs:string" />
+          <xs:element minOccurs="0" name="typeOfOutput" type="xs:string" />
+          <xs:element minOccurs="0" name="typeOfTransmission" type="xs:string" />
+        </xs:sequence>
+      </xs:complexType>
+      <xs:element name="ProcessRequestSyncRequest">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="MessageInfo" type="ns0:MessageInfo" />
+            <xs:element name="Parameters" type="ns0:Parameters" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="ProcessRequestSyncResponse">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="StatusCode" type="xs:string" />
+            <xs:element name="StatusDescription" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="unbounded" name="PBPackageIDs" type="xs:string" />
+            <xs:element minOccurs="0" name="PBRequestId" type="xs:string" />
+            <xs:element minOccurs="0" name="PBResponseType" type="xs:string" />
+            <xs:element minOccurs="0" name="PBStatusCode" type="xs:string" />
+            <xs:element minOccurs="0" name="PBStatusMessage" type="xs:string" />
+            <xs:element minOccurs="0" name="PBStackTrace" type="xs:string" />
+            <xs:element minOccurs="0" name="ServerIP" type="xs:string" />
+            <xs:element minOccurs="0" name="MessageInfo" type="ns0:MessageInfo" />
+            <xs:element minOccurs="0" name="Results">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element minOccurs="0" maxOccurs="unbounded" name="Result" type="ns0:Response.SingleResult" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="Response.SingleResult">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element minOccurs="0" name="body" type="xs:string" />
+            <xs:element minOccurs="0" name="byteStream" type="xs:base64Binary" />
+            <xs:element minOccurs="0" name="compressedContent" type="xs:boolean" />
+            <xs:element minOccurs="0" name="contentEncoding" type="xs:string" />
+            <xs:element minOccurs="0" name="filePath" type="xs:string" />
+            <xs:element minOccurs="0" name="hasRendersDetails" type="xs:boolean" />
+            <xs:element minOccurs="0" maxOccurs="unbounded" name="infoItems" type="xs:string" />
+            <xs:element minOccurs="0" name="jobId" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="unbounded" name="rendersDetails" type="xs:string" />
+            <xs:element minOccurs="0" name="statusCode" type="xs:string" />
+            <xs:element minOccurs="0" name="statusMessage" type="xs:string" />
+            <xs:element minOccurs="0" name="totalPages" type="xs:string" />
+            <xs:element minOccurs="0" name="typeOfOutput" type="xs:string" />
+            <xs:element minOccurs="0" name="typeOfTransmission" type="xs:string" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:schema>
+    <schema attributeFormDefault="qualified" elementFormDefault="unqualified" targetNamespace="http://www.w3.org/XML/1998/namespace" xmlns="http://www.w3.org/2001/XMLSchema">
+      <attribute name="base" type="anyURI" />
+      <attribute name="id" type="ID" />
+      <attribute name="lang">
+        <simpleType>
+          <union memberTypes="language">
+            <simpleType>
+              <restriction base="string">
+                <length value="0" />
+              </restriction>
+            </simpleType>
+          </union>
+        </simpleType>
+      </attribute>
+      <attribute default="preserve" name="space">
+        <simpleType>
+          <restriction base="NCName">
+            <enumeration value="default" />
+            <enumeration value="preserve" />
+          </restriction>
+        </simpleType>
+      </attribute>
+      <attributeGroup name="specialAttrs">
+        <attribute ref="xml:base" />
+        <attribute ref="xml:id" />
+        <attribute ref="xml:lang" />
+        <attribute default="preserve" ref="xml:space" />
+      </attributeGroup>
+    </schema>
+  </wsdl:types>
+  <wsdl:message name="ProcessSyncRequest">
+    <wsdl:part name="Request" element="ns0:ProcessRequestSyncRequest" />
+  </wsdl:message>
+  <wsdl:message name="ProcessSyncResponse">
+    <wsdl:part name="Response" element="ns0:ProcessRequestSyncResponse" />
+  </wsdl:message>
+  <wsdl:portType name="ProcessSyncPT">
+    <wsdl:operation name="ProcessSync">
+      <wsdl:input message="tns:ProcessSyncRequest" />
+      <wsdl:output message="tns:ProcessSyncResponse" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="ProcessSyncPTSecureBinding" type="tns:ProcessSyncPT">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ProcessSync">
+      <soap:operation soapAction="http://clalit.org.il/DigitalSignService/1.0/ProcessrequestSync" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" parts="Request" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" parts="Response" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="ProcessSyncPTBinding" type="tns:ProcessSyncPT">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ProcessSync">
+      <soap:operation soapAction="http://clalit.org.il/DigitalSignService/1.0/ProcessrequestSync" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" parts="Request" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" parts="Response" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="DigitalSignService.serviceagent">
+    <wsdl:port name="ProcessSyncPTSecure" binding="tns:ProcessSyncPTSecureBinding">
+      <soap:address location="https://tiblb2centerp01.clalit.org.il:43012/Processes/Starters/DigitalSignService_HTTPS/ProcessSync" />
+    </wsdl:port>
+    <wsdl:port name="ProcessSyncPT" binding="tns:ProcessSyncPTBinding">
+      <soap:address location="http://tiblb2centerp01.clalit.org.il:43010/Processes/Starters/DigitalSignService_HTTP/ProcessSync" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

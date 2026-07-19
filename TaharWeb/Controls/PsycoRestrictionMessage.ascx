@@ -1,0 +1,2 @@
+﻿<%@ Control Language="C#" AutoEventWireup="true" CodeFile="PsycoRestrictionMessage.ascx.cs" Inherits="Controls_PsycoRestrictionMessage" %>
+<asp:Label ID="lblMessagePsyc" Text="אין למסור מידע פסיכיאטרי" BackColor="Yellow" CssClass="MapFatherRed" runat="server" Visible="false"></asp:Label>

@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsDTMs" targetNamespace="http://tempuri.org/dsDTMs.xsd" xmlns:mstns="http://tempuri.org/dsDTMs.xsd" xmlns="http://tempuri.org/dsDTMs.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsDTMs" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_DataSetName="dsDTMs" msprop:Generator_UserDSName="dsDTMs">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DTMs" msprop:Generator_TableClassName="DTMsDataTable" msprop:Generator_TableVarName="tableDTMs" msprop:Generator_TablePropName="DTMs" msprop:Generator_RowDeletingName="DTMsRowDeleting" msprop:Generator_UserTableName="DTMs" msprop:Generator_RowChangingName="DTMsRowChanging" msprop:Generator_RowEvHandlerName="DTMsRowChangeEventHandler" msprop:Generator_RowDeletedName="DTMsRowDeleted" msprop:Generator_RowEvArgName="DTMsRowChangeEvent" msprop:Generator_RowChangedName="DTMsRowChanged" msprop:Generator_RowClassName="DTMsRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DTMCode" msprop:Generator_ColumnVarNameInTable="columnDTMCode" msprop:Generator_ColumnPropNameInRow="DTMCode" msprop:Generator_ColumnPropNameInTable="DTMCodeColumn" msprop:Generator_UserColumnName="DTMCode" type="xs:int" default="0" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DTMSearchParams" msprop:Generator_TableClassName="DTMSearchParamsDataTable" msprop:Generator_TableVarName="tableDTMSearchParams" msprop:Generator_TablePropName="DTMSearchParams" msprop:Generator_RowDeletingName="DTMSearchParamsRowDeleting" msprop:Generator_UserTableName="DTMSearchParams" msprop:Generator_RowChangingName="DTMSearchParamsRowChanging" msprop:Generator_RowEvHandlerName="DTMSearchParamsRowChangeEventHandler" msprop:Generator_RowDeletedName="DTMSearchParamsRowDeleted" msprop:Generator_RowEvArgName="DTMSearchParamsRowChangeEvent" msprop:Generator_RowChangedName="DTMSearchParamsRowChanged" msprop:Generator_RowClassName="DTMSearchParamsRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="RequesterRowID" msprop:Generator_ColumnVarNameInTable="columnRequesterRowID" msprop:Generator_ColumnPropNameInRow="RequesterRowID" msprop:Generator_ColumnPropNameInTable="RequesterRowIDColumn" msprop:Generator_UserColumnName="RequesterRowID" type="xs:int" minOccurs="0" />
+              <xs:element name="Status" msprop:Generator_ColumnVarNameInTable="columnStatus" msprop:Generator_ColumnPropNameInRow="Status" msprop:Generator_ColumnPropNameInTable="StatusColumn" msprop:Generator_UserColumnName="Status" type="xs:int" minOccurs="0" />
+              <xs:element name="SearchType" msprop:Generator_ColumnVarNameInTable="columnSearchType" msprop:Generator_ColumnPropNameInRow="SearchType" msprop:Generator_ColumnPropNameInTable="SearchTypeColumn" msprop:Generator_UserColumnName="SearchType" type="xs:int" minOccurs="0" />
+              <xs:element name="MosadCode" msprop:Generator_ColumnVarNameInTable="columnMosadCode" msprop:Generator_ColumnPropNameInRow="MosadCode" msprop:Generator_ColumnPropNameInTable="MosadCodeColumn" msprop:Generator_UserColumnName="MosadCode" type="xs:int" minOccurs="0" />
+              <xs:element name="DateType" msprop:Generator_ColumnVarNameInTable="columnDateType" msprop:Generator_ColumnPropNameInRow="DateType" msprop:Generator_ColumnPropNameInTable="DateTypeColumn" msprop:Generator_UserColumnName="DateType" type="xs:int" minOccurs="0" />
+              <xs:element name="SumType" msprop:Generator_ColumnVarNameInTable="columnSumType" msprop:Generator_ColumnPropNameInRow="SumType" msprop:Generator_ColumnPropNameInTable="SumTypeColumn" msprop:Generator_UserColumnName="SumType" type="xs:int" minOccurs="0" />
+              <xs:element name="PaymentSug" msprop:Generator_ColumnVarNameInTable="columnPaymentSug" msprop:Generator_ColumnPropNameInRow="PaymentSug" msprop:Generator_ColumnPropNameInTable="PaymentSugColumn" msprop:Generator_UserColumnName="PaymentSug" type="xs:int" minOccurs="0" />
+              <xs:element name="RequesterGroup" msprop:Generator_ColumnVarNameInTable="columnRequesterGroup" msprop:Generator_ColumnPropNameInRow="RequesterGroup" msprop:Generator_ColumnPropNameInTable="RequesterGroupColumn" msprop:Generator_UserColumnName="RequesterGroup" type="xs:int" minOccurs="0" />
+              <xs:element name="SearchValue" msprop:Generator_ColumnVarNameInTable="columnSearchValue" msprop:Generator_ColumnPropNameInRow="SearchValue" msprop:Generator_ColumnPropNameInTable="SearchValueColumn" msprop:Generator_UserColumnName="SearchValue" type="xs:string" minOccurs="0" />
+              <xs:element name="FromDate" msprop:Generator_ColumnVarNameInTable="columnFromDate" msprop:Generator_ColumnPropNameInRow="FromDate" msprop:Generator_ColumnPropNameInTable="FromDateColumn" msprop:Generator_UserColumnName="FromDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="ToDate" msprop:Generator_ColumnVarNameInTable="columnToDate" msprop:Generator_ColumnPropNameInRow="ToDate" msprop:Generator_ColumnPropNameInTable="ToDateColumn" msprop:Generator_UserColumnName="ToDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="SumFrom" msprop:Generator_ColumnVarNameInTable="columnSumFrom" msprop:Generator_ColumnPropNameInRow="SumFrom" msprop:Generator_ColumnPropNameInTable="SumFromColumn" msprop:Generator_UserColumnName="SumFrom" type="xs:decimal" minOccurs="0" />
+              <xs:element name="SumTo" msprop:Generator_ColumnVarNameInTable="columnSumTo" msprop:Generator_ColumnPropNameInRow="SumTo" msprop:Generator_ColumnPropNameInTable="SumToColumn" msprop:Generator_UserColumnName="SumTo" type="xs:decimal" minOccurs="0" />
+              <xs:element name="RequesterName" msprop:Generator_ColumnVarNameInTable="columnRequesterName" msprop:Generator_ColumnPropNameInRow="RequesterName" msprop:Generator_ColumnPropNameInTable="RequesterNameColumn" msprop:Generator_UserColumnName="RequesterName" type="xs:string" minOccurs="0" />
+              <xs:element name="StatusDesc" msprop:Generator_ColumnVarNameInTable="columnStatusDesc" msprop:Generator_ColumnPropNameInRow="StatusDesc" msprop:Generator_ColumnPropNameInTable="StatusDescColumn" msprop:Generator_UserColumnName="StatusDesc" type="xs:string" minOccurs="0" />
+              <xs:element name="SearchTypeDesc" msprop:Generator_ColumnVarNameInTable="columnSearchTypeDesc" msprop:Generator_ColumnPropNameInRow="SearchTypeDesc" msprop:Generator_ColumnPropNameInTable="SearchTypeDescColumn" msprop:Generator_UserColumnName="SearchTypeDesc" type="xs:string" minOccurs="0" />
+              <xs:element name="MosadDesc" msprop:Generator_ColumnVarNameInTable="columnMosadDesc" msprop:Generator_ColumnPropNameInRow="MosadDesc" msprop:Generator_ColumnPropNameInTable="MosadDescColumn" msprop:Generator_UserColumnName="MosadDesc" type="xs:string" minOccurs="0" />
+              <xs:element name="DateTypeDesc" msprop:Generator_ColumnVarNameInTable="columnDateTypeDesc" msprop:Generator_ColumnPropNameInRow="DateTypeDesc" msprop:Generator_ColumnPropNameInTable="DateTypeDescColumn" msprop:Generator_UserColumnName="DateTypeDesc" type="xs:string" minOccurs="0" />
+              <xs:element name="SumTypeDesc" msprop:Generator_ColumnVarNameInTable="columnSumTypeDesc" msprop:Generator_ColumnPropNameInRow="SumTypeDesc" msprop:Generator_ColumnPropNameInTable="SumTypeDescColumn" msprop:Generator_UserColumnName="SumTypeDesc" type="xs:string" minOccurs="0" />
+              <xs:element name="PaymentSugDesc" msprop:Generator_ColumnVarNameInTable="columnPaymentSugDesc" msprop:Generator_ColumnPropNameInRow="PaymentSugDesc" msprop:Generator_ColumnPropNameInTable="PaymentSugDescColumn" msprop:Generator_UserColumnName="PaymentSugDesc" type="xs:string" minOccurs="0" />
+              <xs:element name="RequesterGroupDesc" msprop:Generator_ColumnVarNameInTable="columnRequesterGroupDesc" msprop:Generator_ColumnPropNameInRow="RequesterGroupDesc" msprop:Generator_ColumnPropNameInTable="RequesterGroupDescColumn" msprop:Generator_UserColumnName="RequesterGroupDesc" type="xs:string" minOccurs="0" />
+              <xs:element name="ReportType" msprop:Generator_ColumnVarNameInTable="columnReportType" msprop:Generator_ColumnPropNameInRow="ReportType" msprop:Generator_ColumnPropNameInTable="ReportTypeColumn" msprop:Generator_UserColumnName="ReportType" type="xs:int" minOccurs="0" />
+              <xs:element name="ReportTypeDesc" msprop:Generator_ColumnVarNameInTable="columnReportTypeDesc" msprop:Generator_ColumnPropNameInRow="ReportTypeDesc" msprop:Generator_ColumnPropNameInTable="ReportTypeDescColumn" msprop:Generator_UserColumnName="ReportTypeDesc" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

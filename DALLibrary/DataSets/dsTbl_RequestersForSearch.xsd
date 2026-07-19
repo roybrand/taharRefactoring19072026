@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsTbl_RequestersForSearch" targetNamespace="http://tempuri.org/dsTbl_RequestersForSearch.xsd" xmlns:mstns="http://tempuri.org/dsTbl_RequestersForSearch.xsd" xmlns="http://tempuri.org/dsTbl_RequestersForSearch.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsTbl_RequestersForSearch" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="dsTbl_RequestersForSearch" msprop:Generator_UserDSName="dsTbl_RequestersForSearch">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Tbl_RequestersForSearch" msprop:Generator_TableClassName="Tbl_RequestersForSearchDataTable" msprop:Generator_RowEvArgName="Tbl_RequestersForSearchRowChangeEvent" msprop:Generator_TableVarName="tableTbl_RequestersForSearch" msprop:Generator_TablePropName="Tbl_RequestersForSearch" msprop:Generator_RowDeletingName="Tbl_RequestersForSearchRowDeleting" msprop:Generator_UserTableName="Tbl_RequestersForSearch" msprop:Generator_RowChangingName="Tbl_RequestersForSearchRowChanging" msprop:Generator_RowDeletedName="Tbl_RequestersForSearchRowDeleted" msprop:Generator_RowChangedName="Tbl_RequestersForSearchRowChanged" msprop:Generator_RowEvHandlerName="Tbl_RequestersForSearchRowChangeEventHandler" msprop:Generator_RowClassName="Tbl_RequestersForSearchRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Mosad" msprop:Generator_ColumnVarNameInTable="columnMosad" msprop:Generator_ColumnPropNameInRow="Mosad" msprop:Generator_ColumnPropNameInTable="MosadColumn" msprop:Generator_UserColumnName="Mosad" type="xs:int" minOccurs="0" />
+              <xs:element name="RequesterGroup" msprop:Generator_ColumnVarNameInTable="columnRequesterGroup" msprop:Generator_ColumnPropNameInRow="RequesterGroup" msprop:Generator_ColumnPropNameInTable="RequesterGroupColumn" msprop:Generator_UserColumnName="RequesterGroup" type="xs:int" minOccurs="0" />
+              <xs:element name="RequesterName" msprop:Generator_ColumnVarNameInTable="columnRequesterName" msprop:Generator_ColumnPropNameInRow="RequesterName" msprop:Generator_ColumnPropNameInTable="RequesterNameColumn" msprop:Generator_UserColumnName="RequesterName" type="xs:string" minOccurs="0" />
+              <xs:element name="isPermanent" msprop:Generator_ColumnVarNameInTable="columnisPermanent" msprop:Generator_ColumnPropNameInRow="isPermanent" msprop:Generator_ColumnPropNameInTable="isPermanentColumn" msprop:Generator_UserColumnName="isPermanent" type="xs:unsignedByte" minOccurs="0" />
+              <xs:element name="isPermanentDesc" msprop:Generator_ColumnVarNameInTable="columnisPermanentDesc" msprop:Generator_ColumnPropNameInRow="isPermanentDesc" msprop:Generator_ColumnPropNameInTable="isPermanentDescColumn" msprop:Generator_UserColumnName="isPermanentDesc" type="xs:string" minOccurs="0" />
+              <xs:element name="isDebt" msprop:Generator_ColumnVarNameInTable="columnisDebt" msprop:Generator_ColumnPropNameInRow="isDebt" msprop:Generator_ColumnPropNameInTable="isDebtColumn" msprop:Generator_UserColumnName="isDebt" type="xs:unsignedByte" minOccurs="0" />
+              <xs:element name="isDebtDesc" msprop:Generator_ColumnVarNameInTable="columnisDebtDesc" msprop:Generator_ColumnPropNameInRow="isDebtDesc" msprop:Generator_ColumnPropNameInTable="isDebtDescColumn" msprop:Generator_UserColumnName="isDebtDesc" type="xs:string" minOccurs="0" />
+              <xs:element name="OrderByText" msprop:Generator_ColumnVarNameInTable="columnOrderByText" msprop:Generator_ColumnPropNameInRow="OrderByText" msprop:Generator_ColumnPropNameInTable="OrderByTextColumn" msprop:Generator_UserColumnName="OrderByText" type="xs:string" minOccurs="0" />
+              <xs:element name="RequesterGroupDesc" msprop:Generator_ColumnVarNameInTable="columnRequesterGroupDesc" msprop:Generator_ColumnPropNameInRow="RequesterGroupDesc" msprop:Generator_ColumnPropNameInTable="RequesterGroupDescColumn" msprop:Generator_UserColumnName="RequesterGroupDesc" type="xs:string" default="" minOccurs="0" />
+              <xs:element name="isDeleted" msprop:Generator_ColumnVarNameInTable="columnisDeleted" msprop:Generator_ColumnPropNameInRow="isDeleted" msprop:Generator_ColumnPropNameInTable="isDeletedColumn" msprop:Generator_UserColumnName="isDeleted" type="xs:unsignedByte" minOccurs="0" />
+              <xs:element name="isDeletedDesc" msprop:Generator_ColumnVarNameInTable="columnisDeletedDesc" msprop:Generator_ColumnPropNameInRow="isDeletedDesc" msprop:Generator_ColumnPropNameInTable="isDeletedDescColumn" msprop:Generator_UserColumnName="isDeletedDesc" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

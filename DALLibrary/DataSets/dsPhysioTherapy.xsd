@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsPhysioTherapy" targetNamespace="http://tempuri.org/dsPhysioTherapy.xsd" xmlns:mstns="http://tempuri.org/dsPhysioTherapy.xsd" xmlns="http://tempuri.org/dsPhysioTherapy.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsPhysioTherapy" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="dsPhysioTherapy" msprop:Generator_UserDSName="dsPhysioTherapy">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="PhysioTherapy" msprop:Generator_TableClassName="PhysioTherapyDataTable" msprop:Generator_TableVarName="tablePhysioTherapy" msprop:Generator_RowChangedName="PhysioTherapyRowChanged" msprop:Generator_TablePropName="PhysioTherapy" msprop:Generator_RowDeletingName="PhysioTherapyRowDeleting" msprop:Generator_RowChangingName="PhysioTherapyRowChanging" msprop:Generator_RowEvHandlerName="PhysioTherapyRowChangeEventHandler" msprop:Generator_RowDeletedName="PhysioTherapyRowDeleted" msprop:Generator_RowClassName="PhysioTherapyRow" msprop:Generator_UserTableName="PhysioTherapy" msprop:Generator_RowEvArgName="PhysioTherapyRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="VisitNumber" msprop:Generator_ColumnVarNameInTable="columnVisitNumber" msprop:Generator_ColumnPropNameInRow="VisitNumber" msprop:Generator_ColumnPropNameInTable="VisitNumberColumn" msprop:Generator_UserColumnName="VisitNumber" type="xs:int" minOccurs="0" />
+              <xs:element name="UnitCode" msprop:Generator_ColumnVarNameInTable="columnUnitCode" msprop:Generator_ColumnPropNameInRow="UnitCode" msprop:Generator_ColumnPropNameInTable="UnitCodeColumn" msprop:Generator_UserColumnName="UnitCode" type="xs:int" minOccurs="0" />
+              <xs:element name="UnitDesc" msprop:Generator_ColumnVarNameInTable="columnUnitDesc" msprop:Generator_ColumnPropNameInRow="UnitDesc" msprop:Generator_ColumnPropNameInTable="UnitDescColumn" msprop:Generator_UserColumnName="UnitDesc" type="xs:string" minOccurs="0" />
+              <xs:element name="EntranceDate" msprop:Generator_ColumnVarNameInTable="columnEntranceDate" msprop:Generator_ColumnPropNameInRow="EntranceDate" msprop:Generator_ColumnPropNameInTable="EntranceDateColumn" msprop:Generator_UserColumnName="EntranceDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Mosad" msprop:Generator_ColumnVarNameInTable="columnMosad" msprop:Generator_ColumnPropNameInRow="Mosad" msprop:Generator_ColumnPropNameInTable="MosadColumn" msprop:Generator_UserColumnName="Mosad" type="xs:int" minOccurs="0" />
+              <xs:element name="MosadName" msprop:Generator_ColumnVarNameInTable="columnMosadName" msprop:Generator_ColumnPropNameInRow="MosadName" msprop:Generator_ColumnPropNameInTable="MosadNameColumn" msprop:Generator_UserColumnName="MosadName" type="xs:string" minOccurs="0" />
+              <xs:element name="isChecked" msprop:Generator_ColumnVarNameInTable="columnisChecked" msprop:Generator_ColumnPropNameInRow="isChecked" msprop:Generator_ColumnPropNameInTable="isCheckedColumn" msprop:Generator_UserColumnName="isChecked" type="xs:boolean" minOccurs="0" />
+              <xs:element name="MikumFileGroupDesc" msprop:Generator_ColumnVarNameInTable="columnMikumFileGroupDesc" msprop:Generator_ColumnPropNameInRow="MikumFileGroupDesc" msprop:Generator_ColumnPropNameInTable="MikumFileGroupDescColumn" msprop:Generator_UserColumnName="MikumFileGroupDesc" type="xs:string" default="" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="PhysioVisits" msprop:Generator_TableClassName="PhysioVisitsDataTable" msprop:Generator_TableVarName="tablePhysioVisits" msprop:Generator_RowChangedName="PhysioVisitsRowChanged" msprop:Generator_TablePropName="PhysioVisits" msprop:Generator_RowDeletingName="PhysioVisitsRowDeleting" msprop:Generator_RowChangingName="PhysioVisitsRowChanging" msprop:Generator_RowEvHandlerName="PhysioVisitsRowChangeEventHandler" msprop:Generator_RowDeletedName="PhysioVisitsRowDeleted" msprop:Generator_RowClassName="PhysioVisitsRow" msprop:Generator_UserTableName="PhysioVisits" msprop:Generator_RowEvArgName="PhysioVisitsRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="VisitNumber" msprop:Generator_ColumnVarNameInTable="columnVisitNumber" msprop:Generator_ColumnPropNameInRow="VisitNumber" msprop:Generator_ColumnPropNameInTable="VisitNumberColumn" msprop:Generator_UserColumnName="VisitNumber" type="xs:int" minOccurs="0" />
+              <xs:element name="UnitCode" msprop:Generator_ColumnVarNameInTable="columnUnitCode" msprop:Generator_ColumnPropNameInRow="UnitCode" msprop:Generator_ColumnPropNameInTable="UnitCodeColumn" msprop:Generator_UserColumnName="UnitCode" type="xs:int" minOccurs="0" />
+              <xs:element name="EntranceDate" msprop:Generator_ColumnVarNameInTable="columnEntranceDate" msprop:Generator_ColumnPropNameInRow="EntranceDate" msprop:Generator_ColumnPropNameInTable="EntranceDateColumn" msprop:Generator_UserColumnName="EntranceDate" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

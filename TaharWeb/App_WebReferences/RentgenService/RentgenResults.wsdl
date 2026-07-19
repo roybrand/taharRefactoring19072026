@@ -1,0 +1,1182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://www.clalit.org.il/RentgenResults/1.0" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:s1="www.clalit.org.il/RentgenQuery/1.0" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:s2="urn:hl7-org:v3" xmlns:s3="www.clalit.org.il/RentgenList/1.0" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://www.clalit.org.il/RentgenResults/1.0" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://www.clalit.org.il/RentgenResults/1.0">
+      <s:import namespace="www.clalit.org.il/RentgenQuery/1.0" />
+      <s:import namespace="urn:hl7-org:v3" />
+      <s:import namespace="www.clalit.org.il/RentgenList/1.0" />
+      <s:element name="RentgenItem">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" ref="s1:request" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RentgenItemResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" ref="s2:ClinicalDocument" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RentgenList">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" ref="s3:request" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RentgenListResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" ref="s3:RentgenListResult" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+    <s:schema elementFormDefault="qualified" targetNamespace="www.clalit.org.il/RentgenQuery/1.0">
+      <s:element name="request" type="s1:ClalitOnLine" />
+      <s:complexType name="ClalitOnLine">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Main" type="s1:Rentgen.Main" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Rentgen.Main">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Service" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Sub" type="s1:Rentgen.Sub" />
+          <s:element minOccurs="0" maxOccurs="1" name="Parameters" type="s1:Rentgen.Parameters" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Rentgen.Sub">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Priority" type="s:byte" />
+          <s:element minOccurs="0" maxOccurs="1" name="MessageInfo" type="s1:Rentgen.MessageInfo" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Rentgen.MessageInfo">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="MessageId" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="DateSent" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="BpmId" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="Application" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ApplicationDestination" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="InstituteCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="InstituteCodeDestination" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="FileCreationTime" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="PreProcessedTime" type="s:dateTime" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Rentgen.Parameters">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ProcedureID" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="InstituteID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ProcedureNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ProfileID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="IncludeAttachment" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+    </s:schema>
+    <s:schema elementFormDefault="qualified" targetNamespace="urn:hl7-org:v3">
+      <s:element name="ClinicalDocument" type="s2:ClinicalDocument" />
+      <s:complexType name="ClinicalDocument">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="MessageInfo" type="s2:Clalit.MessageInfo" />
+          <s:element minOccurs="0" maxOccurs="1" name="id" type="s2:II" />
+          <s:element minOccurs="0" maxOccurs="1" name="code" type="s2:CE" />
+          <s:element minOccurs="0" maxOccurs="1" name="effectiveTime" type="s2:TS" />
+          <s:element minOccurs="0" maxOccurs="1" name="copyTime" type="s2:TS" />
+          <s:element minOccurs="0" maxOccurs="1" name="version" type="s2:POCD_MT000020.Version" />
+          <s:element minOccurs="0" maxOccurs="unbounded" name="author" type="s2:POCD_MT000020.Author" />
+          <s:element minOccurs="0" maxOccurs="1" name="custodian" type="s2:POCD_MT000020.Custodian" />
+          <s:element minOccurs="0" maxOccurs="unbounded" name="recordTarget" type="s2:POCD_MT000020.RecordTarget" />
+          <s:element minOccurs="0" maxOccurs="unbounded" name="documentationOf" type="s2:POCD_MT000020.DocumentationOf" />
+          <s:element minOccurs="0" maxOccurs="1" name="componentOf" type="s2:POCD_MT000020.Component1" />
+          <s:element minOccurs="0" maxOccurs="1" name="component" type="s2:POCD_MT000020.Component2" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Clalit.MessageInfo">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="MessageId" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="DateSent" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="BpmId" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="Application" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ApplicationDestination" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="InstituteCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="InstituteCodeDestination" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="FileCreationTime" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="PreProcessedTime" type="s:dateTime" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="II">
+        <s:attribute name="root" type="s:string" />
+        <s:attribute name="extension" type="s:string" />
+        <s:attribute name="assigningAuthorityName" type="s:string" />
+        <s:attribute name="displayable" type="s:boolean" />
+        <s:attribute name="nullFlavor" type="s2:cs_NullFlavor" />
+      </s:complexType>
+      <s:simpleType name="cs_NullFlavor">
+        <s:restriction base="s:string">
+          <s:enumeration value="NI" />
+          <s:enumeration value="NA" />
+          <s:enumeration value="UNK" />
+          <s:enumeration value="NASK" />
+          <s:enumeration value="ASKU" />
+          <s:enumeration value="NAV" />
+          <s:enumeration value="OTH" />
+          <s:enumeration value="PINF" />
+          <s:enumeration value="NINF" />
+        </s:restriction>
+      </s:simpleType>
+      <s:complexType name="CE">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:CD" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="CD">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="originalText" type="s2:ED" />
+          <s:element minOccurs="0" maxOccurs="unbounded" name="qualifier" type="s2:CR" />
+          <s:element minOccurs="0" maxOccurs="unbounded" name="translation" type="s2:CD" />
+        </s:sequence>
+        <s:attribute name="nullFlavor" type="s2:cs_NullFlavor" />
+        <s:attribute name="code" type="s:token" />
+        <s:attribute name="codeSystem" type="s:string" />
+        <s:attribute name="codeSystemName" type="s:string" />
+        <s:attribute name="codeSystemVersion" type="s:string" />
+        <s:attribute name="displayName" type="s:string" />
+      </s:complexType>
+      <s:complexType name="ED">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:BIN">
+            <s:sequence>
+              <s:element minOccurs="0" maxOccurs="1" name="reference" type="s2:TEL" />
+              <s:element minOccurs="0" maxOccurs="1" name="thumbnail" type="s2:EDThumbnail" />
+            </s:sequence>
+            <s:attribute default="text/plain" name="mediaType" type="s:token" />
+            <s:attribute name="language" type="s:token" />
+            <s:attribute name="compression" type="s2:cs_CompressionAlgorithm" />
+            <s:attribute name="integrityCheck" type="s:base64Binary" />
+            <s:attribute default="SHA-1" name="integrityCheckAlgorithm" type="s2:cs_IntegrityCheckAlgorithm" />
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="BIN" abstract="true" mixed="true">
+        <s:attribute name="nullFlavor" type="s2:cs_NullFlavor" />
+        <s:attribute default="TXT" name="representation" type="s2:cs_BinaryDataEncoding" />
+      </s:complexType>
+      <s:simpleType name="cs_BinaryDataEncoding">
+        <s:restriction base="s:string">
+          <s:enumeration value="B64" />
+          <s:enumeration value="TXT" />
+        </s:restriction>
+      </s:simpleType>
+      <s:complexType name="TEL">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:URL">
+            <s:sequence>
+              <s:element minOccurs="0" maxOccurs="unbounded" name="useablePeriod" type="s2:SXCM_TS" />
+            </s:sequence>
+            <s:attribute name="use" use="required">
+              <s:simpleType>
+                <s:list itemType="s2:cs_TelecommunicationAddressUse" />
+              </s:simpleType>
+            </s:attribute>
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="URL">
+        <s:attribute name="nullFlavor" type="s2:cs_NullFlavor" />
+        <s:attribute name="value" type="s:anyURI" />
+      </s:complexType>
+      <s:complexType name="SXCM_TS">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:TS">
+            <s:attribute default="I" name="operator" type="s2:cs_SetOperator" />
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="TS">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:QTY">
+            <s:attribute name="value" type="s:string" />
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="QTY" abstract="true">
+        <s:attribute name="nullFlavor" type="s2:cs_NullFlavor" />
+      </s:complexType>
+      <s:complexType name="INT">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:QTY">
+            <s:attribute name="value" type="s:integer" />
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="SXCM_INT">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:INT">
+            <s:attribute default="I" name="operator" type="s2:cs_SetOperator" />
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:simpleType name="cs_SetOperator">
+        <s:restriction base="s:string">
+          <s:enumeration value="I" />
+          <s:enumeration value="E" />
+          <s:enumeration value="A" />
+          <s:enumeration value="H" />
+          <s:enumeration value="P" />
+        </s:restriction>
+      </s:simpleType>
+      <s:complexType name="IVL_INT">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:SXCM_INT">
+            <s:sequence>
+              <s:choice minOccurs="1" maxOccurs="1">
+                <s:element minOccurs="0" maxOccurs="1" name="high" type="s2:INT_inc" />
+                <s:element minOccurs="0" maxOccurs="1" name="center" type="s2:INT" />
+                <s:element minOccurs="0" maxOccurs="1" name="width" type="s2:PQ" />
+                <s:element minOccurs="0" maxOccurs="1" name="low" type="s2:INT_inc" />
+              </s:choice>
+            </s:sequence>
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="INT_inc">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:INT">
+            <s:attribute default="true" name="inclusive" type="s:boolean" />
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="PQ">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:QTY">
+            <s:sequence>
+              <s:element minOccurs="0" maxOccurs="unbounded" name="translation" type="s2:PQR" />
+            </s:sequence>
+            <s:attribute name="value" type="s:string" />
+            <s:attribute default="1" name="unit" type="s:token" />
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="PQR">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:CV">
+            <s:attribute name="value" type="s:string" />
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="CV">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:CE" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="CS">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:CV" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="CO">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:CV" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="SXCM_PQ">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:PQ">
+            <s:attribute default="I" name="operator" type="s2:cs_SetOperator" />
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="IVL_PQ">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:SXCM_PQ">
+            <s:sequence>
+              <s:choice minOccurs="1" maxOccurs="1">
+                <s:element minOccurs="0" maxOccurs="1" name="high" type="s2:PQ_inc" />
+                <s:element minOccurs="0" maxOccurs="1" name="low" type="s2:PQ_inc" />
+                <s:element minOccurs="0" maxOccurs="1" name="center" type="s2:PQ" />
+                <s:element minOccurs="0" maxOccurs="1" name="width" type="s2:PQ" />
+              </s:choice>
+            </s:sequence>
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="PQ_inc">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:PQ">
+            <s:attribute default="true" name="inclusive" type="s:boolean" />
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="RTO_PQ_PQDenominator">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:PQ" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="RTO_MO_PQDenominator">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:PQ" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="RTO_PQ_PQNumerator">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:PQ" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="RTO_PQ_PQ">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:QTY">
+            <s:sequence>
+              <s:element minOccurs="0" maxOccurs="1" name="numerator" type="s2:RTO_PQ_PQNumerator" />
+              <s:element minOccurs="0" maxOccurs="1" name="denominator" type="s2:RTO_PQ_PQDenominator" />
+            </s:sequence>
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="RTO_QTY_QTY">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:QTY">
+            <s:sequence>
+              <s:element minOccurs="0" maxOccurs="1" name="numerator" type="s2:RTO_QTY_QTYNumerator" />
+              <s:element minOccurs="0" maxOccurs="1" name="denominator" type="s2:RTO_QTY_QTYDenominator" />
+            </s:sequence>
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="RTO_QTY_QTYNumerator">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:QTY">
+            <s:attribute default="1" name="value" type="s:string" />
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="RTO_QTY_QTYDenominator">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:QTY">
+            <s:attribute default="1" name="value" type="s:string" />
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="RTO">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:RTO_QTY_QTY" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="RTO_MO_PQ">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:QTY">
+            <s:sequence>
+              <s:element minOccurs="0" maxOccurs="1" name="numerator" type="s2:RTO_MO_PQNumerator" />
+              <s:element minOccurs="0" maxOccurs="1" name="denominator" type="s2:RTO_MO_PQDenominator" />
+            </s:sequence>
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="RTO_MO_PQNumerator">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:MO" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="MO">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:QTY">
+            <s:attribute name="value" type="s:string" />
+            <s:attribute name="currency" type="s:token" />
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="SXCM_MO">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:MO">
+            <s:attribute default="I" name="operator" type="s2:cs_SetOperator" />
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="IVL_MO">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:SXCM_MO">
+            <s:sequence>
+              <s:choice minOccurs="1" maxOccurs="1">
+                <s:element minOccurs="0" maxOccurs="1" name="center" type="s2:MO" />
+                <s:element minOccurs="0" maxOccurs="1" name="high" type="s2:MO_inc" />
+                <s:element minOccurs="0" maxOccurs="1" name="low" type="s2:MO_inc" />
+                <s:element minOccurs="0" maxOccurs="1" name="width" type="s2:PQ" />
+              </s:choice>
+            </s:sequence>
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="MO_inc">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:MO">
+            <s:attribute default="true" name="inclusive" type="s:boolean" />
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="REAL">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:QTY">
+            <s:attribute name="value" type="s:string" />
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="TS_inc">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:TS">
+            <s:attribute default="true" name="inclusive" type="s:boolean" />
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="IVL_TSLow">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:TS">
+            <s:attribute default="true" name="inclusive" type="s:boolean" />
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="IVL_TS">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:SXCM_TS">
+            <s:sequence>
+              <s:choice minOccurs="1" maxOccurs="1">
+                <s:element minOccurs="0" maxOccurs="1" name="width" type="s2:PQ" />
+                <s:element minOccurs="0" maxOccurs="1" name="low" type="s2:IVL_TSLow" />
+                <s:element minOccurs="0" maxOccurs="1" name="high" type="s2:TS_inc" />
+                <s:element minOccurs="0" maxOccurs="1" name="center" type="s2:TS" />
+              </s:choice>
+            </s:sequence>
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:simpleType name="cs_TelecommunicationAddressUse">
+        <s:restriction base="s:string">
+          <s:enumeration value="H" />
+          <s:enumeration value="HP" />
+          <s:enumeration value="HV" />
+          <s:enumeration value="WP" />
+          <s:enumeration value="AS" />
+          <s:enumeration value="EC" />
+          <s:enumeration value="PG" />
+          <s:enumeration value="MC" />
+        </s:restriction>
+      </s:simpleType>
+      <s:complexType name="EDThumbnail">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ED" />
+        </s:complexContent>
+      </s:complexType>
+      <s:simpleType name="cs_CompressionAlgorithm">
+        <s:restriction base="s:string">
+          <s:enumeration value="DF" />
+          <s:enumeration value="GZ" />
+          <s:enumeration value="ZL" />
+          <s:enumeration value="Z" />
+        </s:restriction>
+      </s:simpleType>
+      <s:simpleType name="cs_IntegrityCheckAlgorithm">
+        <s:restriction base="s:string">
+          <s:enumeration value="SHA-1" />
+          <s:enumeration value="SHA-256" />
+        </s:restriction>
+      </s:simpleType>
+      <s:complexType name="ST">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ED" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="PNXP">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ST">
+            <s:attribute name="partType" type="s2:cs_PersonNamePartType" />
+            <s:attribute name="qualifier" use="required">
+              <s:simpleType>
+                <s:list itemType="s2:cs_PersonNamePartQualifier" />
+              </s:simpleType>
+            </s:attribute>
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:simpleType name="cs_PersonNamePartType">
+        <s:restriction base="s:string">
+          <s:enumeration value="FAM" />
+          <s:enumeration value="GIV" />
+          <s:enumeration value="PFX" />
+          <s:enumeration value="SFX" />
+          <s:enumeration value="DEL" />
+        </s:restriction>
+      </s:simpleType>
+      <s:simpleType name="cs_PersonNamePartQualifier">
+        <s:restriction base="s:string">
+          <s:enumeration value="BR" />
+          <s:enumeration value="SP" />
+          <s:enumeration value="VV" />
+          <s:enumeration value="AC" />
+          <s:enumeration value="PR" />
+          <s:enumeration value="NB" />
+          <s:enumeration value="CL" />
+          <s:enumeration value="IN" />
+        </s:restriction>
+      </s:simpleType>
+      <s:complexType name="PNFamily">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:PNXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="PNDelimiter">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:PNXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="PNGiven">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:PNXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="PNPrefix">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:PNXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="PNSuffix">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:PNXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ONXP">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ST">
+            <s:attribute name="partType" type="s2:cs_OrganizationNamePartType" />
+            <s:attribute name="qualifier" use="required">
+              <s:simpleType>
+                <s:list itemType="s2:cs_OrganizationNamePartQualifier" />
+              </s:simpleType>
+            </s:attribute>
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:simpleType name="cs_OrganizationNamePartType">
+        <s:restriction base="s:string">
+          <s:enumeration value="PFX" />
+          <s:enumeration value="SFX" />
+          <s:enumeration value="DEL" />
+        </s:restriction>
+      </s:simpleType>
+      <s:simpleType name="cs_OrganizationNamePartQualifier">
+        <s:restriction base="s:string">
+          <s:enumeration value="LS" />
+          <s:enumeration value="CL" />
+        </s:restriction>
+      </s:simpleType>
+      <s:complexType name="ONSuffix">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ONXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ONDelimiter">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ONXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ONPrefix">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ONXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="SC">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ST">
+            <s:attribute name="code" type="s:token" />
+            <s:attribute name="codeSystem" type="s:string" />
+            <s:attribute name="codeSystemName" type="s:string" />
+            <s:attribute name="codeSystemVersion" type="s:string" />
+            <s:attribute name="displayName" type="s:string" />
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ADXP">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ST">
+            <s:attribute name="partType" type="s2:cs_AddressPartType" />
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:simpleType name="cs_AddressPartType">
+        <s:restriction base="s:string">
+          <s:enumeration value="DEL" />
+          <s:enumeration value="CNT" />
+          <s:enumeration value="STA" />
+          <s:enumeration value="CPA" />
+          <s:enumeration value="CTY" />
+          <s:enumeration value="ZIP" />
+          <s:enumeration value="SAL" />
+          <s:enumeration value="BNR" />
+          <s:enumeration value="BNN" />
+          <s:enumeration value="DIR" />
+          <s:enumeration value="STR" />
+          <s:enumeration value="STB" />
+          <s:enumeration value="STTYP" />
+          <s:enumeration value="ADL" />
+          <s:enumeration value="UNID" />
+          <s:enumeration value="UNIT" />
+          <s:enumeration value="CAR" />
+          <s:enumeration value="CEN" />
+        </s:restriction>
+      </s:simpleType>
+      <s:complexType name="ADStreetNameType">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ADXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ADDelimiter">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ADXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ADCountry">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ADXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ADCounty">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ADXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ADCity">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ADXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ADPostalCode">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ADXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ADState">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ADXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ADHouseNumberNumeric">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ADXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ADDirection">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ADXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ADStreetName">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ADXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ADStreetNameBase">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ADXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ADAdditionalLocator">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ADXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ADUnitType">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ADXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ADCarrier">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ADXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ADCensusTract">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ADXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ADHouseNumber">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ADXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ADStreetAddressLine">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ADXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ADUnitID">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ADXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ENXP">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ST">
+            <s:attribute name="partType" type="s2:cs_EntityNamePartType" />
+            <s:attribute name="qualifier" use="required">
+              <s:simpleType>
+                <s:list itemType="s2:cs_EntityNamePartQualifier" />
+              </s:simpleType>
+            </s:attribute>
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:simpleType name="cs_EntityNamePartType">
+        <s:restriction base="s:string">
+          <s:enumeration value="FAM" />
+          <s:enumeration value="GIV" />
+          <s:enumeration value="PFX" />
+          <s:enumeration value="SFX" />
+          <s:enumeration value="DEL" />
+        </s:restriction>
+      </s:simpleType>
+      <s:simpleType name="cs_EntityNamePartQualifier">
+        <s:restriction base="s:string">
+          <s:enumeration value="BR" />
+          <s:enumeration value="SP" />
+          <s:enumeration value="VV" />
+          <s:enumeration value="AC" />
+          <s:enumeration value="PR" />
+          <s:enumeration value="NB" />
+          <s:enumeration value="LS" />
+          <s:enumeration value="CL" />
+          <s:enumeration value="IN" />
+        </s:restriction>
+      </s:simpleType>
+      <s:complexType name="ENSuffix">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ENXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ENDelimiter">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ENXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ENPrefix">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ENXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ENFamily">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ENXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ENGiven">
+        <s:complexContent mixed="true">
+          <s:extension base="s2:ENXP" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="CR">
+        <s:complexContent mixed="false">
+          <s:extension base="s2:CD">
+            <s:sequence>
+              <s:element minOccurs="0" maxOccurs="1" name="name" type="s2:CV" />
+              <s:element minOccurs="0" maxOccurs="1" name="value" type="s2:CD" />
+              <s:element minOccurs="0" maxOccurs="1" name="eventTypeLevel1" type="s2:POCD_MT000020.EventType" />
+              <s:element minOccurs="0" maxOccurs="1" name="eventTypeLevel2" type="s2:POCD_MT000020.EventType" />
+            </s:sequence>
+            <s:attribute default="false" name="inverted" type="s:boolean" />
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.EventType">
+        <s:attribute name="code" type="s:token" />
+        <s:attribute name="displayName" type="s:string" />
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.Version" mixed="true">
+        <s:attribute name="value" type="s:string" />
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.Author">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="time" type="s2:TS" />
+          <s:element minOccurs="0" maxOccurs="1" name="assignedAuthor" type="s2:POCD_MT000020.AssignedAuthor" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.AssignedAuthor">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="id" type="s2:II" />
+          <s:element minOccurs="0" maxOccurs="1" name="code" type="s2:CD" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.Custodian">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="assignedCustodian" type="s2:POCD_MT000020.AssignedCustodian" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.AssignedCustodian">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="representedCustodianOrganization" type="s2:POCD_MT000020.CustodianOrganization" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.CustodianOrganization">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="id" type="s2:II" />
+          <s:element minOccurs="0" maxOccurs="1" name="name" type="s2:ON" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ON" mixed="true">
+        <s:sequence>
+          <s:choice minOccurs="0" maxOccurs="unbounded">
+            <s:element minOccurs="0" maxOccurs="1" name="prefix" type="s2:ONPrefix" />
+            <s:element minOccurs="0" maxOccurs="1" name="suffix" type="s2:ONSuffix" />
+            <s:element minOccurs="0" maxOccurs="1" name="delimiter" type="s2:ONDelimiter" />
+          </s:choice>
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.RecordTarget">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="patientRole" type="s2:POCD_MT000020.PatientRole" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.PatientRole">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="id" type="s2:II" />
+          <s:element minOccurs="0" maxOccurs="1" name="patientPatient" type="s2:POCD_MT000020.Patient" />
+          <s:element minOccurs="0" maxOccurs="1" name="providerOrganization" type="s2:POCD_MT000020.Organization" />
+          <s:element minOccurs="0" maxOccurs="1" name="paymentAssurance" type="s2:ArrayOfII" />
+          <s:element minOccurs="0" maxOccurs="1" name="eventType" type="s2:POCD_MT000020.Event" />
+        </s:sequence>
+        <s:attribute default="PAT" name="classCode" type="s:string" />
+        <s:attribute name="typeID">
+          <s:simpleType>
+            <s:list itemType="s:string" />
+          </s:simpleType>
+        </s:attribute>
+        <s:attribute name="realmCode">
+          <s:simpleType>
+            <s:list itemType="s:token" />
+          </s:simpleType>
+        </s:attribute>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.Patient">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="name" type="s2:PN" />
+          <s:element minOccurs="0" maxOccurs="1" name="administrativeGenderCode" type="s2:CE" />
+          <s:element minOccurs="0" maxOccurs="1" name="birthTime" type="s2:TS" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="PN" mixed="true">
+        <s:sequence>
+          <s:choice minOccurs="0" maxOccurs="unbounded">
+            <s:element minOccurs="0" maxOccurs="1" name="prefix" type="s2:PNPrefix" />
+            <s:element minOccurs="0" maxOccurs="1" name="family" type="s2:PNFamily" />
+            <s:element minOccurs="0" maxOccurs="1" name="delimiter" type="s2:PNDelimiter" />
+            <s:element minOccurs="0" maxOccurs="1" name="suffix" type="s2:PNSuffix" />
+            <s:element minOccurs="0" maxOccurs="1" name="given" type="s2:PNGiven" />
+          </s:choice>
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.Organization">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="id" type="s2:II" />
+          <s:element minOccurs="0" maxOccurs="1" name="name" type="s2:ON" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfII">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="II" nillable="true" type="s2:II" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.Event">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="id" type="s2:II" />
+          <s:element minOccurs="0" maxOccurs="1" name="code" type="s2:CE" />
+          <s:element minOccurs="0" maxOccurs="1" name="effectiveTime" type="s2:IVL_TS" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.DocumentationOf">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="event" type="s2:POCD_MT000020.Event" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.Component1">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="currentEncounter" type="s2:POCD_MT000020.CurrentEncounter" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.CurrentEncounter">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="id" type="s2:II" />
+          <s:element minOccurs="0" maxOccurs="1" name="effectiveTime" type="s2:IVL_TS" />
+          <s:element minOccurs="0" maxOccurs="1" name="location" type="s2:POCD_MT000020.Location" />
+          <s:element minOccurs="0" maxOccurs="unbounded" name="encounterPerformer" type="s2:POCD_MT000020.EncounterPerformer" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.Location">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="healthCareFacility" type="s2:POCD_MT000020.HealthCareFacility" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.HealthCareFacility">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="id" type="s2:II" />
+          <s:element minOccurs="0" maxOccurs="1" name="code" type="s2:CE" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.EncounterPerformer">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="assignedEntity" type="s2:POCD_MT000020.AssignedEntity" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.AssignedEntity">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="id" type="s2:II" />
+          <s:element minOccurs="0" maxOccurs="1" name="code" type="s2:CE" />
+          <s:element minOccurs="0" maxOccurs="1" name="assignedPerson" type="s2:ArrayOfPN" />
+          <s:element minOccurs="0" maxOccurs="1" name="representedOrganization" type="s2:POCD_MT000020.Organization" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfPN">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="name" type="s2:PN" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.Component2">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="StructuredBody" type="s2:ArrayOfPOCD_MT000020Component6" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfPOCD_MT000020Component6">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="component" type="s2:POCD_MT000020.Component6" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.Component6">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="section" type="s2:ArrayOfPOCD_MT000020Entry2" />
+          <s:element minOccurs="0" maxOccurs="1" name="sectionPACS" type="s2:POCD_MT000020.SectionPACS" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfPOCD_MT000020Entry2">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="entry" type="s2:POCD_MT000020.Entry2" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.Entry2">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Observation" type="s2:POCD_MT000020.Observation" />
+          <s:element minOccurs="0" maxOccurs="1" name="observationMedia" type="s2:POCD_MT000020.ObservationMedia" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.Observation">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="id" type="s2:II" />
+          <s:element minOccurs="0" maxOccurs="1" name="code" type="s2:CD" />
+          <s:element minOccurs="0" maxOccurs="1" name="repeatNumber" type="s2:IVL_INT" />
+          <s:element minOccurs="0" maxOccurs="unbounded" name="value" />
+          <s:element minOccurs="0" maxOccurs="unbounded" name="interpretationCode" type="s2:CE" />
+          <s:element minOccurs="0" maxOccurs="1" name="methodCode" type="s2:CE" />
+          <s:element minOccurs="0" maxOccurs="1" name="targetSiteCode" type="s2:CD" />
+          <s:element minOccurs="0" maxOccurs="unbounded" name="author" type="s2:POCD_MT000020.Author" />
+          <s:element minOccurs="0" maxOccurs="unbounded" name="performer" type="s2:POCD_MT000020.Performer" />
+          <s:element minOccurs="0" maxOccurs="unbounded" name="participant1" type="s2:POCD_MT000020.Participant4" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.Performer">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="time" type="s2:IVL_TS" />
+          <s:element minOccurs="0" maxOccurs="1" name="assignedEntity" type="s2:POCD_MT000020.AssignedEntity" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.Participant4">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="participantRole" type="s2:POCD_MT000020.ParticipantRole" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.ParticipantRole">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="PlayingEntity" type="s2:POCD_MT000020.PlayingEntity" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.PlayingEntity">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="code" type="s2:CE" />
+          <s:element minOccurs="0" maxOccurs="1" name="desc" type="s2:ED" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.ObservationMedia">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="value" type="s2:POCD_MT000020.ValueAttached" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.ValueAttached" mixed="true">
+        <s:attribute name="attached" type="s:string" />
+        <s:attribute name="mediaType" type="s:string" />
+        <s:attribute name="representation" type="s:string" />
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.SectionPACS">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="code" type="s2:CD" />
+          <s:element minOccurs="0" maxOccurs="unbounded" name="entry" type="s2:POCD_MT000020.EntryPACS" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.EntryPACS">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="observation" type="s2:POCD_MT000020.ObservationPACS" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.ObservationPACS">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="id" type="s2:II" />
+          <s:element minOccurs="0" maxOccurs="1" name="code" type="s2:CD" />
+          <s:element minOccurs="0" maxOccurs="1" name="statusCode" type="s2:POCD_MT000020.EventType" />
+          <s:element minOccurs="0" maxOccurs="1" name="effectiveTime" type="s2:TS" />
+          <s:element minOccurs="0" maxOccurs="1" name="value" type="s2:POCD_MT000020.Version" />
+          <s:element minOccurs="0" maxOccurs="1" name="entryRelationship" type="s2:POCD_MT000020.EntryRelationship" />
+        </s:sequence>
+        <s:attribute name="classCode" type="s:string" />
+        <s:attribute name="moodCode" type="s:string" />
+      </s:complexType>
+      <s:complexType name="POCD_MT000020.EntryRelationship">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="observationMedia" type="s2:POCD_MT000020.ObservationMedia" />
+        </s:sequence>
+      </s:complexType>
+    </s:schema>
+    <s:schema elementFormDefault="qualified" targetNamespace="www.clalit.org.il/RentgenList/1.0">
+      <s:element name="request" type="s3:ClalitOnLine" />
+      <s:complexType name="ClalitOnLine">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Main" type="s3:Rentgen.Main" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Rentgen.Main">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Service" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Sub" type="s3:Rentgen.Sub" />
+          <s:element minOccurs="0" maxOccurs="1" name="Parameters" type="s3:Rentgen.Parameters" />
+          <s:element minOccurs="0" maxOccurs="1" name="Results" type="s3:ArrayOfRentgenResult" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Rentgen.Sub">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Priority" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="MessageInfo" type="s3:Rentgen.MessageInfo" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Rentgen.MessageInfo">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="MessageId" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="DateSent" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="BpmId" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="Application" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ApplicationDestination" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="InstituteCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="InstituteCodeDestination" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="PreProcessedTime" type="s:dateTime" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Rentgen.Parameters">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="PatientId" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="PatientIdTypeId" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="SenderInstituteCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SenderUnitCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FromProcedureDate" type="s:date" />
+          <s:element minOccurs="0" maxOccurs="1" name="FromRetrieveTimeStamp" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="MaxElements" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfRentgenResult">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Result" type="s3:Rentgen.Result" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Rentgen.Result">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="PatientID" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="PatientIDTypeID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="ProcedureID" type="s:long" />
+          <s:element minOccurs="1" maxOccurs="1" name="ProcedureDate" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="SenderInstituteCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SenderUnitCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="RetrieveTimeStamp" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="IsDeleted" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ReliabilityTypeID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="PerformsInstitute" type="s3:Rentgen.CE" />
+          <s:element minOccurs="0" maxOccurs="1" name="PerformsUnit" type="s3:Rentgen.CE" />
+          <s:element minOccurs="0" maxOccurs="1" name="Events" type="s3:ArrayOfRentgenEvent" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Rentgen.CE">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Code" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Name" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfRentgenEvent">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Event" type="s3:RentgenEvent" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="RentgenEvent">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="EventTypeCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="EventTypeName" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ClalitOnLineResponse">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Main" type="s3:Rentgen.Main" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="RentgenListResult" type="s3:ClalitOnLineResponse" />
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="RentgenItemSoapIn">
+    <wsdl:part name="parameters" element="tns:RentgenItem" />
+  </wsdl:message>
+  <wsdl:message name="RentgenItemSoapOut">
+    <wsdl:part name="parameters" element="tns:RentgenItemResponse" />
+  </wsdl:message>
+  <wsdl:message name="RentgenListSoapIn">
+    <wsdl:part name="parameters" element="tns:RentgenList" />
+  </wsdl:message>
+  <wsdl:message name="RentgenListSoapOut">
+    <wsdl:part name="parameters" element="tns:RentgenListResponse" />
+  </wsdl:message>
+  <wsdl:portType name="RentgenServiceSoap">
+    <wsdl:operation name="RentgenItem">
+      <wsdl:input message="tns:RentgenItemSoapIn" />
+      <wsdl:output message="tns:RentgenItemSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RentgenList">
+      <wsdl:input message="tns:RentgenListSoapIn" />
+      <wsdl:output message="tns:RentgenListSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="RentgenServiceSoap" type="tns:RentgenServiceSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="RentgenItem">
+      <soap:operation soapAction="http://www.clalit.org.il/RentgenResults/1.0/RentgenItem" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RentgenList">
+      <soap:operation soapAction="http://www.clalit.org.il/RentgenResults/1.0/RentgenList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="RentgenService">
+    <wsdl:port name="RentgenServiceSoap" binding="tns:RentgenServiceSoap">
+      <soap:address location="http://onlinetest:8089/Clalit.RentgenService/RentgenResults.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

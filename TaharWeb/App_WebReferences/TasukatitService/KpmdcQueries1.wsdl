@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:i0="http://www.clalit.org.il/InterfaceForKPMDC2/1.0" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="KpmdcQueries" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsp:Policy wsu:Id="AuthenticationEndpoint_policy">
+    <wsp:ExactlyOne>
+      <wsp:All>
+        <http:NegotiateAuthentication xmlns:http="http://schemas.microsoft.com/ws/06/2004/policy/http" />
+      </wsp:All>
+    </wsp:ExactlyOne>
+  </wsp:Policy>
+  <wsp:Policy wsu:Id="SecuredAuthenticationEndpoint_policy">
+    <wsp:ExactlyOne>
+      <wsp:All>
+        <http:NegotiateAuthentication xmlns:http="http://schemas.microsoft.com/ws/06/2004/policy/http" />
+        <sp:TransportBinding xmlns:sp="http://schemas.xmlsoap.org/ws/2005/07/securitypolicy">
+          <wsp:Policy>
+            <sp:TransportToken>
+              <wsp:Policy>
+                <sp:HttpsToken RequireClientCertificate="false" />
+              </wsp:Policy>
+            </sp:TransportToken>
+            <sp:AlgorithmSuite>
+              <wsp:Policy>
+                <sp:Basic256 />
+              </wsp:Policy>
+            </sp:AlgorithmSuite>
+            <sp:Layout>
+              <wsp:Policy>
+                <sp:Strict />
+              </wsp:Policy>
+            </sp:Layout>
+          </wsp:Policy>
+        </sp:TransportBinding>
+      </wsp:All>
+    </wsp:ExactlyOne>
+  </wsp:Policy>
+  <wsp:Policy wsu:Id="CertificateEndpoint_policy">
+    <wsp:ExactlyOne>
+      <wsp:All>
+        <sp:TransportBinding xmlns:sp="http://schemas.xmlsoap.org/ws/2005/07/securitypolicy">
+          <wsp:Policy>
+            <sp:TransportToken>
+              <wsp:Policy>
+                <sp:HttpsToken RequireClientCertificate="true" />
+              </wsp:Policy>
+            </sp:TransportToken>
+            <sp:AlgorithmSuite>
+              <wsp:Policy>
+                <sp:Basic256 />
+              </wsp:Policy>
+            </sp:AlgorithmSuite>
+            <sp:Layout>
+              <wsp:Policy>
+                <sp:Strict />
+              </wsp:Policy>
+            </sp:Layout>
+          </wsp:Policy>
+        </sp:TransportBinding>
+        <wsaw:UsingAddressing />
+      </wsp:All>
+    </wsp:ExactlyOne>
+  </wsp:Policy>
+  <wsp:Policy wsu:Id="CertificateEndpoint2_policy">
+    <wsp:ExactlyOne>
+      <wsp:All>
+        <sp:TransportBinding xmlns:sp="http://schemas.xmlsoap.org/ws/2005/07/securitypolicy">
+          <wsp:Policy>
+            <sp:TransportToken>
+              <wsp:Policy>
+                <sp:HttpsToken RequireClientCertificate="true" />
+              </wsp:Policy>
+            </sp:TransportToken>
+            <sp:AlgorithmSuite>
+              <wsp:Policy>
+                <sp:Basic256 />
+              </wsp:Policy>
+            </sp:AlgorithmSuite>
+            <sp:Layout>
+              <wsp:Policy>
+                <sp:Strict />
+              </wsp:Policy>
+            </sp:Layout>
+          </wsp:Policy>
+        </sp:TransportBinding>
+      </wsp:All>
+    </wsp:ExactlyOne>
+  </wsp:Policy>
+  <wsdl:import namespace="http://www.clalit.org.il/InterfaceForKPMDC2/1.0" location="https://onlinepreprod.clalit.org.il:4433/Clalit.InterfaceForKPMDC2/KpmdcQueries.svc?wsdl=wsdl0" />
+  <wsdl:types />
+  <wsdl:binding name="PublicEndpoint" type="i0:IKpmdcQueries">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetPatientMarkers">
+      <soap:operation soapAction="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetPatientMarkers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="GetFilteredDiagnosisByDocProf">
+      <soap:operation soapAction="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetFilteredDiagnosisByDocProf" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="GetPatientPregnancies">
+      <soap:operation soapAction="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetPatientPregnancies" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="GetPatientLastTasVisit">
+      <soap:operation soapAction="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetPatientLastTasVisit" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="AuthenticationEndpoint" type="i0:IKpmdcQueries">
+    <wsp:PolicyReference URI="#AuthenticationEndpoint_policy" />
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetPatientMarkers">
+      <soap:operation soapAction="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetPatientMarkers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="GetFilteredDiagnosisByDocProf">
+      <soap:operation soapAction="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetFilteredDiagnosisByDocProf" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="GetPatientPregnancies">
+      <soap:operation soapAction="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetPatientPregnancies" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="GetPatientLastTasVisit">
+      <soap:operation soapAction="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetPatientLastTasVisit" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="SecuredAuthenticationEndpoint" type="i0:IKpmdcQueries">
+    <wsp:PolicyReference URI="#SecuredAuthenticationEndpoint_policy" />
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetPatientMarkers">
+      <soap:operation soapAction="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetPatientMarkers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="GetFilteredDiagnosisByDocProf">
+      <soap:operation soapAction="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetFilteredDiagnosisByDocProf" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="GetPatientPregnancies">
+      <soap:operation soapAction="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetPatientPregnancies" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="GetPatientLastTasVisit">
+      <soap:operation soapAction="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetPatientLastTasVisit" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="CertificateEndpoint" type="i0:IKpmdcQueries">
+    <wsp:PolicyReference URI="#CertificateEndpoint_policy" />
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetPatientMarkers">
+      <soap12:operation soapAction="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetPatientMarkers" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap12:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap12:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap12:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="GetFilteredDiagnosisByDocProf">
+      <soap12:operation soapAction="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetFilteredDiagnosisByDocProf" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap12:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap12:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap12:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="GetPatientPregnancies">
+      <soap12:operation soapAction="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetPatientPregnancies" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap12:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap12:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap12:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="GetPatientLastTasVisit">
+      <soap12:operation soapAction="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetPatientLastTasVisit" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap12:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap12:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap12:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="CertificateEndpoint2" type="i0:IKpmdcQueries">
+    <wsp:PolicyReference URI="#CertificateEndpoint2_policy" />
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetPatientMarkers">
+      <soap:operation soapAction="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetPatientMarkers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="GetFilteredDiagnosisByDocProf">
+      <soap:operation soapAction="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetFilteredDiagnosisByDocProf" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="GetPatientPregnancies">
+      <soap:operation soapAction="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetPatientPregnancies" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="GetPatientLastTasVisit">
+      <soap:operation soapAction="http://www.clalit.org.il/InterfaceForKPMDC2/1.0/GetPatientLastTasVisit" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="KpmdcQueries">
+    <wsdl:port name="PublicEndpoint" binding="tns:PublicEndpoint">
+      <soap:address location="http://onlinepreprod.clalit.org.il:8199/Clalit.InterfaceForKPMDC2/KpmdcQueries.svc/Pub" />
+    </wsdl:port>
+    <wsdl:port name="AuthenticationEndpoint" binding="tns:AuthenticationEndpoint">
+      <soap:address location="http://onlinepreprod.clalit.org.il:8199/Clalit.InterfaceForKPMDC2/KpmdcQueries.svc" />
+    </wsdl:port>
+    <wsdl:port name="SecuredAuthenticationEndpoint" binding="tns:SecuredAuthenticationEndpoint">
+      <soap:address location="https://onlinepreprod.clalit.org.il:4433/Clalit.InterfaceForKPMDC2/KpmdcQueries.svc" />
+    </wsdl:port>
+    <wsdl:port name="CertificateEndpoint" binding="tns:CertificateEndpoint">
+      <soap12:address location="https://onlinepreprod.clalit.org.il:4433/Clalit.InterfaceForKPMDC2/KpmdcQueries.svc/Cert" />
+      <wsa10:EndpointReference>
+        <wsa10:Address>https://onlinepreprod.clalit.org.il:4433/Clalit.InterfaceForKPMDC2/KpmdcQueries.svc/Cert</wsa10:Address>
+      </wsa10:EndpointReference>
+    </wsdl:port>
+    <wsdl:port name="CertificateEndpoint2" binding="tns:CertificateEndpoint2">
+      <soap:address location="https://onlinepreprod.clalit.org.il:4433/Clalit.InterfaceForKPMDC2/KpmdcQueries.svc/Cert2" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

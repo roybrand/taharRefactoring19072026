@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<PatientHistoryClinicsRequest xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <MessageInfo xmlns="http://www.clalit.org.il/PatientHistoryClinics/1.0">
+    <RequestID>5771b53d-50a2-482a-9e42-3f716684e5b7</RequestID>
+    <RequestDatetime>2012-06-19T00:00:00+03:00</RequestDatetime>
+    <RequestingApplication>430</RequestingApplication>
+    <ServingApplication>358</ServingApplication>
+    <RequestingSite>1</RequestingSite>
+    <ServingSite>1</ServingSite>
+  </MessageInfo>
+  <Parameters xmlns="http://www.clalit.org.il/PatientHistoryClinics/1.0">
+    <PatientID>99999916</PatientID>
+    <CardType>0</CardType>
+  </Parameters>
+</PatientHistoryClinicsRequest>

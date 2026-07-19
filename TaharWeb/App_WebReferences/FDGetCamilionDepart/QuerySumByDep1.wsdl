@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:i0="http://www.clalit.org.il/SumHospitalizedDepartments/1.0" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="QuerySumByDep" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsp:Policy wsu:Id="BasicHttpEndpoint1_policy">
+    <wsp:ExactlyOne>
+      <wsp:All>
+        <http:NegotiateAuthentication xmlns:http="http://schemas.microsoft.com/ws/06/2004/policy/http" />
+      </wsp:All>
+    </wsp:ExactlyOne>
+  </wsp:Policy>
+  <wsp:Policy wsu:Id="BasicHttpEndpoint2_policy">
+    <wsp:ExactlyOne>
+      <wsp:All>
+        <http:NegotiateAuthentication xmlns:http="http://schemas.microsoft.com/ws/06/2004/policy/http" />
+        <sp:TransportBinding xmlns:sp="http://schemas.xmlsoap.org/ws/2005/07/securitypolicy">
+          <wsp:Policy>
+            <sp:TransportToken>
+              <wsp:Policy>
+                <sp:HttpsToken RequireClientCertificate="false" />
+              </wsp:Policy>
+            </sp:TransportToken>
+            <sp:AlgorithmSuite>
+              <wsp:Policy>
+                <sp:Basic256 />
+              </wsp:Policy>
+            </sp:AlgorithmSuite>
+            <sp:Layout>
+              <wsp:Policy>
+                <sp:Strict />
+              </wsp:Policy>
+            </sp:Layout>
+          </wsp:Policy>
+        </sp:TransportBinding>
+      </wsp:All>
+    </wsp:ExactlyOne>
+  </wsp:Policy>
+  <wsp:Policy wsu:Id="ClientCertificateHTTP_policy">
+    <wsp:ExactlyOne>
+      <wsp:All>
+        <sp:TransportBinding xmlns:sp="http://schemas.xmlsoap.org/ws/2005/07/securitypolicy">
+          <wsp:Policy>
+            <sp:TransportToken>
+              <wsp:Policy>
+                <sp:HttpsToken RequireClientCertificate="true" />
+              </wsp:Policy>
+            </sp:TransportToken>
+            <sp:AlgorithmSuite>
+              <wsp:Policy>
+                <sp:Basic256 />
+              </wsp:Policy>
+            </sp:AlgorithmSuite>
+            <sp:Layout>
+              <wsp:Policy>
+                <sp:Strict />
+              </wsp:Policy>
+            </sp:Layout>
+          </wsp:Policy>
+        </sp:TransportBinding>
+      </wsp:All>
+    </wsp:ExactlyOne>
+  </wsp:Policy>
+  <wsp:Policy wsu:Id="ClientCertificate_policy">
+    <wsp:ExactlyOne>
+      <wsp:All>
+        <sp:TransportBinding xmlns:sp="http://schemas.xmlsoap.org/ws/2005/07/securitypolicy">
+          <wsp:Policy>
+            <sp:TransportToken>
+              <wsp:Policy>
+                <sp:HttpsToken RequireClientCertificate="true" />
+              </wsp:Policy>
+            </sp:TransportToken>
+            <sp:AlgorithmSuite>
+              <wsp:Policy>
+                <sp:Basic256 />
+              </wsp:Policy>
+            </sp:AlgorithmSuite>
+            <sp:Layout>
+              <wsp:Policy>
+                <sp:Strict />
+              </wsp:Policy>
+            </sp:Layout>
+          </wsp:Policy>
+        </sp:TransportBinding>
+        <wsaw:UsingAddressing />
+      </wsp:All>
+    </wsp:ExactlyOne>
+  </wsp:Policy>
+  <wsdl:import namespace="http://www.clalit.org.il/SumHospitalizedDepartments/1.0" location="http://online.clalit.org.il:8199/SumHospitalizedDepartments/QuerySumByDep.svc?wsdl=wsdl0" />
+  <wsdl:types />
+  <wsdl:binding name="BasicHttpEndpoint" type="i0:IQuerySumByDep">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetSumHospitalizedInByDepartments">
+      <soap:operation soapAction="http://www.clalit.org.il/GetPhyizoQuestionnairesAnswers/1.0/GetSumHospitalizedInByDepartments" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="BasicHttpEndpoint1" type="i0:IQuerySumByDep">
+    <wsp:PolicyReference URI="#BasicHttpEndpoint1_policy" />
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetSumHospitalizedInByDepartments">
+      <soap:operation soapAction="http://www.clalit.org.il/GetPhyizoQuestionnairesAnswers/1.0/GetSumHospitalizedInByDepartments" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="BasicHttpEndpoint2" type="i0:IQuerySumByDep">
+    <wsp:PolicyReference URI="#BasicHttpEndpoint2_policy" />
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetSumHospitalizedInByDepartments">
+      <soap:operation soapAction="http://www.clalit.org.il/GetPhyizoQuestionnairesAnswers/1.0/GetSumHospitalizedInByDepartments" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="ClientCertificateHTTP" type="i0:IQuerySumByDep">
+    <wsp:PolicyReference URI="#ClientCertificateHTTP_policy" />
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetSumHospitalizedInByDepartments">
+      <soap:operation soapAction="http://www.clalit.org.il/GetPhyizoQuestionnairesAnswers/1.0/GetSumHospitalizedInByDepartments" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="ClientCertificate" type="i0:IQuerySumByDep">
+    <wsp:PolicyReference URI="#ClientCertificate_policy" />
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetSumHospitalizedInByDepartments">
+      <soap12:operation soapAction="http://www.clalit.org.il/GetPhyizoQuestionnairesAnswers/1.0/GetSumHospitalizedInByDepartments" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="IntegrationFaultFault">
+        <soap12:fault use="literal" name="IntegrationFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ResourceFaultFault">
+        <soap12:fault use="literal" name="ResourceFaultFault" namespace="" />
+      </wsdl:fault>
+      <wsdl:fault name="ValidationFaultFault">
+        <soap12:fault use="literal" name="ValidationFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="QuerySumByDep">
+    <wsdl:port name="BasicHttpEndpoint" binding="tns:BasicHttpEndpoint">
+      <soap:address location="http://online.clalit.org.il:8199/SumHospitalizedDepartments/QuerySumByDep.svc/Pub" />
+    </wsdl:port>
+    <wsdl:port name="BasicHttpEndpoint1" binding="tns:BasicHttpEndpoint1">
+      <soap:address location="http://online.clalit.org.il:8199/SumHospitalizedDepartments/QuerySumByDep.svc" />
+    </wsdl:port>
+    <wsdl:port name="BasicHttpEndpoint2" binding="tns:BasicHttpEndpoint2">
+      <soap:address location="https://sonline.clalit.org.il:4433/SumHospitalizedDepartments/QuerySumByDep.svc" />
+    </wsdl:port>
+    <wsdl:port name="ClientCertificateHTTP" binding="tns:ClientCertificateHTTP">
+      <soap:address location="https://sonline.clalit.org.il:4433/SumHospitalizedDepartments/QuerySumByDep.svc/Cert2" />
+    </wsdl:port>
+    <wsdl:port name="ClientCertificate" binding="tns:ClientCertificate">
+      <soap12:address location="https://sonline.clalit.org.il:4433/SumHospitalizedDepartments/QuerySumByDep.svc/Cert" />
+      <wsa10:EndpointReference>
+        <wsa10:Address>https://sonline.clalit.org.il:4433/SumHospitalizedDepartments/QuerySumByDep.svc/Cert</wsa10:Address>
+      </wsa10:EndpointReference>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

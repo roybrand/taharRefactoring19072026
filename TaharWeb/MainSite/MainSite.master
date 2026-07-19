@@ -1,0 +1,88 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MainSite.master.cs" Inherits="MainSite" %>
+
+<%@ Register src="../Controls/TopMenu.ascx" tagname="TopMenu" tagprefix="uc1" %>
+
+<%@ Register assembly="AjaxControlToolkit" namespace="AjaxControlToolkit" tagprefix="asp" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>מע' תיעוד רפואי</title>
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+ <script type="text/javascript">   var GB_ROOT_DIR = "./greybox/"; </script>
+<script type="text/javascript" src="greybox/AJS.js"></script>
+<script type="text/javascript" src="greybox/gb_scripts.js"></script>
+<link href="greybox/gb_styles.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="../JSFunctions/GeneralFunctions.js"></script>
+
+    
+ 
+</head>
+<body class="BODY_N" onkeydown="cancelBack()">
+    <form id="form1" runat="server" defaultbutton="btnFake" autocomplite="false" >
+    
+         <asp:ToolkitScriptManager ID="ToolkitScriptManager1" runat="server" EnableScriptGlobalization="true" EnableScriptLocalization="true" ScriptMode=Release>
+ </asp:ToolkitScriptManager >
+ 
+        <div style="width:100%;text-align:center" dir="rtl">
+    <div style="width:100%;">
+     <asp:UpdatePanel ID="up" runat="server" ChildrenAsTriggers="true">
+      
+        <ContentTemplate>
+ 
+        <uc1:TopMenu ID="ctrTopMenu" runat="server" />
+          </ContentTemplate>
+        
+    </asp:UpdatePanel>
+    </div>
+    <div style="width:100%;text-align:right;margin-right:10px" dir="rtl">
+        <asp:Label ID="lblFullname" runat="server" CssClass="NewsHead"></asp:Label>
+    </div>
+             
+    <div>
+         <asp:ContentPlaceHolder id="mainForm" runat="server" >
+        
+            
+        </asp:ContentPlaceHolder>
+        </div>
+    </div>    
+        <asp:LinkButton ID="btnFake" runat="server" style="display:none" OnClientClick="return false;" ></asp:LinkButton>   
+        <asp:Button ID="btnSetSessionInactive" runat="server" 
+             onclick="btnSetSessionInactive_Click" style="display:none"></asp:Button>   
+
+     <script type="text/javascript">
+
+         function SetSessionInactive() {
+             btnSetSessionInactive = document.getElementById("<%=btnSetSessionInactive.ClientID %>");
+             btnSetSessionInactive.click();
+         }
+
+         function hideHeader() {
+
+             var divHeader = document.getElementById("divTopHeader");
+
+             if (divHeader)
+                 divHeader.style.display = 'none';
+
+         }
+         function cancelBack() {
+             if ((event.keyCode == 8 ||
+                 (event.keyCode == 37 && event.altKey) ||
+                 (event.keyCode == 39 && event.altKey))
+                 &&
+                 (event.srcElement.form == null || event.srcElement.isTextEdit == false)
+             ) {
+                 event.cancelBubble = true;
+                 event.returnValue = false;
+             }
+         }   
+     </script>
+      
+     </form>
+
+       
+
+</body>
+</html>

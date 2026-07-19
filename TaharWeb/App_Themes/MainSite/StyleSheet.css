@@ -1,0 +1,1680 @@
+﻿body {
+}
+
+.completionListElement {
+    visibility: hidden;
+    margin: 0px !important;
+    background-color: inherit;
+    color: black;
+    border: solid 1px gray;
+    cursor: pointer;
+    text-align: right;
+    direction: rtl;
+    list-style-type: none;
+    font-family: Arial;
+    font-size: 12px;
+    padding: 0;
+}
+
+.listItem {
+    background-color: white;
+    padding: 1px;
+}
+
+.highlightedListItem {
+    background-color: #D6DBFE;
+    padding: 1px;
+}
+
+.result {
+    font-size: 12px;
+}
+
+.keywords {
+    font-size: 12px;
+}
+
+.listItem .keywords {
+    color: black;
+}
+
+.listItem .result {
+    color: black;
+}
+
+.BODY_N {
+    background: url(../../sitepics/InsGreenL_White.jpg) no-repeat left bottom;
+    overflow: auto;
+    margin: 0px;
+    background-repeat: no-repeat;
+    SCROLLBAR-FACE-COLOR: #ffffff;
+    SCROLLBAR-HIGHLIGHT-COLOR: #ADC5AB;
+    SCROLLBAR-SHADOW-COLOR: #7F9DB9;
+    SCROLLBAR-3DLIGHT-COLOR: white;
+    SCROLLBAR-ARROW-COLOR: black;
+    SCROLLBAR-TRACK-COLOR: white;
+    SCROLLBAR-DARKSHADOW-COLOR: #7F9DB9;
+    SCROLLBAR-WIDTH: 5px;
+}
+
+HR {
+    COLOR: white;
+    HEIGHT: 1px
+}
+
+.subgeneralGrid {
+    background-color: #FFE4B5;
+    FONT-WEIGHT: bolder;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: 14px;
+    COLOR: black;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+.text {
+    border: 1px solid #c9c9c9;
+    margin-right: 0px;
+}
+
+.textred {
+    BORDER-RIGHT: 1px solid red;
+    BORDER-LEFT: 1px solid red;
+    BORDER-TOP: 1px solid red;
+    BORDER-BOTTOM: 1px solid red
+}
+
+.textHeb {
+    direction: rtl;
+    BORDER-RIGHT: 1px solid #c9c9c9;
+    BORDER-LEFT: 1px solid #c9c9c9;
+    BORDER-TOP: 1px solid #c9c9c9;
+    BORDER-BOTTOM: 1px solid #c9c9c9
+}
+
+.textRTL {
+    direction: rtl;
+}
+
+.textbold {
+    BORDER-RIGHT: 1px solid #c9c9c9;
+    BORDER-LEFT: 1px solid #c9c9c9;
+    BORDER-TOP: 1px solid #c9c9c9;
+    BORDER-BOTTOM: 1px solid #c9c9c9;
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    COLOR: #575757;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none;
+}
+
+
+.newsIn {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    COLOR: black;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+.NewsHead {
+    font-weight: bolder;
+    font-size: 14px;
+    color: #3268c8;
+    font-family: Arial;
+    text-decoration: none;
+}
+
+.TextHead {
+    font-weight: bolder;
+    font-size: 14px;
+    color: #003298;
+    font-family: Arial;
+    text-decoration: none;
+}
+
+.NewsHeadUrgen {
+    font-weight: bolder;
+    font-size: 14px;
+    color: #d5002d;
+    font-family: Arial;
+    text-decoration: none;
+}
+
+.NewsAuthor {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 14px;
+    COLOR: black;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+centeredTable {
+    margin: 20px auto;
+    width: 400px;
+}
+
+.NewsText1 {
+    font-size: 14px;
+    color: #595959;
+    font-family: Arial;
+    text-decoration: none;
+    overflow: auto;
+}
+
+.NewsText {
+    FONT-SIZE: 12px;
+    COLOR: black;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none;
+    overflow: auto;
+}
+
+.NewsTextsmall {
+    font-size: 12px;
+    color: #595959;
+    font-family: Arial;
+    text-decoration: none;
+}
+
+.TextMainPage {
+    font-size: 14px;
+    color: #003298;
+    font-family: Arial;
+    text-decoration: none;
+}
+
+.NewsDate {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 10px;
+    COLOR: gray;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+.txtHead {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    COLOR: #8b0000;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+.NewsDateNote {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 10px;
+    COLOR: #8b0000;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+.PageCount {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    COLOR: black;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+.PageCountMove {
+    FONT-SIZE: 12px;
+    COLOR: #696969;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+    .PageCountMove:hover {
+        FONT-SIZE: 12px;
+        COLOR: #e89801;
+        FONT-FAMILY: Arial;
+        TEXT-DECORATION: none
+    }
+
+.MapGrandfather {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 14px;
+    COLOR: #575757;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+.headergrid {
+    background-color: #0066CC;
+    font-weight: bolder;
+    text-justify: inter-word;
+    font-size: 13px;
+    color: #ffffff;
+    direction: rtl;
+    font-family: Arial;
+    text-decoration: none;
+}
+
+.headergridgray {
+    background-color: #DFDFDF;
+    font-weight: bolder;
+    text-justify: inter-word;
+    font-size: 14px;
+    color: #000;
+    direction: rtl;
+    font-family: Arial;
+    text-decoration: none;
+}
+
+.MapFather {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    COLOR: #575757;
+    FONT-FAMILY: Arial;
+    text-decoration: none;
+}
+
+.MapFatherRed {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    COLOR: red;
+    FONT-FAMILY: Arial;
+    text-decoration: none;
+}
+
+.MapFatherWhite {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    COLOR: #ffffff;
+    FONT-FAMILY: Arial;
+    text-decoration: none;
+}
+
+.MapFatherBlue {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    color: #3268c8;
+    FONT-FAMILY: Arial;
+    text-decoration: none;
+}
+
+.MapFatherHeb {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    COLOR: #575757;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none;
+    direction: rtl
+}
+
+.NoteFather {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    COLOR: red;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+.SortFather {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 16px;
+    COLOR: #ffffff;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+    .SortFather:hover {
+        FONT-WEIGHT: bolder;
+        FONT-SIZE: 16px;
+        COLOR: #ffffff;
+        FONT-FAMILY: Arial;
+        TEXT-DECORATION: underline
+    }
+
+.MapSun {
+    FONT-SIZE: 13px;
+    COLOR: #575757;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+    .MapSun:hover {
+        FONT-SIZE: 13px;
+        COLOR: #575757;
+        FONT-FAMILY: Arial;
+        TEXT-DECORATION: underline
+    }
+
+.Hospital {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 16px;
+    COLOR: midnightblue;
+    FONT-FAMILY: Arial;
+    height: 18px;
+}
+
+.HospitalBlack {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 18px;
+    COLOR: Black;
+    FONT-FAMILY: Arial;
+    height: 20px;
+}
+
+.Hospitalsmall {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 15px;
+    COLOR: midnightblue;
+    FONT-FAMILY: Arial
+}
+
+.Description {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 16px;
+    COLOR: midnightblue;
+    FONT-FAMILY: Arial
+}
+
+.FormSback {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    COLOR: red;
+    FONT-FAMILY: Arial
+}
+
+.rotate800 {
+    LEFT: 52px;
+    WIDTH: 511px;
+    CLIP: rect(0px 479px 67px 10px);
+    POSITION: absolute;
+    TOP: 210px;
+    HEIGHT: 67px;
+    BACKGROUND-COLOR: #ff0000
+}
+
+.rotate1024 {
+    Z-INDEX: 1;
+    LEFT: -90px;
+    WIDTH: 890px;
+    CLIP: rect(0px 890px 167px 110px);
+    POSITION: absolute;
+    TOP: 260px;
+    HEIGHT: 92px;
+    BACKGROUND-COLOR: #ffffff
+}
+
+.menu01 {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 14px;
+    CURSOR: hand;
+    COLOR: #ffffff;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #ee9900;
+    height: 22px;
+}
+
+.menu01sub {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    CURSOR: hand;
+    COLOR: #ffffff;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #ee9900;
+}
+
+.menu01Over {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 14px;
+    CURSOR: hand;
+    COLOR: #ffffff;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #00a9ec
+}
+
+.menu02 {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 14px;
+    CURSOR: hand;
+    COLOR: #ffffff;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #f5ba6c
+}
+
+.menu03 {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 14px;
+    CURSOR: hand;
+    COLOR: #ffffff;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #00a9ec
+}
+
+.menu03sub {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    CURSOR: hand;
+    COLOR: #ffffff;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #00a9ec
+}
+
+.menu04 {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 14px;
+    CURSOR: hand;
+    COLOR: Navy;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: lightskyblue
+}
+
+.menu04over {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 14px;
+    CURSOR: hand;
+    COLOR: Red;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: lightskyblue
+}
+
+.menu02Over {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 14px;
+    CURSOR: hand;
+    COLOR: #ffffff;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #9fd5f9
+}
+
+.span1 {
+    FONT-WEIGHT: bolder;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: 12px;
+    COLOR: #e89801;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+    .span1:hover {
+        FONT-WEIGHT: bolder;
+        TEXT-JUSTIFY: inter-word;
+        FONT-SIZE: 12px;
+        COLOR: #00a9ec;
+        DIRECTION: rtl;
+        FONT-FAMILY: Arial;
+        TEXT-DECORATION: none
+    }
+
+.span2 {
+    FONT-WEIGHT: bolder;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: 12px;
+    COLOR: #e89801;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+    .span2:hover {
+        FONT-WEIGHT: bolder;
+        TEXT-JUSTIFY: inter-word;
+        FONT-SIZE: 12px;
+        COLOR: #13b232;
+        DIRECTION: rtl;
+        FONT-FAMILY: Arial;
+        TEXT-DECORATION: none
+    }
+
+.span0 {
+    FONT-WEIGHT: normal;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: small;
+    COLOR: #e89801;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial
+}
+
+.td0 {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    CURSOR: hand;
+    COLOR: #e89801;
+    FONT-FAMILY: Arial
+}
+
+.td1 {
+    BORDER-TOP: #ffffff 1px solid;
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 14px;
+    BORDER-LEFT: #ffffff 1px solid;
+    CURSOR: hand;
+    COLOR: #ffffff;
+    BORDER-BOTTOM: #ffffff 1px solid;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #e89801
+}
+
+.menuDiv {
+    BORDER-RIGHT: #ffffff 1px solid;
+    BORDER-TOP: #ffffff 1px solid;
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    Z-INDEX: 10;
+    MARGIN-LEFT: 12px;
+    BORDER-LEFT: #ffffff 1px solid;
+    CURSOR: hand;
+    COLOR: #ffffff;
+    BORDER-BOTTOM: #ffffff 1px solid;
+    FONT-FAMILY: Arial;
+    POSITION: absolute;
+    BACKGROUND-COLOR: #f5ba6c;
+    TEXT-ALIGN: right
+}
+
+.ScroolBottom {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 10px;
+    CURSOR: hand;
+    COLOR: #ffffff;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #f5ba6c
+}
+
+.Smenu01 {
+    FONT-WEIGHT: bolder;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: 13px;
+    COLOR: #ffffff;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+    .Smenu01:hover {
+        FONT-WEIGHT: bolder;
+        TEXT-JUSTIFY: inter-word;
+        FONT-SIZE: 13px;
+        COLOR: #ffffff;
+        DIRECTION: rtl;
+        FONT-FAMILY: Arial;
+        TEXT-DECORATION: none
+    }
+
+.Smenu02 {
+    FONT-WEIGHT: bolder;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: 13px;
+    COLOR: #ffffff;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+    .Smenu02:hover {
+        FONT-WEIGHT: bolder;
+        TEXT-JUSTIFY: inter-word;
+        FONT-SIZE: 13px;
+        COLOR: #ffffff;
+        DIRECTION: rtl;
+        FONT-FAMILY: Arial;
+        TEXT-DECORATION: none
+    }
+
+.submenu {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    COLOR: #ffffff;
+    FONT-FAMILY: Arial;
+    HEIGHT: 19px;
+    TEXT-DECORATION: none
+}
+
+    .submenu:hover {
+        FONT-WEIGHT: bolder;
+        FONT-SIZE: 12px;
+        COLOR: black;
+        FONT-FAMILY: Arial;
+        HEIGHT: 19px;
+        TEXT-DECORATION: none
+    }
+
+.menuM {
+    FONT-WEIGHT: bolder;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: 15px;
+    COLOR: #ffffff;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+.clickmenu {
+    FONT-WEIGHT: bolder;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: 13px;
+    COLOR: #ffffff;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+    .clickmenu:hover {
+        FONT-WEIGHT: bolder;
+        TEXT-JUSTIFY: inter-word;
+        FONT-SIZE: 13px;
+        COLOR: #ffffff;
+        DIRECTION: rtl;
+        FONT-FAMILY: Arial;
+        TEXT-DECORATION: none
+    }
+
+INPUT.btnClass {
+    border-style: solid;
+    border-color: inherit;
+    border-width: 1px;
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 12px;
+    CURSOR: hand;
+    COLOR: white;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #000066;
+    height: 23px;
+}
+
+INPUT.btnClassRed {
+    font-weight: bold;
+    border: solid 1px #a3a3a3;
+    cursor: hand;
+    color: #EFB59C;
+    font-family: arial,helvetica,clean,sans-serif;
+    font-size: small;
+    background: url(../../SitePics/sprite.png) #bfdaff repeat-x left -1410px;
+}
+
+    INPUT.btnClassRed:hover {
+        background: url(../../SitePics/sprite.png) #bfdaff repeat-x left -1310px;
+        color: #8A203A;
+    }
+
+INPUT.btnwindowClass {
+    border-right: 1px solid;
+    border-top: 1px solid;
+    font-weight: bold;
+    font-size: 12px;
+    border-left: 1px solid;
+    cursor: hand;
+    color: white;
+    border-bottom: 1px solid;
+    font-family: Arial;
+    background-color: #6699ff;
+}
+
+.doctitle {
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 20px;
+    COLOR: black;
+    FONT-FAMILY: Arial
+}
+
+.mdFtr {
+    FONT-WEIGHT: normal;
+    FONT-SIZE: 9pt;
+    COLOR: dimgray;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+    .mdFtr:hover {
+        FONT-WEIGHT: normal;
+        FONT-SIZE: 9pt;
+        COLOR: dimgray;
+        FONT-FAMILY: Arial;
+        TEXT-DECORATION: underline
+    }
+
+.txt {
+    FONT-SIZE: 13px;
+    COLOR: black;
+    FONT-FAMILY: Arial
+}
+
+.txtForSearch {
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 16px;
+    COLOR: #336699;
+    FONT-FAMILY: Arial
+}
+
+.txtForType {
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 14px;
+    COLOR: slategray;
+    FONT-FAMILY: Arial
+}
+
+.txtphone {
+    FONT-WEIGHT: normal;
+    FONT-SIZE: 12px;
+    COLOR: black;
+    FONT-FAMILY: Arial
+}
+
+.txtsmall {
+    FONT-WEIGHT: normal;
+    FONT-SIZE: 13px;
+    COLOR: black;
+    FONT-FAMILY: Arial
+}
+
+    .txtsmall:hover {
+        FONT-WEIGHT: bold;
+        FONT-SIZE: 13px;
+        COLOR: blue;
+        FONT-FAMILY: Arial
+    }
+
+.tdtat {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 16px;
+    COLOR: darkred;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+    .tdtat:hover {
+        FONT-SIZE: 15px;
+        CURSOR: hand;
+        COLOR: darkblue;
+        FONT-FAMILY: Arial;
+        TEXT-DECORATION: none
+    }
+
+.tdtatbig {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 20px;
+    COLOR: darkblue;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+.titles {
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 13px;
+    COLOR: darkblue;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+    .titles:hover {
+        FONT-SIZE: 13px;
+        COLOR: darkred;
+        FONT-FAMILY: Arial;
+        TEXT-DECORATION: none
+    }
+
+.menutop {
+    FONT-SIZE: 18px;
+    HEIGHT: 18px;
+    border-right: 1px solid white;
+    BACKGROUND-COLOR: #00a9ec
+}
+
+.menutop1 {
+    FONT-SIZE: 16px;
+    HEIGHT: 16px;
+    border-right: 1px solid white;
+    BACKGROUND-COLOR: #9fd5f9
+}
+
+.menutop2 {
+    FONT-SIZE: 16px;
+    HEIGHT: 16px;
+    BACKGROUND-COLOR: #00a9ec
+}
+
+.menubottom {
+    FONT-SIZE: 16px;
+    HEIGHT: 16px;
+    border-right: 1px solid white;
+}
+
+.menubottom1 {
+    FONT-SIZE: 16px;
+    HEIGHT: 16px;
+    border-right: 1px solid white;
+    BACKGROUND-COLOR: #13b232
+}
+
+.menubottom2 {
+    FONT-SIZE: 16px;
+    HEIGHT: 16px;
+    BACKGROUND-COLOR: #b4d8aa
+}
+
+.mark {
+    FONT-WEIGHT: bolder;
+    COLOR: red;
+    FONT-FAMILY: Arial
+}
+
+.middle {
+    HEIGHT: 82px;
+    FONT-SIZE: 18px
+}
+
+.stam {
+    BACKGROUND-COLOR: #9fd5f9
+}
+
+.menuline {
+    FONT-SIZE: 16px;
+    HEIGHT: 16px;
+    border-right: 1px solid white;
+}
+
+td.general {
+    background-color: #2E8B57;
+    FONT-WEIGHT: bolder;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: 16px;
+    COLOR: #ffffff;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+td.subgeneral {
+    background-color: #FFE4B5;
+    FONT-WEIGHT: bolder;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: 14px;
+    COLOR: black;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+select.comboHeb {
+    border: 3px solid Aqua;
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    COLOR: Black;
+    FONT-FAMILY: Arial (Hebrew);
+    text-align: right;
+    background: White;
+    direction: rtl;
+}
+
+select.combo {
+    border-right: aqua 2px solid;
+    border-top: aqua 2px solid;
+    font-weight: bolder;
+    font-size: 12px;
+    background: white;
+    border-left: aqua 2px solid;
+    color: black;
+    direction: rtl;
+    border-bottom: aqua 2px solid;
+    font-family: Arial;
+    text-align: left;
+}
+
+td.pages {
+    background-color: #FFCC66;
+}
+
+.pager {
+    color: #000066;
+    background-color: White;
+    direction: ltr;
+    font-weight: bold;
+    font-size: 14px;
+    height: 18px
+}
+
+td.pagesA {
+    background-color: #FFA500
+}
+
+input.ChangeStatus {
+    border: none;
+    background: url(../../sitepics/retry.ico) white fixed no-repeat center center;
+    CURSOR: hand;
+}
+
+input.Printer {
+    border: none;
+    background: url(../../sitepics/printer.gif) white fixed no-repeat center center;
+    CURSOR: hand;
+}
+
+INPUT.btnClassSubmit {
+    font-weight: bold;
+    font-size: 12px;
+    background: url(../../../sitepics/SearchArrow.gif) fixed no-repeat center center;
+    cursor: hand;
+    font-family: Arial;
+    width: 23px;
+    border: none
+}
+
+INPUT.btnClassInfo {
+    font-weight: bold;
+    font-size: 12px;
+    background: url(../../sitepics/search.gif) fixed no-repeat center center;
+    cursor: hand;
+    font-family: Arial;
+    width: 23px;
+    border: none
+}
+
+INput.InputTextClass {
+    border-right: #7f9db9 1pt solid;
+    table-layout: auto;
+    border-top: #7f9db9 1pt solid;
+    font-size: 13px;
+    border-left: #7f9db9 1pt solid;
+    direction: rtl;
+    border-bottom: #7f9db9 1pt solid;
+    font-family: Arial;
+    background-color: #ffffff;
+    color: Black;
+}
+
+select.InputTextClass {
+    border-right: #7f9db9 1pt solid;
+    table-layout: auto;
+    border-top: #7f9db9 1pt solid;
+    font-size: 13px;
+    border-left: #7f9db9 1pt solid;
+    direction: rtl;
+    border-bottom: #7f9db9 1pt solid;
+    font-family: Arial;
+    background-color: #ffffff;
+    height: 20px;
+}
+
+select.InputSmallTextClass {
+    border-right: #7f9db9 1pt solid;
+    table-layout: auto;
+    border-top: #7f9db9 1pt solid;
+    font-size: 11px;
+    border-left: #7f9db9 1pt solid;
+    direction: rtl;
+    border-bottom: #7f9db9 1pt solid;
+    font-family: Arial;
+    background-color: #ffffff;
+    height: 20px;
+}
+
+INput.InputTextClassEng {
+    border-right: #7f9db9 1px solid;
+    border-top: #7f9db9 1px solid;
+    font-size: 12px;
+    border-left: #7f9db9 1px solid;
+    border-bottom: #7f9db9 1px solid;
+    font-family: Arial;
+    direction: ltr;
+    background-color: #ffffff;
+}
+
+Table.InputTextClassEng {
+    border-right: #7f9db9 1px solid;
+    border-top: #7f9db9 1px solid;
+    font-size: 12px;
+    border-left: #7f9db9 1px solid;
+    border-bottom: #7f9db9 1px solid;
+    font-family: Arial;
+    direction: ltr;
+    background-color: #ffffff;
+}
+
+Textarea.InputTextClass {
+    border-right: #7f9db9 1pt solid;
+    table-layout: auto;
+    border-top: #7f9db9 1pt solid;
+    font-size: 12px;
+    border-left: #7f9db9 1pt solid;
+    direction: rtl;
+    border-bottom: #7f9db9 1pt solid;
+    font-family: Arial;
+    background-color: #ffffff;
+}
+
+.InputGreenTextClass {
+    border-right: #30952d 1px solid;
+    border-top: #30952d 1px solid;
+    font-size: 12px;
+    border-left: #30952d 1px solid;
+    border-bottom: #30952d 1px solid;
+    font-family: Arial;
+    background-color: #ffffff;
+}
+
+.lnkNewsHead {
+    font-weight: lighter;
+    font-size: 12px;
+    color: #3268c8;
+    font-family: Arial;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.lnkNewsHeadNoLine {
+    font-weight: lighter;
+    font-size: 12px;
+    color: #3268c8;
+    font-family: Arial;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.lnkNewsHeadWhite {
+    font-weight: lighter;
+    font-size: 12px;
+    color: #ffffff;
+    font-family: Arial;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.lnkNewsHeadImg {
+    font-weight: bold;
+    font-size: 12px;
+    padding-bottom: 5px;
+    color: #3268c8;
+    font-family: Arial;
+    text-decoration: underline;
+}
+
+input.btnProperties {
+    border: none;
+    background: url(../../sitepics/property1.ico) white fixed no-repeat center center;
+    CURSOR: hand;
+}
+
+INPUT.btnClassUp {
+    border-right: 1px solid;
+    border-top: 1px solid;
+    font-weight: bold;
+    font-size: 12px;
+    border-left: 1px solid;
+    background: url(../../sitepics/Up.gif) fixed no-repeat center center;
+    cursor: hand;
+    font-family: Arial;
+    width: 23px;
+    border: none
+}
+
+INPUT.btnClassDown {
+    border-right: 1px solid;
+    border-top: 1px solid;
+    font-weight: bold;
+    font-size: 12px;
+    border-left: 1px solid;
+    background: url(../../sitepics/Down.gif) fixed no-repeat center center;
+    cursor: hand;
+    font-family: Arial;
+    width: 23px;
+    border: none
+}
+
+INPUT.btnbnf {
+    border-right: #993366 1px solid;
+    border-top: #993366 1px solid;
+    font-weight: bold;
+    font-size: 12px;
+    filter: progid:DXImageTransform.Microsoft.dropshadow(OffX=3, OffY=3, Color= '#d3d3d3', Positive= 'true' );
+    border-left: #993366 1px solid;
+    cursor: hand;
+    color: #cc6633;
+    border-bottom: #993366 1px solid;
+    font-family: Arial;
+    background-color: white;
+}
+
+a.lnkNewsHead {
+    font-weight: bold;
+    font-size: 13px;
+    color: #3268c8;
+    font-family: Arial;
+    text-decoration: underline;
+    cursor: hand
+}
+
+INPUT.btnClassGreen {
+    font-weight: bold;
+    border: solid 1px #a3a3a3;
+    cursor: hand;
+    color: white;
+    font-family: arial,helvetica,clean,sans-serif;
+    font-size: small;
+    background: url(../../SitePics/sprite.png) #bfdaff repeat-x left -1410px;
+}
+
+    INPUT.btnClassGreen:hover {
+        color: #000;
+        background: url(../../SitePics/sprite.png) #bfdaff repeat-x left -1310px;
+    }
+
+INPUT.btnClaimClassGreen {
+    font-weight: bold;
+    border: solid 1px #a3a3a3;
+    cursor: hand;
+    color: white;
+    font-family: arial,helvetica,clean,sans-serif;
+    font-size: small;
+    background-color: green;
+}
+
+    INPUT.btnClaimClassGreen:hover {
+        color: #000;
+        background-color: lightgreen;
+    }
+
+.TopMenuBar {
+    height: 20px;
+    background: url(../../SitePics/sprite.png) #bfdaff repeat-x left -1400px;
+}
+
+.MainHeader {
+    font-size: 35px;
+    font-weight: bold;
+    font-family: Arial;
+    color: #009900;
+}
+
+.MainPic {
+    background: url(../../SitePics/mainPic.jpg);
+    background-repeat: no-repeat;
+    height: 480px;
+    width: 640px
+}
+
+.TopMenuLink {
+    text-decoration: none;
+}
+
+.TopMenuRight {
+    background: url(../../SitePics/InsBlueR.jpg);
+    height: 50px;
+    width: 310px;
+    text-decoration: none;
+}
+
+.tdpanelClass {
+    border: 1px solid #C0C0C0;
+    padding: 5px;
+    background-color: #edf5ff;
+}
+
+.tdTopBottomClass {
+    border-top: 1px solid #C0C0C0;
+    border-bottom: 1px solid #C0C0C0;
+}
+
+.tdpanelClassGray {
+    border: 1px solid #C0C0C0;
+    padding: 5px;
+    background-color: #DFDFDF;
+}
+
+.messageBox {
+    border: 2px solid #006699;
+    vertical-align: middle;
+    text-align: center;
+    width: 350px;
+    height: 249px;
+    background-color: #D3D9FA;
+    padding: 1px;
+}
+
+.messageBoxInside {
+    background-color: #D3D9FA;
+    position: relative;
+    height: 249px;
+    vertical-align: middle;
+}
+
+.messageBoxTip {
+    border: 2px solid #006699;
+    vertical-align: middle;
+    text-align: center;
+    width: 550px;
+    height: 50px;
+    background-color: #FDFAC6;
+}
+
+.messageBoxInsideTip {
+    background-color: #FDFAC6;
+    position: relative;
+    height: 50px;
+    vertical-align: middle;
+    text-align: right;
+}
+
+.VEShadowTip {
+    position: absolute;
+    left: 12px;
+    top: 15px;
+    width: 550px;
+    height: 50px;
+    background-color: black;
+    -ms-filter: 'progid:DXImageTransform.Microsoft.Alpha(Opacity=25)';
+    filter: progid:DXImageTransform.Microsoft.Alpha(opacity=25);
+    -moz-opacity: 0.25;
+    opacity: 0.25;
+}
+
+.messageBoxNoHeight {
+    border: 2px solid #006699;
+    vertical-align: middle;
+    text-align: center;
+    width: 350px;
+    background-color: #D3D9FA;
+}
+
+.messageBoxInsideNoHeight {
+    background-color: #D3D9FA;
+    position: relative;
+    vertical-align: middle;
+}
+
+.VEShadowNoHeight {
+    position: absolute;
+    left: 12px;
+    top: 15px;
+    width: 350px;
+    background-color: black;
+    -ms-filter: 'progid:DXImageTransform.Microsoft.Alpha(Opacity=25)';
+    filter: progid:DXImageTransform.Microsoft.Alpha(opacity=25);
+    -moz-opacity: 0.25;
+    opacity: 0.25;
+}
+
+.VEShadow {
+    position: absolute;
+    left: 12px;
+    top: 15px;
+    width: 350px;
+    height: 250px;
+    background-color: black;
+    -ms-filter: 'progid:DXImageTransform.Microsoft.Alpha(Opacity=25)';
+    filter: progid:DXImageTransform.Microsoft.Alpha(opacity=25);
+    -moz-opacity: 0.25;
+    opacity: 0.25;
+}
+
+.MenuItem {
+    background: url(../../SitePics/sprite.png) #bfdaff repeat-x left -1400px;
+    color: #FFFFFF;
+    font-family: David;
+    font-size: large;
+    font-weight: bold;
+    text-align: right;
+    width: 220px;
+    border: 1px solid #FFFFFF;
+    padding: 5px;
+    height: 25px;
+}
+
+.DynamicMenuItem {
+    background: url(../../SitePics/sprite.png) #bfdaff repeat-x left -1310px;
+    color: #000;
+    font-family: David;
+    font-size: large;
+    font-weight: bold;
+    text-align: right;
+    width: 220px;
+    border: 1px solid #003399;
+    padding: 5px;
+    height: 25px;
+}
+
+.MenuItemSelected {
+    background: url(../../SitePics/sprite.png) #bfdaff repeat-x left -1310px;
+    text-align: right;
+    border: 1px solid #003399;
+    padding: 5px;
+    height: 25px;
+    color: #000;
+}
+
+.MenuItemHover {
+    color: #000;
+    background: url(../../SitePics/sprite.png) #bfdaff repeat-x left -1310px;
+    font-family: David;
+    font-size: large;
+    font-weight: bold;
+    width: 220px;
+    text-align: right;
+    border: 1px solid #003399;
+    padding: 5px;
+    height: 25px;
+}
+
+.MenuDynamicItemHover {
+    background: url(../../SitePics/sprite.png) #bfdaff repeat-x left -1400px;
+    color: #FFFFFF;
+    font-family: David;
+    font-size: large;
+    font-weight: bold;
+    width: 220px;
+    text-align: right;
+    border: 1px solid #003399;
+    padding: 5px;
+    height: 25px;
+}
+
+a.page {
+    font-weight: bold;
+    color: darkblue;
+    font-size: 10pt;
+    font-family: Arial;
+    width: 15px;
+    padding: 2px;
+}
+
+a.pageActivate {
+    font-weight: bold;
+    color: darkred;
+    font-size: 10pt;
+    font-family: Arial;
+    width: 15px;
+    padding: 2px;
+}
+
+.subtitletextRed {
+    font-weight: bold;
+    font-size: 10pt;
+    font-family: Arial;
+    color: #cc3300;
+}
+
+.subtitletextGreen {
+    font-weight: bold;
+    font-size: 10pt;
+    font-family: Arial;
+    color: #336600;
+}
+
+.accordion {
+    width: 240px;
+}
+
+.accordionHeader {
+    border: 1px solid #2F4F4F;
+    color: white;
+    background-color: #2E4d7B;
+    font-family: Arial, Sans-Serif;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 1px;
+    margin-top: 1px;
+    cursor: pointer;
+    text-align: right;
+    direction: rtl;
+}
+
+.accordionHeaderSelected {
+    border: 1px solid #2F4F4F;
+    color: white;
+    background-color: #5078B3;
+    font-family: Arial, Sans-Serif;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 5px;
+    margin-top: 5px;
+    cursor: pointer;
+    text-align: right;
+    direction: rtl;
+}
+
+.accordionContent {
+    background-color: #D3DEEF;
+    border: 1px solid #2F4F4F;
+    border-top: none;
+    padding: 5px;
+    padding-top: 10px;
+    text-align: right;
+    direction: rtl;
+}
+
+image.Info {
+    background-position: center center;
+    border-style: none;
+    float: left;
+    background-image: url('../SitePics/property1.ico');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.CustomComboBoxStyle .ajax__combobox_inputcontainer .ajax__combobox_textboxcontainer input {
+    border: solid 1px #7F9DB9;
+    font-size: 13px;
+    height: 18px;
+    text-align: right;
+}
+
+.CustomComboBoxStyle .ajax__combobox_inputcontainer .ajax__combobox_buttoncontainer button {
+    border: 0px none;
+    height: 18px;
+    width: 17px;
+    text-align: right;
+    background-color: #79B4F4;
+}
+
+.CustomComboBoxStyle .ajax__combobox_itemlist {
+    border-color: #7F9DB9;
+    font-family: Arial;
+    font-size: 12px;
+    text-align: right;
+}
+
+.selectedgridRow {
+    background-color: #003399;
+    Color: White;
+}
+
+.SecureText {
+    font-family: Arial;
+    font-size: 14px;
+    font-weight: bold;
+    font-style: normal;
+    color: #990000;
+    border: 2px solid darkred;
+    padding: 15px
+}
+
+.SecureTextRegular {
+    font-family: Arial;
+    font-size: 13px;
+    font-weight: bold;
+    font-style: normal;
+    color: #990000;
+    border: 2px solid darkred;
+    padding: 15px
+}
+
+.modalBackground {
+    background-color: black;
+    filter: alpha(opacity=70);
+    opacity: 0.7;
+}
+
+.PopUp {
+    background-color: #D3D9FA;
+    border-width: 1px;
+    border-color: #606060;
+    border-style: solid;
+    padding: 20px;
+}
+
+.NonVisible {
+    display: none;
+}
+
+a.btnClassGreen {
+    font-weight: bold;
+    border: none;
+    color: white;
+    font-family: arial,helvetica,clean,sans-serif;
+    font-size: small;
+    background: url(../../SitePics/sprite.png) #bfdaff repeat-x left -1410px;
+    text-align: center;
+    text-decoration: none;
+}
+
+div.btnClassGreen {
+    font-weight: bold;
+    cursor: hand;
+    color: white;
+    font-family: arial,helvetica,clean,sans-serif;
+    font-size: small;
+    background: url(../../SitePics/sprite.png) #bfdaff repeat-x left -1410px;
+    text-align: center;
+    text-decoration: none;
+}
+
+ div[id$="wrpAttachPopup"] {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+    z-index: 9999;
+}
+
+    div[id$="wrpAttachPopup"] .VEShadow {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.6);
+    }
+
+    div[id$="wrpAttachPopup"] .messageBoxInside {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 85%;
+        height: 85%;
+        transform: translate(-50%, -50%);
+        background: white;
+        padding: 10px;
+        border-radius: 8px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+
+
+   div[id$="wrpAttachPopup"] #loaderOverlay {
+        display: none;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(255,255,255,0.8);
+        z-index: 10000;
+    }
+
+/* ✅ wrapper פנימי ממורכז באמת */
+div[id$="wrpAttachPopup"] .loaderCenter {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+div[id$="wrpAttachPopup"] .loaderSpinner {
+    width: 40px;
+    height: 40px;
+    border: 6px solid #eee;
+    border-top: 6px solid #3498db;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.btnCancelAttach {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: #000;
+    height: 22px;
+    line-height: 20px;
+    min-width: 63px; /* מוקטן כדי שלא יהיה כבד ליד "הצג" */
+    padding: 0 0px; /* פחות padding = פחות עומס */
+
+    margin-right: 16px; /* ריווח מהאיבר שלידו (RTL) */
+
+    background-color: #f5f8fd; /* כמו inputs */
+
+    border: 1px solid #7f9db9;
+    /* נותן תחושת input ולא button מודרני */
+    box-shadow: inset 0 1px 2px rgba(0,0,0,0.1);
+    border-radius: 0;
+    display: inline-block;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    box-sizing: border-box;
+    /* מנטרל עיצובי דפדפן */
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: none;
+}
+
+    /* hover עדין מאוד */
+    .btnCancelAttach:hover {
+        background-color: #eef3fb;
+        border-color: #5a7dab;
+    }
+
+    /* מצב לחיצה */
+    .btnCancelAttach:active {
+        background-color: #e4ecf9;
+        border-color: #4f6d94;
+        box-shadow: inset 0 2px 3px rgba(0,0,0,0.15);
+    }
+#globalLoadingOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.35);
+    z-index: 999999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.globalLoading-box {
+    background: white;
+    padding: 25px 40px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(0,0,0,0.3);
+}
+
+.globalLoading-text {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #222;
+}
+
+.globalSpinner {
+    width: 40px;
+    height: 40px;
+    border: 4px solid #ddd;
+    border-top: 4px solid #2b7cff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: auto;
+}
+
+

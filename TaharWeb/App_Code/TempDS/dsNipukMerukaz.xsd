@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsNipukMerukaz" targetNamespace="http://tempuri.org/dsNipukMerukaz.xsd" xmlns:mstns="http://tempuri.org/dsNipukMerukaz.xsd" xmlns="http://tempuri.org/dsNipukMerukaz.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsNipukMerukaz" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_DataSetName="dsNipukMerukaz" msprop:Generator_UserDSName="dsNipukMerukaz">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="NipukMerukaz" msprop:Generator_TableClassName="NipukMerukazDataTable" msprop:Generator_RowEvArgName="NipukMerukazRowChangeEvent" msprop:Generator_TableVarName="tableNipukMerukaz" msprop:Generator_TablePropName="NipukMerukaz" msprop:Generator_RowDeletingName="NipukMerukazRowDeleting" msprop:Generator_RowChangingName="NipukMerukazRowChanging" msprop:Generator_RowDeletedName="NipukMerukazRowDeleted" msprop:Generator_RowClassName="NipukMerukazRow" msprop:Generator_RowEvHandlerName="NipukMerukazRowChangeEventHandler" msprop:Generator_RowChangedName="NipukMerukazRowChanged" msprop:Generator_UserTableName="NipukMerukaz">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="RequirementID" msprop:Generator_ColumnVarNameInTable="columnRequirementID" msprop:Generator_ColumnPropNameInRow="RequirementID" msprop:Generator_ColumnPropNameInTable="RequirementIDColumn" msprop:Generator_UserColumnName="RequirementID" type="xs:long" minOccurs="0" />
+              <xs:element name="InnerStatus" msprop:Generator_ColumnVarNameInTable="columnInnerStatus" msprop:Generator_ColumnPropNameInRow="InnerStatus" msprop:Generator_ColumnPropNameInTable="InnerStatusColumn" msprop:Generator_UserColumnName="InnerStatus" type="xs:int" minOccurs="0" />
+              <xs:element name="DTMNumber" msprop:Generator_ColumnVarNameInTable="columnDTMNumber" msprop:Generator_ColumnPropNameInRow="DTMNumber" msprop:Generator_ColumnPropNameInTable="DTMNumberColumn" msprop:Generator_UserColumnName="DTMNumber" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="NipukMerukazWithRequester" msprop:Generator_TableClassName="NipukMerukazWithRequesterDataTable" msprop:Generator_TableVarName="tableNipukMerukazWithRequester" msprop:Generator_TablePropName="NipukMerukazWithRequester" msprop:Generator_RowDeletingName="NipukMerukazWithRequesterRowDeleting" msprop:Generator_RowChangingName="NipukMerukazWithRequesterRowChanging" msprop:Generator_RowEvHandlerName="NipukMerukazWithRequesterRowChangeEventHandler" msprop:Generator_RowDeletedName="NipukMerukazWithRequesterRowDeleted" msprop:Generator_UserTableName="NipukMerukazWithRequester" msprop:Generator_RowChangedName="NipukMerukazWithRequesterRowChanged" msprop:Generator_RowEvArgName="NipukMerukazWithRequesterRowChangeEvent" msprop:Generator_RowClassName="NipukMerukazWithRequesterRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="RequirementID" msprop:Generator_ColumnVarNameInTable="columnRequirementID" msprop:Generator_ColumnPropNameInRow="RequirementID" msprop:Generator_ColumnPropNameInTable="RequirementIDColumn" msprop:Generator_UserColumnName="RequirementID" type="xs:long" minOccurs="0" />
+              <xs:element name="InnerStatus" msprop:Generator_ColumnVarNameInTable="columnInnerStatus" msprop:Generator_ColumnPropNameInRow="InnerStatus" msprop:Generator_ColumnPropNameInTable="InnerStatusColumn" msprop:Generator_UserColumnName="InnerStatus" type="xs:int" minOccurs="0" />
+              <xs:element name="DTMNumber" msprop:Generator_ColumnVarNameInTable="columnDTMNumber" msprop:Generator_ColumnPropNameInRow="DTMNumber" msprop:Generator_ColumnPropNameInTable="DTMNumberColumn" msprop:Generator_UserColumnName="DTMNumber" type="xs:int" minOccurs="0" />
+              <xs:element name="RequesterID" msprop:Generator_ColumnVarNameInTable="columnRequesterID" msprop:Generator_ColumnPropNameInRow="RequesterID" msprop:Generator_ColumnPropNameInTable="RequesterIDColumn" msprop:Generator_UserColumnName="RequesterID" type="xs:long" default="0" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

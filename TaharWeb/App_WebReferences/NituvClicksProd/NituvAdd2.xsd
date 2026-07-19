@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://www.clalit.org.il/InterfaceForNituv/1.0" elementFormDefault="qualified" targetNamespace="http://www.clalit.org.il/InterfaceForNituv/1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="https://sonline.clalit.org.il:4433/Clalit.InterfaceForNituv/NituvAdd.svc?xsd=xsd2" namespace="http://www.clalit.org.il/Infrastructure/1.0" />
+  <xs:import schemaLocation="https://sonline.clalit.org.il:4433/Clalit.InterfaceForNituv/NituvAdd.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/Zihui.ServiceModules.Server.SI" />
+  <xs:element name="AddPatientRelation">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q1="http://www.clalit.org.il/Infrastructure/1.0" minOccurs="0" name="MessageHeader" nillable="true" type="q1:MessageHeader" />
+        <xs:element xmlns:q2="http://schemas.datacontract.org/2004/07/Zihui.ServiceModules.Server.SI" minOccurs="0" name="Request" nillable="true" type="q2:AddPatientRelationServiceParameters" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddPatientRelationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddPatientRelationResult" nillable="true" type="tns:AddPatientRelation.AddPatientRelationResponse" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:complexType name="AddPatientRelation.AddPatientRelationResponse">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="StatusCode" type="xs:int" />
+      <xs:element minOccurs="0" name="StatusDescription" nillable="true" type="xs:string" />
+      <xs:element xmlns:q3="http://www.clalit.org.il/Infrastructure/1.0" minOccurs="0" name="MessageHeader" nillable="true" type="q3:MessageHeader" />
+      <xs:element xmlns:q4="http://schemas.datacontract.org/2004/07/Zihui.ServiceModules.Server.SI" minOccurs="0" name="nituvOutput" nillable="true" type="q4:AddRelationHeaderOutput" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="AddPatientRelation.AddPatientRelationResponse" nillable="true" type="tns:AddPatientRelation.AddPatientRelationResponse" />
+  <xs:element name="AddPatientRelationStringWrapper">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddPatientRelationServiceParameters_Request" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddPatientRelationStringWrapperResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddPatientRelationStringWrapperResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

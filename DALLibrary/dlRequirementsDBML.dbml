@@ -1,0 +1,150 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="Tahar_prod" Class="dlRequirementsDBMLDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="AppSettings" ConnectionString="Data Source=MKSQLT117\INSTANCE03;Initial Catalog=Tahar_prod;Integrated Security=True" SettingsObjectName="DALLibrary.Properties.Settings" SettingsPropertyName="Tahar_prodConnectionString" Provider="System.Data.SqlClient" />
+  <Function Name="dbo.spUpdateClinicBillInPayments" Method="spUpdateClinicBillInPayments">
+    <Parameter Name="Mosad" Parameter="mosad" Type="System.Int32" DbType="Int" />
+    <Parameter Name="PaymentsIncludedXML" Parameter="paymentsIncludedXML" Type="System.String" DbType="NText" />
+    <Parameter Name="RequesterRowID" Parameter="requesterRowID" Type="System.Int32" DbType="Int" />
+    <Parameter Name="ClinicBill" Parameter="clinicBill" Type="System.String" DbType="VarChar(20)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spDeleteSubRequirements" Method="spDeleteSubRequirements">
+    <Parameter Name="RequirementsXML" Parameter="requirementsXML" Type="System.String" DbType="VarChar(MAX)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spChangeRequirementSonStatus" Method="spChangeRequirementSonStatus">
+    <Parameter Name="RequirementsXML" Parameter="requirementsXML" Type="System.String" DbType="VarChar(MAX)" />
+    <Parameter Name="InnerStatus" Parameter="innerStatus" Type="System.Int32" DbType="Int" />
+    <Parameter Name="UpdateUser" Parameter="updateUser" Type="System.String" DbType="VarChar(30)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spSaveRequirementSonPageQty" Method="spSaveRequirementSonPageQty">
+    <Parameter Name="RequirementID" Parameter="requirementID" Type="System.Int64" DbType="BigInt" />
+    <Parameter Name="PageQty" Parameter="pageQty" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spAddRequirementSonToArchives" Method="spAddRequirementSonToArchives">
+    <Parameter Name="RequirementSonID" Parameter="requirementSonID" Type="System.Int64" DbType="BigInt" />
+    <Parameter Name="Mosad" Parameter="mosad" Type="System.Int32" DbType="Int" />
+    <Parameter Name="ArchiveCode" Parameter="archiveCode" Type="System.Int32" DbType="Int" />
+    <Parameter Name="SiteCode" Parameter="siteCode" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spRemoveRequirementSonFromArchives" Method="spRemoveRequirementSonFromArchives">
+    <Parameter Name="RequirementSonID" Parameter="requirementSonID" Type="System.Int64" DbType="BigInt" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spUpdateRequirementSonsForArchive" Method="spUpdateRequirementSonsForArchive">
+    <Parameter Name="RequirementParentID" Parameter="requirementParentID" Type="System.Int64" DbType="BigInt" />
+    <Parameter Name="ArchivesXML" Parameter="archivesXML" Type="System.String" DbType="VarChar(MAX)" />
+    <Parameter Name="UserName" Parameter="userName" Type="System.String" DbType="VarChar(30)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spSaveRequirementSonData" Method="spSaveRequirementSonData">
+    <Parameter Name="RequirementID" Parameter="requirementID" Type="System.Int64" DbType="BigInt" />
+    <Parameter Name="InnerStatus" Parameter="innerStatus" Type="System.Int32" DbType="Int" />
+    <Parameter Name="ManagerWorker" Parameter="managerWorker" Type="System.Int32" DbType="Int" />
+    <Parameter Name="CopierID" Parameter="copierID" Type="System.Int32" DbType="Int" />
+    <Parameter Name="PageQty" Parameter="pageQty" Type="System.Int32" DbType="Int" />
+    <Parameter Name="UpdateUser" Parameter="updateUser" Type="System.String" DbType="VarChar(30)" />
+    <Parameter Name="PhysPlacement" Parameter="physPlacement" Type="System.Int32" DbType="Int" />
+    <Parameter Name="PhysicalPlaceSimul" Parameter="physicalPlaceSimul" Type="System.Int32" DbType="Int" />
+    <Parameter Name="PhysicalPlaceType" Parameter="physicalPlaceType" Type="System.Int16" DbType="SmallInt" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spMoveRequirementsToExArchive" Method="spMoveRequirementsToExArchive">
+    <Parameter Name="RequirementsXML" Parameter="requirementsXML" Type="System.String" DbType="VarChar(MAX)" />
+    <Parameter Name="ArchiveSimul" Parameter="archiveSimul" Type="System.Int32" DbType="Int" />
+    <Parameter Name="RequirementFatherID" Parameter="requirementFatherID" Type="System.Int64" DbType="BigInt" />
+    <Parameter Name="UserName" Parameter="userName" Type="System.String" DbType="VarChar(30)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spChangeRequirementListStatus" Method="spChangeRequirementListStatus">
+    <Parameter Name="RequirementsXML" Parameter="requirementsXML" Type="System.String" DbType="VarChar(MAX)" />
+    <Parameter Name="InnerStatus" Parameter="innerStatus" Type="System.Int32" DbType="Int" />
+    <Parameter Name="UpdateUser" Parameter="updateUser" Type="System.String" DbType="VarChar(30)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spMoveRequirementsToNewFather" Method="spMoveRequirementsToNewFather">
+    <Parameter Name="RequirementsXML" Parameter="requirementsXML" Type="System.String" DbType="VarChar(MAX)" />
+    <Parameter Name="RequirementFatherID" Parameter="requirementFatherID" Type="System.Int64" DbType="BigInt" />
+    <Parameter Name="UserName" Parameter="userName" Type="System.String" DbType="VarChar(30)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spSetDeleteStatusToRequirement" Method="spSetDeleteStatusToRequirement">
+    <Parameter Name="RequirementID" Parameter="requirementID" Type="System.Int64" DbType="BigInt" />
+    <Parameter Name="DeleteReasonCode" Parameter="deleteReasonCode" Type="System.Int16" DbType="SmallInt" />
+    <Parameter Name="StatusCode" Parameter="statusCode" Type="System.Int16" DbType="SmallInt" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spDTMCancelingWithReason" Method="spDTMCancelingWithReason">
+    <Parameter Name="DTMCode" Parameter="dTMCode" Type="System.Int32" DbType="Int" />
+    <Parameter Name="CancelReason" Parameter="cancelReason" Type="System.Int16" DbType="SmallInt" />
+    <Parameter Name="CancelComment" Parameter="cancelComment" Type="System.String" DbType="VarChar(100)" />
+    <Parameter Name="UserName" Parameter="userName" Type="System.String" DbType="VarChar(30)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spDTmResetisChangedFlag" Method="spDTmResetisChangedFlag">
+    <Parameter Name="DTMCode" Parameter="dTMCode" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spAddMorServicesToRequrement" Method="spAddMorServicesToRequrement">
+    <Parameter Name="RequirementID" Parameter="requirementID" Type="System.Int64" DbType="BigInt" />
+    <Parameter Name="ServiceToRequesterID" Parameter="serviceToRequesterID" Type="System.Int64" DbType="BigInt" />
+    <Parameter Name="UserName" Parameter="userName" Type="System.String" DbType="VarChar(30)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spRemoveMorServicesFromRequrement" Method="spRemoveMorServicesFromRequrement">
+    <Parameter Name="RequirementID" Parameter="requirementID" Type="System.Int64" DbType="BigInt" />
+    <Parameter Name="ServiceCode" Parameter="serviceCode" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spUpdateTaarifCostInRequirement" Method="spUpdateTaarifCostInRequirement">
+    <Parameter Name="RequirementID" Parameter="requirementID" Type="System.Int64" DbType="BigInt" />
+    <Parameter Name="TaarifCost" Parameter="taarifCost" Type="System.Decimal" DbType="Decimal(12,2)" />
+    <Parameter Name="UserName" Parameter="userName" Type="System.String" DbType="VarChar(30)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spUpdateRequirementDiscount" Method="spUpdateRequirementDiscount">
+    <Parameter Name="RequirementID" Parameter="requirementID" Type="System.Int64" DbType="BigInt" />
+    <Parameter Name="Discount" Parameter="discount" Type="System.Int32" DbType="Int" />
+    <Parameter Name="UserName" Parameter="userName" Type="System.String" DbType="VarChar(30)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spUpdateManualDiscount" Method="spUpdateManualDiscount">
+    <Parameter Name="RequirementID" Parameter="requirementID" Type="System.Int64" DbType="BigInt" />
+    <Parameter Name="DiscountSum" Parameter="discountSum" Type="System.Decimal" DbType="Decimal(12,2)" />
+    <Parameter Name="DiscountPercent" Parameter="discountPercent" Type="System.Decimal" DbType="Decimal(10,6)" />
+    <Parameter Name="DiscountReason" Parameter="discountReason" Type="System.Int16" DbType="SmallInt" />
+    <Parameter Name="UserName" Parameter="userName" Type="System.String" DbType="VarChar(30)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spDeleteRequirementsFromTable" Method="spDeleteRequirementsFromTable">
+    <Parameter Name="RequirementID" Parameter="requirementID" Type="System.Int64" DbType="BigInt" />
+    <Parameter Name="Mosad" Parameter="mosad" Type="System.Int32" DbType="Int" />
+    <Parameter Name="UserName" Parameter="userName" Type="System.String" DbType="VarChar(30)" />
+    <Parameter Name="IsLogicalDelete" Parameter="isLogicalDelete" Type="System.Boolean" DbType="Bit" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spUpdateDTMCloseStatus" Method="spUpdateDTMCloseStatus">
+    <Parameter Name="UserName" Parameter="userName" Type="System.String" DbType="VarChar(30)" />
+    <Parameter Name="CloseStatus" Parameter="closeStatus" Type="System.Int32" DbType="Int" />
+    <Parameter Name="ToRequirementAutoStatus" Parameter="toRequirementAutoStatus" Type="System.Int32" DbType="Int" />
+    <Parameter Name="DTMCode" Parameter="dTMCode" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spUpdateUndoneRequirementsAutoStatView" Method="spUpdateUndoneRequirementsAutoStatView">
+    <Parameter Name="RowID" Parameter="rowID" Type="System.Int64" DbType="BigInt" />
+    <Parameter Name="WasViewed" Parameter="wasViewed" Type="System.Byte" DbType="TinyInt" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spUpdateDTMGeneralComments" Method="spUpdateDTMGeneralComments">
+    <Parameter Name="PayRequirementID" Parameter="payRequirementID" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Comment" Parameter="comment" Type="System.String" DbType="VarChar(550)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spUpdateDTMTotal" Method="spUpdateDTMTotal">
+    <Parameter Name="DTMCode" Parameter="dTMCode" Type="System.Int32" DbType="Int" />
+    <Parameter Name="UpdateUser" Parameter="updateUser" Type="System.String" DbType="VarChar(30)" />
+    <Return Type="System.Int32" />
+  </Function>
+</Database>

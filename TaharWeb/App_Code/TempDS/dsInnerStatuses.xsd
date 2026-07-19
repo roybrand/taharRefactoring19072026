@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsInnerStatuses" targetNamespace="http://tempuri.org/dsInnerStatuses.xsd" xmlns:mstns="http://tempuri.org/dsInnerStatuses.xsd" xmlns="http://tempuri.org/dsInnerStatuses.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsInnerStatuses" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="dsInnerStatuses" msprop:Generator_DataSetName="dsInnerStatuses">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="InnerStatuses" msprop:Generator_TableClassName="InnerStatusesDataTable" msprop:Generator_TableVarName="tableInnerStatuses" msprop:Generator_TablePropName="InnerStatuses" msprop:Generator_RowDeletingName="InnerStatusesRowDeleting" msprop:Generator_UserTableName="InnerStatuses" msprop:Generator_RowChangingName="InnerStatusesRowChanging" msprop:Generator_RowEvHandlerName="InnerStatusesRowChangeEventHandler" msprop:Generator_RowDeletedName="InnerStatusesRowDeleted" msprop:Generator_RowEvArgName="InnerStatusesRowChangeEvent" msprop:Generator_RowChangedName="InnerStatusesRowChanged" msprop:Generator_RowClassName="InnerStatusesRow">
+          <xs:complexType>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

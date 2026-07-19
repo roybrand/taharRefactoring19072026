@@ -1,0 +1,834 @@
+﻿<html><head><tile></tile><link href="../App_Themes/PrintSite/StyleSheet.css" type="text/css" rel="stylesheet" />
+<link href="../App_Themes/PrintingStyle/StyleSheet.css" type="text/css" rel="stylesheet" />
+</head><body>
+<table align='center' border=0><tr><td>
+<TABLE style="WIDTH: 960px; HEIGHT: 100%" id=divDoc border=0>
+
+<TR>
+<TD dir=rtl class=MapFather vAlign=center align=middle>
+<TABLE width=950>
+
+<TR>
+<TD style="HEIGHT: 20px" colSpan=2 align=left><A href="javascript:window.print()"><IMG style="BORDER-BOTTOM-STYLE: none; BORDER-RIGHT-STYLE: none; BORDER-TOP-STYLE: none; BORDER-LEFT-STYLE: none" class=print_button src="../SitePics/printer.gif"></A> &nbsp;&nbsp;<A id=PrintReportHeader1_lnkExcel href="javascript:MakeExcel()"><IMG style="BORDER-BOTTOM-STYLE: none; BORDER-RIGHT-STYLE: none; BORDER-TOP-STYLE: none; BORDER-LEFT-STYLE: none" class=print_button src="../SitePics/excel.jpg"></A> </TD></TR>
+<TR>
+<TD align=right><SPAN style="FONT-WEIGHT: bold" id=PrintReportHeader1_lblSystem class=MapGrandfather>מערכת תע"ר</SPAN></TD>
+<TD align=left><IMG style="BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; HEIGHT: 46px; BORDER-TOP: 0px; BORDER-RIGHT: 0px" id=PrintReportHeader1_imgLogo src="../SitePics/nClalit.jpg"> </TD></TR>
+<TR>
+<TD style="WIDTH: 50%" align=right><SPAN id=PrintReportHeader1_lblMosadName class=MapFather>מוסד :</SPAN>&nbsp;&nbsp;<SPAN id=PrintReportHeader1_inpMosadName class=MapFather>מחוז ירושלים</SPAN></TD>
+<TD style="WIDTH: 50%" align=left><SPAN id=PrintReportHeader1_lblPrintDate class=MapFather>תאריך הדפסה :</SPAN>&nbsp;&nbsp;<SPAN id=PrintReportHeader1_inpPrintDate class=MapFather>09/07/2013 02:45</SPAN></TD></TR>
+<TR>
+<TD colSpan=2 align=left><SPAN id=PrintReportHeader1_lblUser class=MapFather>שם מדפיס :</SPAN>&nbsp;&nbsp;<SPAN id=PrintReportHeader1_inpPrintUser class=MapFather>איגור מובשיץ</SPAN></TD></TR>
+<TR>
+<TD colSpan=2 align=middle><SPAN style="FONT-WEIGHT: bold" id=PrintReportHeader1_lblContent class=MapFather>מידע חסוי</SPAN></TD></TR>
+</TABLE></TD></TR>
+<TR>
+<TD class=HospitalBlack vAlign=center align=middle><SPAN id=lblRequestsListHeader>רשימת בקשות</SPAN></TD></TR>
+<TR>
+<TD align=right>&nbsp;</TD></TR>
+<TR>
+<TD align=middle>
+<TABLE class=tdpanelClassGray width="100%">
+
+<TR>
+<TD>
+<TABLE id=tblParams border=0 cellSpacing=1 cellPadding=1 width=960>
+
+<TR align=right>
+<TD style="WIDTH: 60px"><SPAN id=lblMosad class=MapFather>מוסד</SPAN></TD>
+<TD style="WIDTH: 60px"><SPAN id=lblMosadNumber class=MapGrandfather>10000</SPAN></TD>
+<TD style="WIDTH: 61px"><SPAN id=lblRequesterGroupDesc class=MapFather>קבוצות</SPAN></TD>
+<TD style="WIDTH: 135px" dir=rtl><SPAN id=inpRequesterGroupDesc class=MapGrandfather>הכל</SPAN></TD>
+<TD style="WIDTH: 70px"><SPAN id=lblRequestersDesc class=MapFather>גורם מבקש</SPAN></TD>
+<TD style="WIDTH: 135px" dir=rtl><SPAN id=inpRequestersDesc class=MapGrandfather>הכל</SPAN></TD>
+<TD style="WIDTH: 30px"><SPAN id=lblTZNumber class=MapFather>ת.ז.</SPAN></TD>
+<TD style="WIDTH: 70px" dir=rtl><SPAN id=inpTZNumber class=MapGrandfather>0</SPAN></TD>
+<TD style="WIDTH: 70px"><SPAN id=lblLastName class=MapFather>שם משפחה</SPAN></TD>
+<TD style="WIDTH: 80px" dir=rtl><SPAN id=inpLastName class=MapGrandfather></SPAN></TD>
+<TD style="WIDTH: 60px"><SPAN id=lblFirstName class=MapFather>שם פרטי</SPAN></TD>
+<TD style="WIDTH: 80px" dir=rtl><SPAN id=inpFirstName class=MapGrandfather></SPAN></TD></TR>
+<TR vAlign=center align=right>
+<TD><SPAN id=lblRequestNo class=MapFather>מס' בקשה</SPAN></TD>
+<TD><SPAN id=inpRequestNo class=MapGrandfather></SPAN></TD>
+<TD><SPAN id=lblRequestStatusDesc class=MapFather>סטטוס</SPAN></TD>
+<TD dir=rtl><SPAN id=inpRequestStatusDesc class=MapGrandfather>הכל</SPAN></TD>
+<TD><SPAN id=lblReasonsDesc class=MapFather>סיבות</SPAN></TD>
+<TD dir=rtl><SPAN id=inpReasonsDesc class=MapGrandfather>הכל</SPAN></TD>
+<TD colSpan=2><SPAN id=lblReqestDateInterval class=MapFather>טווח תאריכי בקשות :</SPAN></TD>
+<TD><SPAN id=lblFromDate class=MapFather>מתאריך</SPAN></TD>
+<TD dir=rtl><SPAN id=inpFromDate class=MapGrandfather>09/04/2013</SPAN></TD>
+<TD><SPAN id=lblToDate class=MapFather>עד תאריך</SPAN></TD>
+<TD dir=rtl><SPAN id=inpToDate class=MapGrandfather>09/07/2013</SPAN></TD></TR>
+<TR vAlign=center align=right>
+<TD><SPAN id=lblDeptDesc class=MapFather>חובות</SPAN></TD>
+<TD><SPAN id=inpDeptDesc class=MapGrandfather>ללא</SPAN></TD>
+<TD colSpan=7>
+<TABLE cellSpacing=0 cellPadding=0 width="100%">
+
+<TR>
+<TD style="WIDTH: 64px"><SPAN id=lblClinic class=MapFather>יחידה/רופא</SPAN></TD>
+<TD style="WIDTH: 355px" dir=rtl><SPAN id=inpClinic class=MapGrandfather>הכל</SPAN> </TD>
+<TD style="WIDTH: 69px"><SPAN id=lblTransferedToDesc class=MapFather>הועבר אל</SPAN></TD>
+<TD dir=rtl><SPAN id=inpTransferedToDesc class=MapGrandfather>הכל</SPAN></TD></TR></TABLE></TD>
+<TD><SPAN id=lblSorting class=MapFather>מיון לפי</SPAN> </TD>
+<TD colSpan=2><SPAN id=inpSorting class=MapFather>מספר בקשה בסדר יורד</SPAN> </TD></TR></TABLE></TD></TR></TABLE></TD></TR>
+<TR>
+<TD style="HEIGHT: 30px" vAlign=center align=middle><SPAN id=lblSearchResult class=MapFather>נמצאו 74 בקשות </SPAN></TD></TR>
+<TR>
+<TD align=left>&nbsp;</TD></TR>
+<TR>
+<TD vAlign=top align=middle>
+<DIV>
+<TABLE style="BORDER-BOTTOM-STYLE: solid; BORDER-BOTTOM-COLOR: black; BORDER-RIGHT-STYLE: solid; BORDER-TOP-COLOR: black; WIDTH: 100%; BORDER-COLLAPSE: collapse; BORDER-TOP-STYLE: solid; HEIGHT: 20px; BORDER-RIGHT-COLOR: black; BORDER-LEFT-STYLE: solid; BORDER-LEFT-COLOR: black" id=grdResult border=1 rules=all cellSpacing=0 align=center>
+
+<TR style="HEIGHT: 35px" class=headergridgray align=right>
+<TH style="COLOR: black" scope=col align=middle>מס' בקשה</TH>
+<TH style="COLOR: black" scope=col align=middle>ת. בקשה</TH>
+<TH style="COLOR: black" scope=col align=right>גורם מבקש</TH>
+<TH style="COLOR: black" scope=col align=right>ת.ז.</TH>
+<TH style="COLOR: black" scope=col align=right>שם משפחה</TH>
+<TH style="COLOR: black" scope=col align=right>שם פרטי</TH>
+<TH style="COLOR: black" scope=col align=right>סטטוס</TH>
+<TH style="COLOR: black" scope=col align=right>סיבה</TH>
+<TH style="COLOR: black" scope=col align=middle>חוב</TH></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>92/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>09/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>91/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>08/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>4</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>הירש</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>שרה</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>90/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>08/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>89/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>08/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>4</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>הירש</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>שרה</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>88/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>87/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>86/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>85/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>84/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>83/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>82/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>81/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>80/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>79/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>78/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>77/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>76/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>75/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>74/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>73/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>4</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>הירש</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>שרה</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>72/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>4</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>הירש</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>שרה</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>71/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>70/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>69/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>68/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>67/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>66/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>65/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>64/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>03/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>א. אורדן עוד</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>63/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>02/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>מבוטלת</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right>נפתחה בטעות</TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>62/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>02/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>61/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>02/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>60/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>02/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>59/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>02/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>58/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>01/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>57/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>01/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>56/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>01/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>55/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>01/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>54/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>01/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>א. אלבינצר , משרד עו"ד</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>4</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>הירש</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>שרה</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>53/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>01/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>4</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>הירש</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>שרה</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>52/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>01/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>51/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>01/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>50/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>01/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>49/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>01/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>48/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>01/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>47/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>01/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>46/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>01/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>45/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>01/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>3</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>הירש</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>יהודה</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>44/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>01/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>א. אורדן עוד</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>43/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>01/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>א. אורדן עוד</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>42/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>01/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>א. אורדן עוד</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>41/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>01/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>א. אורדן עוד</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>40/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>01/07/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>א. אורדן עוד</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>39/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>30/06/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>אילן וינקלר עד</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>38/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>30/06/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>אילן וינקלר עד</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>37/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>26/06/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>אילן וינקלר עד</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>36/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>20/06/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>אילן וינקלר עד</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>35/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>20/06/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5339259</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>פלד</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>עליזה</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>34/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>20/06/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>שלוח חברה לביטוח</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>2563447</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>יפרח</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>סמדר</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>33/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>20/06/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>אילן וינקלר עד</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>32/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>20/06/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>איוב משרד עו"ד</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>1</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>טבול</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>שמעון</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>31/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>18/06/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>שמשון חברה לביטוח</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5091778</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>בונפיל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>זהבה</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>30/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>12/06/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>3</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>הירש</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>יהודה</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>29/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>27/05/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>"מבצעים" חקירות</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>1</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>טבול</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>שמעון</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>מבוטלת</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right>נפתחה בטעות</TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>28/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>27/05/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>איוב משרד עו"ד</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>1</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>טבול</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>שמעון</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>27/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>26/05/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>26/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>26/05/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>1</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>טבול</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>שמעון</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>סגורה</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>25/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>26/05/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5657208</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>נורי</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>דורית</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>סגורה</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>24/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>26/05/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5339259</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>פלד</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>עליזה</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>23/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>26/05/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5339259</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>פלד</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>עליזה</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>22/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>26/05/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>מטופל עבור עצמו</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>5339259</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>פלד</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>עליזה</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>סגורה</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>אין</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>21/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>19/05/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>1</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>טבול</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>שמעון</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>20/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>19/05/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>1</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>טבול</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>שמעון</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>פתוח</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR>
+<TR>
+<TD style="WIDTH: 80px" class=MapFather align=right>19/2013</TD>
+<TD style="WIDTH: 80px" class=MapFather align=middle>16/05/2013</TD>
+<TD style="WIDTH: 180px" class=MapFather align=right>תיקל</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>1</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>טבול</TD>
+<TD style="WIDTH: 80px" class=MapFather align=right>שמעון</TD>
+<TD style="WIDTH: 100px" class=MapFather align=right>סגורה</TD>
+<TD style="WIDTH: 200px" class=MapFather align=right></TD>
+<TD class=MapFather align=middle>יש</TD></TR></TABLE></DIV></TD></TR></TABLE>
+</td></tr></table>
+</body></html>

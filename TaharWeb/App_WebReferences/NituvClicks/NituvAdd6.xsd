@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://www.clalit.org.il/Infrastructure/1.0" elementFormDefault="qualified" targetNamespace="http://www.clalit.org.il/Infrastructure/1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:complexType name="MessageHeader">
+    <xs:sequence>
+      <xs:element name="SourceMessageId" nillable="true" type="xs:string">
+        <xs:annotation>
+          <xs:appinfo>
+            <DefaultValue EmitDefaultValue="false" xmlns="http://schemas.microsoft.com/2003/10/Serialization/" />
+          </xs:appinfo>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="SourceApplicationCode" type="xs:int" />
+      <xs:element name="SourceSIteId" type="xs:int" />
+      <xs:element minOccurs="0" name="ProcessFlowId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RequestContext" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="MessageHeader" nillable="true" type="tns:MessageHeader" />
+</xs:schema>

@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<HospPatientVisitsRequest xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <MessageInfo xmlns="http://www.clalit.org.il/HospPatientVisits/1.0">
+    <RequestID>71b8056b-232d-4ce3-b3ca-63182c44a035</RequestID>
+    <RequestDatetime>2013-08-06T00:00:00+03:00</RequestDatetime>
+    <RequestingApplication>430</RequestingApplication>
+    <ServingApplication>71</ServingApplication>
+    <RequestingSite>121</RequestingSite>
+    <ServingSite>121</ServingSite>
+  </MessageInfo>
+  <Parameters xmlns="http://www.clalit.org.il/HospPatientVisits/1.0">
+    <PatientId>556346</PatientId>
+    <InstituteID>121</InstituteID>
+    <FromDate>1953-08-06T00:00:00+03:00</FromDate>
+    <ToDate>2013-08-06T00:00:00+03:00</ToDate>
+  </Parameters>
+</HospPatientVisitsRequest>

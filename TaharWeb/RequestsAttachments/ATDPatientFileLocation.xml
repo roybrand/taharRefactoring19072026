@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<ATDPatientFileLocationRequest xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <MessageInfo xmlns="http://www.clalit.org.il/ATDPatientFileLocation/1.0">
+    <RequestDatetime>2012-09-19T00:00:00+03:00</RequestDatetime>
+    <RequestingApplication>430</RequestingApplication>
+    <RequestingSite>128</RequestingSite>
+    <UserCode>tahar</UserCode>
+    <UnitCode>71600</UnitCode>
+  </MessageInfo>
+  <Parameters xmlns="http://www.clalit.org.il/ATDPatientFileLocation/1.0">
+    <PatientId>2301475</PatientId>
+    <LastName>רפאל שחם</LastName>
+    <FirstName>אסנת</FirstName>
+    <FatherName>ברוך</FatherName>
+    <BirthDate>1967-06-18</BirthDate>
+    <Sex>נ</Sex>
+    <ArchiveCode>0</ArchiveCode>
+    <FileType>0</FileType>
+  </Parameters>
+</ATDPatientFileLocationRequest>

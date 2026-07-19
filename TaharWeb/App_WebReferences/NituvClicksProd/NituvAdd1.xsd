@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/Zihui.ServiceModules.Server.SI" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/Zihui.ServiceModules.Server.SI" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="https://sonline.clalit.org.il:4433/Clalit.InterfaceForNituv/NituvAdd.svc?xsd=xsd4" namespace="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+  <xs:complexType name="AddPatientRelationServiceParameters">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Notes" nillable="true" type="xs:string" />
+      <xs:element xmlns:q1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="PatientsIds" nillable="true" type="q1:ArrayOflong" />
+      <xs:element minOccurs="0" name="SysUserId" type="xs:long" />
+      <xs:element minOccurs="0" name="UserDomainName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserGroup" type="xs:int" />
+      <xs:element minOccurs="0" name="UserId" nillable="true" type="xs:long" />
+      <xs:element minOccurs="0" name="ValidDate" type="xs:dateTime" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="AddPatientRelationServiceParameters" nillable="true" type="tns:AddPatientRelationServiceParameters" />
+  <xs:complexType name="AddRelationHeaderOutput">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="HeaderStatusCode" type="xs:int" />
+      <xs:element minOccurs="0" name="HeaderStatusDescription" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PatientCollection" nillable="true" type="tns:ArrayOfAddRelationSingleOutput" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="AddRelationHeaderOutput" nillable="true" type="tns:AddRelationHeaderOutput" />
+  <xs:complexType name="ArrayOfAddRelationSingleOutput">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="AddRelationSingleOutput" nillable="true" type="tns:AddRelationSingleOutput" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfAddRelationSingleOutput" nillable="true" type="tns:ArrayOfAddRelationSingleOutput" />
+  <xs:complexType name="AddRelationSingleOutput">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="PatientsIds" type="xs:long" />
+      <xs:element minOccurs="0" name="StatusCode" type="xs:int" />
+      <xs:element minOccurs="0" name="StatusDescription" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="AddRelationSingleOutput" nillable="true" type="tns:AddRelationSingleOutput" />
+</xs:schema>

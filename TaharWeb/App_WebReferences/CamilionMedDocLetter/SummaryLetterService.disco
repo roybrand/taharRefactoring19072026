@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<discovery xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://schemas.xmlsoap.org/disco/">
+  <contractRef ref="https://onlinepreprod.clalit.org.il/Clalit.SummaryLetter/SummaryLetterService.asmx?wsdl" docRef="https://onlinepreprod.clalit.org.il/Clalit.SummaryLetter/SummaryLetterService.asmx" xmlns="http://schemas.xmlsoap.org/disco/scl/" />
+  <soap address="https://onlinepreprod.clalit.org.il/Clalit.SummaryLetter/SummaryLetterService.asmx" xmlns:q1="http://www.clalit.org.il/SummaryLetter/1.0" binding="q1:SummaryLetterServiceContract" xmlns="http://schemas.xmlsoap.org/disco/soap/" />
+</discovery>

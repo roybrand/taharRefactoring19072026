@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="cf4cf917-7cb0-4fa1-af86-ecdecd63589c" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="https://sonline.clalit.org.il:4433/SumHospitalizedDepartments/QuerySumByDep.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="QuerySumByDep.xsd" MetadataType="Schema" ID="26473046-8cbe-43a8-8b74-6002e612c635" SourceId="1" SourceUrl="http://online.clalit.org.il:8199/SumHospitalizedDepartments/QuerySumByDep.svc?xsd=xsd4" />
+    <MetadataFile FileName="QuerySumByDep.disco" MetadataType="Disco" ID="234ffdf1-c522-4d50-8306-c8c94ed536aa" SourceId="1" SourceUrl="http://online.clalit.org.il:8199/SumHospitalizedDepartments/QuerySumByDep.svc?disco" />
+    <MetadataFile FileName="QuerySumByDep1.xsd" MetadataType="Schema" ID="0a9629f5-9237-4df5-b22b-1d5c65b7a9d8" SourceId="1" SourceUrl="http://online.clalit.org.il:8199/SumHospitalizedDepartments/QuerySumByDep.svc?xsd=xsd5" />
+    <MetadataFile FileName="QuerySumByDep2.xsd" MetadataType="Schema" ID="0958726b-5b02-4b4c-8a8a-d6b7f457301d" SourceId="1" SourceUrl="http://online.clalit.org.il:8199/SumHospitalizedDepartments/QuerySumByDep.svc?xsd=xsd0" />
+    <MetadataFile FileName="QuerySumByDep3.xsd" MetadataType="Schema" ID="c71afc05-7797-4be0-baae-d0417ed351bb" SourceId="1" SourceUrl="http://online.clalit.org.il:8199/SumHospitalizedDepartments/QuerySumByDep.svc?xsd=xsd1" />
+    <MetadataFile FileName="QuerySumByDep4.xsd" MetadataType="Schema" ID="775b9615-b167-49bb-8103-71071a3924a8" SourceId="1" SourceUrl="http://online.clalit.org.il:8199/SumHospitalizedDepartments/QuerySumByDep.svc?xsd=xsd2" />
+    <MetadataFile FileName="QuerySumByDep5.xsd" MetadataType="Schema" ID="de1e357c-66e8-49f8-8594-a001d8fc0b28" SourceId="1" SourceUrl="http://online.clalit.org.il:8199/SumHospitalizedDepartments/QuerySumByDep.svc?xsd=xsd3" />
+    <MetadataFile FileName="QuerySumByDep.wsdl" MetadataType="Wsdl" ID="d9dccb8e-d5d0-4627-8ca9-e9a038610596" SourceId="1" SourceUrl="http://online.clalit.org.il:8199/SumHospitalizedDepartments/QuerySumByDep.svc?wsdl=wsdl0" />
+    <MetadataFile FileName="QuerySumByDep1.wsdl" MetadataType="Wsdl" ID="9610bf2b-b19e-4505-a1ce-be567e7099b5" SourceId="1" SourceUrl="http://online.clalit.org.il:8199/SumHospitalizedDepartments/QuerySumByDep.svc?wsdl" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

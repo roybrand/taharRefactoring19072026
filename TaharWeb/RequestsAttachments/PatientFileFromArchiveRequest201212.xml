@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<PatientFileFromArchiveRequest xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <MessageInfo xmlns="http://www.clalit.org.il/PatientFileFromArchive/1.0">
+    <RequestID>ad4ffb9e-06f7-4604-9453-5fda0dab561f</RequestID>
+    <RequestDatetime>2013-04-28T00:00:00+03:00</RequestDatetime>
+    <RequestingApplication>424</RequestingApplication>
+    <ServingApplication>24</ServingApplication>
+    <RequestingSite>123</RequestingSite>
+    <ServingSite>123</ServingSite>
+    <UnitCode>71600</UnitCode>
+    <ApplicationAccessCode>tahar</ApplicationAccessCode>
+  </MessageInfo>
+  <Parameters xmlns="http://www.clalit.org.il/PatientFileFromArchive/1.0">
+    <PatientID>30278801</PatientID>
+    <LastName>פלד</LastName>
+    <FirstName>ברק</FirstName>
+    <FatherName>יוסף</FatherName>
+    <BirthDate>1990-02-05</BirthDate>
+    <Gender>ז</Gender>
+    <RequestingUnitCode>10011</RequestingUnitCode>
+    <ReasonCode>20</ReasonCode>
+    <MessageSerialNo>20130428T173858</MessageSerialNo>
+    <FreeText>הזמנת תיקים</FreeText>
+    <Location>TestAdmissionServer</Location>
+    <Portfolios>
+      <LinesAmount>1</LinesAmount>
+      <Portfolio>
+        <LineID>1</LineID>
+        <PortfolioRequestID>0</PortfolioRequestID>
+        <ArchiveCode>71600</ArchiveCode>
+        <ArchiveSiteCode>1</ArchiveSiteCode>
+        <PortfolioType>1</PortfolioType>
+      </Portfolio>
+    </Portfolios>
+  </Parameters>
+</PatientFileFromArchiveRequest>

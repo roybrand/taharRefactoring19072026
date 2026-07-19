@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<DiagnosesAndSheetStatusRequest xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <MessageInfo xmlns="http://www.clalit.org.il/DiagnosesAndSheetStatus/1.0">
+    <RequestID>14e7e439-5543-4714-8ba2-c934b89d9dde</RequestID>
+    <RequestDatetime>2012-12-24T00:00:00+02:00</RequestDatetime>
+    <RequestingApplication>430</RequestingApplication>
+    <ServingApplication>24</ServingApplication>
+    <RequestingSite>123</RequestingSite>
+    <ServingSite>123</ServingSite>
+    <UnitCode>237034</UnitCode>
+    <ApplicationAccessCode>tahar</ApplicationAccessCode>
+  </MessageInfo>
+  <Parameters xmlns="http://www.clalit.org.il/DiagnosesAndSheetStatus/1.0">
+    <PatientID>5339259</PatientID>
+    <EncounterNo>2012027620</EncounterNo>
+    <EncounterCategoryCode>23</EncounterCategoryCode>
+    <Location>TestAdmissionServer</Location>
+  </Parameters>
+</DiagnosesAndSheetStatusRequest>

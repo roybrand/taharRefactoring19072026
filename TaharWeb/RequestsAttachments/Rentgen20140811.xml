@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<ClalitOnLine xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Main xmlns="www.clalit.org.il/RentgenList/1.0">
+    <Sub>
+      <MessageInfo>
+        <MessageId>1829df1f-e910-469f-8ccc-a8c70ffc545e</MessageId>
+        <DateSent>2014-08-11T00:00:00+03:00</DateSent>
+        <Application>430</Application>
+        <InstituteCode>1</InstituteCode>
+      </MessageInfo>
+    </Sub>
+    <Parameters>
+      <PatientId>1000003</PatientId>
+      <PatientIdTypeId>1</PatientIdTypeId>
+      <FromProcedureDate>2000-01-01</FromProcedureDate>
+      <MaxElements>200</MaxElements>
+    </Parameters>
+  </Main>
+</ClalitOnLine>

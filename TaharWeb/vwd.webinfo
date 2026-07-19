@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<!-- 
+  Visual Studio global web project settings.
+-->
+<VisualWebDeveloper>
+
+  <comReferences>
+    <reference Name="interop.easypdfprinter" ID="{EA8A1E91-64A1-4DDF-BBC5-F89F169D432B}\7.0\0"/>
+  </comReferences>
+
+  <iisExpressSettings windowsAuthentication="enabled" anonymousAuthentication="disabled" useClassicPipelineMode="false"/>
+</VisualWebDeveloper>

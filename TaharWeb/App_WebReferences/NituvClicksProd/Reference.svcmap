@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="8d692361-caaf-4419-9bad-d6fcc74f5e54" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="https://sonline.clalit.org.il:4433/Clalit.InterfaceForNituv/NituvAdd.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="NituvAdd.disco" MetadataType="Disco" ID="b80d91b6-274f-4a16-abfa-8edc5abdb8c7" SourceId="1" SourceUrl="https://sonline.clalit.org.il:4433/Clalit.InterfaceForNituv/NituvAdd.svc?disco" />
+    <MetadataFile FileName="NituvAdd.xsd" MetadataType="Schema" ID="d1eedc93-c60e-49b8-806d-20c84d7ec758" SourceId="1" SourceUrl="https://sonline.clalit.org.il:4433/Clalit.InterfaceForNituv/NituvAdd.svc?xsd=xsd2" />
+    <MetadataFile FileName="NituvAdd1.xsd" MetadataType="Schema" ID="9026fb41-fbb7-4ece-a46a-6fb384ed4758" SourceId="1" SourceUrl="https://sonline.clalit.org.il:4433/Clalit.InterfaceForNituv/NituvAdd.svc?xsd=xsd3" />
+    <MetadataFile FileName="NituvAdd2.xsd" MetadataType="Schema" ID="15a028bf-4590-46e3-8300-6dcd1f7ffac7" SourceId="1" SourceUrl="https://sonline.clalit.org.il:4433/Clalit.InterfaceForNituv/NituvAdd.svc?xsd=xsd0" />
+    <MetadataFile FileName="NituvAdd3.xsd" MetadataType="Schema" ID="3c7a5d33-81c1-46e5-91d2-b36086b07bce" SourceId="1" SourceUrl="https://sonline.clalit.org.il:4433/Clalit.InterfaceForNituv/NituvAdd.svc?xsd=xsd1" />
+    <MetadataFile FileName="NituvAdd4.xsd" MetadataType="Schema" ID="09bd39dc-2c5d-4219-a22d-34425cb1ed5c" SourceId="1" SourceUrl="https://sonline.clalit.org.il:4433/Clalit.InterfaceForNituv/NituvAdd.svc?xsd=xsd4" />
+    <MetadataFile FileName="NituvAdd.wsdl" MetadataType="Wsdl" ID="8cc40fca-04eb-4ed5-9e6c-aea927bd800a" SourceId="1" SourceUrl="https://sonline.clalit.org.il:4433/Clalit.InterfaceForNituv/NituvAdd.svc?wsdl" />
+    <MetadataFile FileName="NituvAdd1.wsdl" MetadataType="Wsdl" ID="d41fcb0d-ad15-451f-8f10-d8a04aa41b32" SourceId="1" SourceUrl="https://sonline.clalit.org.il:4433/Clalit.InterfaceForNituv/NituvAdd.svc?wsdl=wsdl0" />
+    <MetadataFile FileName="NituvAdd5.xsd" MetadataType="Schema" ID="bdea90c4-d105-44e6-8055-c92539c8670f" SourceId="1" SourceUrl="https://sonline.clalit.org.il:4433/Clalit.InterfaceForNituv/NituvAdd.svc?xsd=xsd5" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

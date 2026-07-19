@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsBLOrdersForSearch" targetNamespace="http://tempuri.org/dsBLOrdersForSearch.xsd" xmlns:mstns="http://tempuri.org/dsBLOrdersForSearch.xsd" xmlns="http://tempuri.org/dsBLOrdersForSearch.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsBLOrdersForSearch" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="dsBLOrdersForSearch" msprop:Generator_UserDSName="dsBLOrdersForSearch">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="BLOrdersForSearchParams" msprop:Generator_TableClassName="BLOrdersForSearchParamsDataTable" msprop:Generator_TableVarName="tableBLOrdersForSearchParams" msprop:Generator_RowChangedName="BLOrdersForSearchParamsRowChanged" msprop:Generator_TablePropName="BLOrdersForSearchParams" msprop:Generator_RowDeletingName="BLOrdersForSearchParamsRowDeleting" msprop:Generator_RowChangingName="BLOrdersForSearchParamsRowChanging" msprop:Generator_RowEvHandlerName="BLOrdersForSearchParamsRowChangeEventHandler" msprop:Generator_RowDeletedName="BLOrdersForSearchParamsRowDeleted" msprop:Generator_RowClassName="BLOrdersForSearchParamsRow" msprop:Generator_UserTableName="BLOrdersForSearchParams" msprop:Generator_RowEvArgName="BLOrdersForSearchParamsRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Mosad" msprop:Generator_ColumnVarNameInTable="columnMosad" msprop:Generator_ColumnPropNameInRow="Mosad" msprop:Generator_ColumnPropNameInTable="MosadColumn" msprop:Generator_UserColumnName="Mosad" type="xs:int" minOccurs="0" />
+              <xs:element name="Requester" msprop:Generator_ColumnVarNameInTable="columnRequester" msprop:Generator_ColumnPropNameInRow="Requester" msprop:Generator_ColumnPropNameInTable="RequesterColumn" msprop:Generator_UserColumnName="Requester" type="xs:int" minOccurs="0" />
+              <xs:element name="TZNumber" msprop:Generator_ColumnVarNameInTable="columnTZNumber" msprop:Generator_ColumnPropNameInRow="TZNumber" msprop:Generator_ColumnPropNameInTable="TZNumberColumn" msprop:Generator_UserColumnName="TZNumber" type="xs:long" minOccurs="0" />
+              <xs:element name="LastName" msprop:Generator_ColumnVarNameInTable="columnLastName" msprop:Generator_ColumnPropNameInRow="LastName" msprop:Generator_ColumnPropNameInTable="LastNameColumn" msprop:Generator_UserColumnName="LastName" type="xs:string" minOccurs="0" />
+              <xs:element name="FirstName" msprop:Generator_ColumnVarNameInTable="columnFirstName" msprop:Generator_ColumnPropNameInRow="FirstName" msprop:Generator_ColumnPropNameInTable="FirstNameColumn" msprop:Generator_UserColumnName="FirstName" type="xs:string" minOccurs="0" />
+              <xs:element name="OrderNumber" msdata:Caption="RequestNumber" msprop:Generator_ColumnVarNameInTable="columnOrderNumber" msprop:Generator_ColumnPropNameInRow="OrderNumber" msprop:Generator_ColumnPropNameInTable="OrderNumberColumn" msprop:Generator_UserColumnName="OrderNumber" type="xs:int" default="0" minOccurs="0" />
+              <xs:element name="OrderStatus" msdata:Caption="RequestStatus" msprop:Generator_ColumnVarNameInTable="columnOrderStatus" msprop:Generator_ColumnPropNameInRow="OrderStatus" msprop:Generator_ColumnPropNameInTable="OrderStatusColumn" msprop:Generator_UserColumnName="OrderStatus" type="xs:unsignedByte" minOccurs="0" />
+              <xs:element name="FromDate" msprop:Generator_ColumnVarNameInTable="columnFromDate" msprop:Generator_ColumnPropNameInRow="FromDate" msprop:Generator_ColumnPropNameInTable="FromDateColumn" msprop:Generator_UserColumnName="FromDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="ToDate" msprop:Generator_ColumnVarNameInTable="columnToDate" msprop:Generator_ColumnPropNameInRow="ToDate" msprop:Generator_ColumnPropNameInTable="ToDateColumn" msprop:Generator_UserColumnName="ToDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="UploadDate" msdata:Caption="isDept" msprop:Generator_ColumnVarNameInTable="columnUploadDate" msprop:Generator_ColumnPropNameInRow="UploadDate" msprop:Generator_ColumnPropNameInTable="UploadDateColumn" msprop:Generator_UserColumnName="UploadDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="VasarStatus" msdata:Caption="Unit" msprop:Generator_ColumnVarNameInTable="columnVasarStatus" msprop:Generator_ColumnPropNameInRow="VasarStatus" msprop:Generator_ColumnPropNameInTable="VasarStatusColumn" msprop:Generator_UserColumnName="VasarStatus" type="xs:int" minOccurs="0" />
+              <xs:element name="GimlaType" msdata:Caption="TransferTo" msprop:Generator_ColumnVarNameInTable="columnGimlaType" msprop:Generator_ColumnPropNameInRow="GimlaType" msprop:Generator_ColumnPropNameInTable="GimlaTypeColumn" msprop:Generator_UserColumnName="GimlaType" type="xs:short" minOccurs="0" />
+              <xs:element name="AnyMosad" msdata:Caption="UnitDesc" msprop:Generator_ColumnVarNameInTable="columnAnyMosad" msprop:Generator_ColumnPropNameInRow="AnyMosad" msprop:Generator_ColumnPropNameInTable="AnyMosadColumn" msprop:Generator_UserColumnName="AnyMosad" type="xs:short" minOccurs="0" />
+              <xs:element name="CheckDigit" msprop:Generator_ColumnVarNameInTable="columnCheckDigit" msprop:Generator_ColumnPropNameInRow="CheckDigit" msprop:Generator_ColumnPropNameInTable="CheckDigitColumn" msprop:Generator_UserColumnName="CheckDigit" type="xs:int" default="0" minOccurs="0" />
+              <xs:element name="RequesterDesc" msprop:Generator_ColumnVarNameInTable="columnRequesterDesc" msprop:Generator_ColumnPropNameInRow="RequesterDesc" msprop:Generator_ColumnPropNameInTable="RequesterDescColumn" msprop:Generator_UserColumnName="RequesterDesc" type="xs:string" minOccurs="0" />
+              <xs:element name="RequestStatusDesc" msprop:Generator_ColumnVarNameInTable="columnRequestStatusDesc" msprop:Generator_ColumnPropNameInRow="RequestStatusDesc" msprop:Generator_ColumnPropNameInTable="RequestStatusDescColumn" msprop:Generator_UserColumnName="RequestStatusDesc" type="xs:string" minOccurs="0" />
+              <xs:element name="OrderByText" msprop:Generator_ColumnVarNameInTable="columnOrderByText" msprop:Generator_ColumnPropNameInRow="OrderByText" msprop:Generator_ColumnPropNameInTable="OrderByTextColumn" msprop:Generator_UserColumnName="OrderByText" type="xs:string" minOccurs="0" />
+              <xs:element name="OrderByTextDesc" msprop:Generator_ColumnVarNameInTable="columnOrderByTextDesc" msprop:Generator_ColumnPropNameInRow="OrderByTextDesc" msprop:Generator_ColumnPropNameInTable="OrderByTextDescColumn" msprop:Generator_UserColumnName="OrderByTextDesc" type="xs:string" minOccurs="0" />
+              <xs:element name="ByOrderDate" msprop:Generator_ColumnVarNameInTable="columnByOrderDate" msprop:Generator_ColumnPropNameInRow="ByOrderDate" msprop:Generator_ColumnPropNameInTable="ByOrderDateColumn" msprop:Generator_UserColumnName="ByOrderDate" type="xs:int" minOccurs="0" />
+              <xs:element name="ByUploadDate" msprop:Generator_ColumnVarNameInTable="columnByUploadDate" msprop:Generator_ColumnPropNameInRow="ByUploadDate" msprop:Generator_ColumnPropNameInTable="ByUploadDateColumn" msprop:Generator_UserColumnName="ByUploadDate" type="xs:int" minOccurs="0" />
+              <xs:element name="OrderIDClalit" msprop:Generator_ColumnVarNameInTable="columnOrderIDClalit" msprop:Generator_ColumnPropNameInRow="OrderIDClalit" msprop:Generator_ColumnPropNameInTable="OrderIDClalitColumn" msprop:Generator_UserColumnName="OrderIDClalit" type="xs:long" default="0" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="OrderList" msprop:Generator_TableClassName="OrderListDataTable" msprop:Generator_TableVarName="tableOrderList" msprop:Generator_TablePropName="OrderList" msprop:Generator_RowDeletingName="OrderListRowDeleting" msprop:Generator_RowChangingName="OrderListRowChanging" msprop:Generator_RowEvHandlerName="OrderListRowChangeEventHandler" msprop:Generator_RowDeletedName="OrderListRowDeleted" msprop:Generator_UserTableName="OrderList" msprop:Generator_RowChangedName="OrderListRowChanged" msprop:Generator_RowEvArgName="OrderListRowChangeEvent" msprop:Generator_RowClassName="OrderListRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="OrderNumber" msprop:Generator_ColumnVarNameInTable="columnOrderNumber" msprop:Generator_ColumnPropNameInRow="OrderNumber" msprop:Generator_ColumnPropNameInTable="OrderNumberColumn" msprop:Generator_UserColumnName="OrderNumber" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="OrdersVasarList" msprop:Generator_TableClassName="OrdersVasarListDataTable" msprop:Generator_TableVarName="tableOrdersVasarList" msprop:Generator_TablePropName="OrdersVasarList" msprop:Generator_RowDeletingName="OrdersVasarListRowDeleting" msprop:Generator_RowChangingName="OrdersVasarListRowChanging" msprop:Generator_RowEvHandlerName="OrdersVasarListRowChangeEventHandler" msprop:Generator_RowDeletedName="OrdersVasarListRowDeleted" msprop:Generator_UserTableName="OrdersVasarList" msprop:Generator_RowChangedName="OrdersVasarListRowChanged" msprop:Generator_RowEvArgName="OrdersVasarListRowChangeEvent" msprop:Generator_RowClassName="OrdersVasarListRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="OrderRowID" msprop:Generator_ColumnVarNameInTable="columnOrderRowID" msprop:Generator_ColumnPropNameInRow="OrderRowID" msprop:Generator_ColumnPropNameInTable="OrderRowIDColumn" msprop:Generator_UserColumnName="OrderRowID" type="xs:long" minOccurs="0" />
+              <xs:element name="ByteCheckSumValue" msprop:Generator_ColumnVarNameInTable="columnByteCheckSumValue" msprop:Generator_ColumnPropNameInRow="ByteCheckSumValue" msprop:Generator_ColumnPropNameInTable="ByteCheckSumValueColumn" msprop:Generator_UserColumnName="ByteCheckSumValue" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

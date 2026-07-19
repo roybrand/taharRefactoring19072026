@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsFDSearchParamas" targetNamespace="http://tempuri.org/dsFDSearchParamas.xsd" xmlns:mstns="http://tempuri.org/dsFDSearchParamas.xsd" xmlns="http://tempuri.org/dsFDSearchParamas.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsFDSearchParamas" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="dsFDSearchParamas" msprop:Generator_UserDSName="dsFDSearchParamas">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="FDSearchParams" msprop:Generator_TableClassName="FDSearchParamsDataTable" msprop:Generator_TableVarName="tableFDSearchParams" msprop:Generator_TablePropName="FDSearchParams" msprop:Generator_RowDeletingName="FDSearchParamsRowDeleting" msprop:Generator_RowChangingName="FDSearchParamsRowChanging" msprop:Generator_RowEvHandlerName="FDSearchParamsRowChangeEventHandler" msprop:Generator_RowDeletedName="FDSearchParamsRowDeleted" msprop:Generator_UserTableName="FDSearchParams" msprop:Generator_RowChangedName="FDSearchParamsRowChanged" msprop:Generator_RowEvArgName="FDSearchParamsRowChangeEvent" msprop:Generator_RowClassName="FDSearchParamsRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="FromDate" msprop:Generator_ColumnVarNameInTable="columnFromDate" msprop:Generator_ColumnPropNameInRow="FromDate" msprop:Generator_ColumnPropNameInTable="FromDateColumn" msprop:Generator_UserColumnName="FromDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="ToDate" msprop:Generator_ColumnVarNameInTable="columnToDate" msprop:Generator_ColumnPropNameInRow="ToDate" msprop:Generator_ColumnPropNameInTable="ToDateColumn" msprop:Generator_UserColumnName="ToDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="MosadCode" msprop:Generator_ColumnVarNameInTable="columnMosadCode" msprop:Generator_ColumnPropNameInRow="MosadCode" msprop:Generator_ColumnPropNameInTable="MosadCodeColumn" msprop:Generator_UserColumnName="MosadCode" type="xs:int" default="0" minOccurs="0" />
+              <xs:element name="CurrentMosad" msprop:Generator_ColumnVarNameInTable="columnCurrentMosad" msprop:Generator_ColumnPropNameInRow="CurrentMosad" msprop:Generator_ColumnPropNameInTable="CurrentMosadColumn" msprop:Generator_UserColumnName="CurrentMosad" type="xs:int" minOccurs="0" />
+              <xs:element name="ClaimType" msprop:Generator_ColumnVarNameInTable="columnClaimType" msprop:Generator_ColumnPropNameInRow="ClaimType" msprop:Generator_ColumnPropNameInTable="ClaimTypeColumn" msprop:Generator_UserColumnName="ClaimType" type="xs:int" default="0" minOccurs="0" />
+              <xs:element name="ReportFileName" msprop:Generator_ColumnVarNameInTable="columnReportFileName" msprop:Generator_ColumnPropNameInRow="ReportFileName" msprop:Generator_ColumnPropNameInTable="ReportFileNameColumn" msprop:Generator_UserColumnName="ReportFileName" type="xs:string" minOccurs="0" />
+              <xs:element name="ReportType" msprop:Generator_ColumnVarNameInTable="columnReportType" msprop:Generator_ColumnPropNameInRow="ReportType" msprop:Generator_ColumnPropNameInTable="ReportTypeColumn" msprop:Generator_UserColumnName="ReportType" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="FDSearchReportsParam" msprop:Generator_TableClassName="FDSearchReportsParamDataTable" msprop:Generator_TableVarName="tableFDSearchReportsParam" msprop:Generator_RowChangedName="FDSearchReportsParamRowChanged" msprop:Generator_TablePropName="FDSearchReportsParam" msprop:Generator_RowDeletingName="FDSearchReportsParamRowDeleting" msprop:Generator_RowChangingName="FDSearchReportsParamRowChanging" msprop:Generator_RowEvHandlerName="FDSearchReportsParamRowChangeEventHandler" msprop:Generator_RowDeletedName="FDSearchReportsParamRowDeleted" msprop:Generator_RowClassName="FDSearchReportsParamRow" msprop:Generator_UserTableName="FDSearchReportsParam" msprop:Generator_RowEvArgName="FDSearchReportsParamRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="FromDate" msprop:Generator_ColumnVarNameInTable="columnFromDate" msprop:Generator_ColumnPropNameInRow="FromDate" msprop:Generator_ColumnPropNameInTable="FromDateColumn" msprop:Generator_UserColumnName="FromDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="ToDate" msprop:Generator_ColumnVarNameInTable="columnToDate" msprop:Generator_ColumnPropNameInRow="ToDate" msprop:Generator_ColumnPropNameInTable="ToDateColumn" msprop:Generator_UserColumnName="ToDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="ActivityType" msdata:Caption="MosadCode" msprop:Generator_ColumnVarNameInTable="columnActivityType" msprop:Generator_ColumnPropNameInRow="ActivityType" msprop:Generator_ColumnPropNameInTable="ActivityTypeColumn" msprop:Generator_UserColumnName="ActivityType" type="xs:int" default="1" minOccurs="0" />
+              <xs:element name="ReportFileName" msprop:Generator_ColumnVarNameInTable="columnReportFileName" msprop:Generator_ColumnPropNameInRow="ReportFileName" msprop:Generator_ColumnPropNameInTable="ReportFileNameColumn" msprop:Generator_UserColumnName="ReportFileName" type="xs:string" default="&quot;&quot;" minOccurs="0" />
+              <xs:element name="CreatorUserName" msdata:Caption="ReportType" msprop:Generator_ColumnVarNameInTable="columnCreatorUserName" msprop:Generator_ColumnPropNameInRow="CreatorUserName" msprop:Generator_ColumnPropNameInTable="CreatorUserNameColumn" msprop:Generator_UserColumnName="CreatorUserName" type="xs:string" default="&quot;&quot;" minOccurs="0" />
+              <xs:element name="SenderUserName" msprop:Generator_ColumnVarNameInTable="columnSenderUserName" msprop:Generator_ColumnPropNameInRow="SenderUserName" msprop:Generator_ColumnPropNameInTable="SenderUserNameColumn" msprop:Generator_UserColumnName="SenderUserName" type="xs:string" default="&quot;&quot;" minOccurs="0" />
+              <xs:element name="OrderByText" msprop:Generator_ColumnVarNameInTable="columnOrderByText" msprop:Generator_ColumnPropNameInRow="OrderByText" msprop:Generator_ColumnPropNameInTable="OrderByTextColumn" msprop:Generator_UserColumnName="OrderByText" type="xs:string" default="&quot;&quot;" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

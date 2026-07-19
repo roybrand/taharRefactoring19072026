@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DiscoveryClientResultsFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Results>
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.DiscoveryDocumentReference" url="https://sonlinetest.clalit.org.il:4433/Clalit.ClinicAndDoctorHistory/ClinicAndDoctorHistoryService.asmx?disco" filename="ClinicAndDoctorHistoryService.disco" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.ContractReference" url="https://sonlinetest.clalit.org.il:4433/Clalit.ClinicAndDoctorHistory/ClinicAndDoctorHistoryService.asmx?wsdl" filename="ClinicAndDoctorHistoryService.wsdl" />
+  </Results>
+</DiscoveryClientResultsFile>

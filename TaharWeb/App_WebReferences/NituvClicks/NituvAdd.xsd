@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/Imp.IsPatientInGroup.DataContract" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/Imp.IsPatientInGroup.DataContract" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="https://sonlinetest.clalit.org.il:4433/Clalit.InterfaceForNituv/NituvAdd.svc?xsd=xsd2" namespace="http://www.clalit.org.il/Infrastructure/1.0" />
+  <xs:complexType name="IsPatientInGroup_Req">
+    <xs:sequence>
+      <xs:element xmlns:q1="http://www.clalit.org.il/Infrastructure/1.0" name="MessageHeader" nillable="true" type="q1:MessageHeader" />
+      <xs:element name="Parameters" nillable="true" type="tns:Parameter" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="IsPatientInGroup_Req" nillable="true" type="tns:IsPatientInGroup_Req" />
+  <xs:complexType name="Parameter">
+    <xs:sequence>
+      <xs:element name="PatientID" type="xs:long" />
+      <xs:element name="UserGroupID" type="xs:int" />
+      <xs:element minOccurs="0" name="ResearchName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserID" nillable="true" type="xs:long" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Parameter" nillable="true" type="tns:Parameter" />
+  <xs:complexType name="IsPatientInGroup_Res">
+    <xs:sequence>
+      <xs:element name="StatusCode" type="xs:int" />
+      <xs:element name="StatusDescription" nillable="true" type="xs:string" />
+      <xs:element xmlns:q2="http://www.clalit.org.il/Infrastructure/1.0" name="MessageHeader" nillable="true" type="q2:MessageHeader" />
+      <xs:element minOccurs="0" name="Result" nillable="true" type="tns:Result" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="IsPatientInGroup_Res" nillable="true" type="tns:IsPatientInGroup_Res" />
+  <xs:complexType name="Result">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="UserID" nillable="true" type="xs:long" />
+      <xs:element minOccurs="0" name="PatientID" nillable="true" type="xs:long" />
+      <xs:element minOccurs="0" name="ValidDate" nillable="true" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="UserGroupID" nillable="true" type="xs:int" />
+      <xs:element minOccurs="0" name="ResearchName" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Result" nillable="true" type="tns:Result" />
+</xs:schema>

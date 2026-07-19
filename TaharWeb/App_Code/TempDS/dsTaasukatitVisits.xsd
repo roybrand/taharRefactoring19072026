@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsTaasukatitVisits" targetNamespace="http://tempuri.org/dsTaasukatitVisits.xsd" xmlns:mstns="http://tempuri.org/dsTaasukatitVisits.xsd" xmlns="http://tempuri.org/dsTaasukatitVisits.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsTaasukatitVisits" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_DataSetName="dsTaasukatitVisits" msprop:Generator_UserDSName="dsTaasukatitVisits">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="TaasukatitVisits" msprop:Generator_TableClassName="TaasukatitVisitsDataTable" msprop:Generator_TableVarName="tableTaasukatitVisits" msprop:Generator_RowChangedName="TaasukatitVisitsRowChanged" msprop:Generator_TablePropName="TaasukatitVisits" msprop:Generator_RowDeletingName="TaasukatitVisitsRowDeleting" msprop:Generator_RowChangingName="TaasukatitVisitsRowChanging" msprop:Generator_RowEvHandlerName="TaasukatitVisitsRowChangeEventHandler" msprop:Generator_RowDeletedName="TaasukatitVisitsRowDeleted" msprop:Generator_RowClassName="TaasukatitVisitsRow" msprop:Generator_UserTableName="TaasukatitVisits" msprop:Generator_RowEvArgName="TaasukatitVisitsRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="UnitCode" msprop:Generator_ColumnVarNameInTable="columnUnitCode" msprop:Generator_ColumnPropNameInRow="UnitCode" msprop:Generator_ColumnPropNameInTable="UnitCodeColumn" msprop:Generator_UserColumnName="UnitCode" type="xs:int" minOccurs="0" />
+              <xs:element name="LastVisitDate" msprop:Generator_ColumnVarNameInTable="columnLastVisitDate" msprop:Generator_ColumnPropNameInRow="LastVisitDate" msprop:Generator_ColumnPropNameInTable="LastVisitDateColumn" msprop:Generator_UserColumnName="LastVisitDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Mosad" msprop:Generator_ColumnVarNameInTable="columnMosad" msprop:Generator_ColumnPropNameInRow="Mosad" msprop:Generator_ColumnPropNameInTable="MosadColumn" msprop:Generator_UserColumnName="Mosad" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

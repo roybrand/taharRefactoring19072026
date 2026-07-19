@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="bf92f529-e621-4ce6-b392-d66fd5e1f7e2" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="https://onlinepreprod.clalit.org.il:4433/Clalit.InterfaceForKPMDC2/KpmdcQueries.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="KpmdcQueries.wsdl" MetadataType="Wsdl" ID="0fb4ff5f-0463-4a7e-bc7c-4fb2ccd1ff3f" SourceId="1" SourceUrl="https://onlinepreprod.clalit.org.il:4433/Clalit.InterfaceForKPMDC2/KpmdcQueries.svc?wsdl=wsdl0" />
+    <MetadataFile FileName="KpmdcQueries.xsd" MetadataType="Schema" ID="40e948b7-8f3b-41e3-8543-189495038acc" SourceId="1" SourceUrl="https://onlinepreprod.clalit.org.il:4433/Clalit.InterfaceForKPMDC2/KpmdcQueries.svc?xsd=xsd2" />
+    <MetadataFile FileName="KpmdcQueries1.wsdl" MetadataType="Wsdl" ID="b8d71801-63e5-4745-80d9-714859a97401" SourceId="1" SourceUrl="https://onlinepreprod.clalit.org.il:4433/Clalit.InterfaceForKPMDC2/KpmdcQueries.svc?wsdl" />
+    <MetadataFile FileName="KpmdcQueries1.xsd" MetadataType="Schema" ID="dd869347-d7b2-4a46-aabc-718da8b86d4b" SourceId="1" SourceUrl="https://onlinepreprod.clalit.org.il:4433/Clalit.InterfaceForKPMDC2/KpmdcQueries.svc?xsd=xsd0" />
+    <MetadataFile FileName="KpmdcQueries2.xsd" MetadataType="Schema" ID="b0734a93-e661-4c8c-8098-9ece02996d82" SourceId="1" SourceUrl="https://onlinepreprod.clalit.org.il:4433/Clalit.InterfaceForKPMDC2/KpmdcQueries.svc?xsd=xsd1" />
+    <MetadataFile FileName="KpmdcQueries.disco" MetadataType="Disco" ID="bed9520c-4edc-4994-88b7-65d9f934cde4" SourceId="1" SourceUrl="https://onlinepreprod.clalit.org.il:4433/Clalit.InterfaceForKPMDC2/KpmdcQueries.svc?disco" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

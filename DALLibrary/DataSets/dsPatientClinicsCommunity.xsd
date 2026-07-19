@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsPatientClinicsCommunity" targetNamespace="http://tempuri.org/dsPatientClinicsCommunity.xsd" xmlns:mstns="http://tempuri.org/dsPatientClinicsCommunity.xsd" xmlns="http://tempuri.org/dsPatientClinicsCommunity.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsPatientClinicsCommunity" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="dsPatientClinicsCommunity" msprop:Generator_UserDSName="dsPatientClinicsCommunity">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="PatientClinicsCommunity" msprop:Generator_TableClassName="PatientClinicsCommunityDataTable" msprop:Generator_TableVarName="tablePatientClinicsCommunity" msprop:Generator_RowChangedName="PatientClinicsCommunityRowChanged" msprop:Generator_TablePropName="PatientClinicsCommunity" msprop:Generator_RowDeletingName="PatientClinicsCommunityRowDeleting" msprop:Generator_RowChangingName="PatientClinicsCommunityRowChanging" msprop:Generator_RowEvHandlerName="PatientClinicsCommunityRowChangeEventHandler" msprop:Generator_RowDeletedName="PatientClinicsCommunityRowDeleted" msprop:Generator_RowClassName="PatientClinicsCommunityRow" msprop:Generator_UserTableName="PatientClinicsCommunity" msprop:Generator_RowEvArgName="PatientClinicsCommunityRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="RowNumber" msdata:AutoIncrementSeed="1" msprop:Generator_ColumnVarNameInTable="columnRowNumber" msprop:Generator_ColumnPropNameInRow="RowNumber" msprop:Generator_ColumnPropNameInTable="RowNumberColumn" msprop:Generator_UserColumnName="RowNumber" type="xs:int" minOccurs="0" />
+              <xs:element name="UnitCode" msprop:Generator_ColumnVarNameInTable="columnUnitCode" msprop:Generator_ColumnPropNameInRow="UnitCode" msprop:Generator_ColumnPropNameInTable="UnitCodeColumn" msprop:Generator_UserColumnName="UnitCode" type="xs:int" minOccurs="0" />
+              <xs:element name="UnitDesc" msprop:Generator_ColumnVarNameInTable="columnUnitDesc" msprop:Generator_ColumnPropNameInRow="UnitDesc" msprop:Generator_ColumnPropNameInTable="UnitDescColumn" msprop:Generator_UserColumnName="UnitDesc" type="xs:string" minOccurs="0" />
+              <xs:element name="Mosad" msprop:Generator_ColumnVarNameInTable="columnMosad" msprop:Generator_ColumnPropNameInRow="Mosad" msprop:Generator_ColumnPropNameInTable="MosadColumn" msprop:Generator_UserColumnName="Mosad" type="xs:int" minOccurs="0" />
+              <xs:element name="MosadName" msprop:Generator_ColumnVarNameInTable="columnMosadName" msprop:Generator_ColumnPropNameInRow="MosadName" msprop:Generator_ColumnPropNameInTable="MosadNameColumn" msprop:Generator_UserColumnName="MosadName" type="xs:string" minOccurs="0" />
+              <xs:element name="DoctorFullName" msprop:Generator_ColumnVarNameInTable="columnDoctorFullName" msprop:Generator_ColumnPropNameInRow="DoctorFullName" msprop:Generator_ColumnPropNameInTable="DoctorFullNameColumn" msprop:Generator_UserColumnName="DoctorFullName" type="xs:string" minOccurs="0" />
+              <xs:element name="DoctorProfessionDesc" msprop:Generator_ColumnVarNameInTable="columnDoctorProfessionDesc" msprop:Generator_ColumnPropNameInRow="DoctorProfessionDesc" msprop:Generator_ColumnPropNameInTable="DoctorProfessionDescColumn" msprop:Generator_UserColumnName="DoctorProfessionDesc" type="xs:string" minOccurs="0" />
+              <xs:element name="isChecked" msprop:Generator_ColumnVarNameInTable="columnisChecked" msprop:Generator_ColumnPropNameInRow="isChecked" msprop:Generator_ColumnPropNameInTable="isCheckedColumn" msprop:Generator_UserColumnName="isChecked" type="xs:boolean" minOccurs="0" />
+              <xs:element name="DoctorLicense" msprop:Generator_ColumnVarNameInTable="columnDoctorLicense" msprop:Generator_ColumnPropNameInRow="DoctorLicense" msprop:Generator_ColumnPropNameInTable="DoctorLicenseColumn" msprop:Generator_UserColumnName="DoctorLicense" type="xs:int" minOccurs="0" />
+              <xs:element name="DoctorProfessionCode" msprop:Generator_ColumnVarNameInTable="columnDoctorProfessionCode" msprop:Generator_ColumnPropNameInRow="DoctorProfessionCode" msprop:Generator_ColumnPropNameInTable="DoctorProfessionCodeColumn" msprop:Generator_UserColumnName="DoctorProfessionCode" type="xs:int" default="0" minOccurs="0" />
+              <xs:element name="MikumFileGroupDesc" msprop:nullValue="_throw" msprop:Generator_ColumnPropNameInRow="MikumFileGroupDesc" msprop:Generator_ColumnVarNameInTable="columnMikumFileGroupDesc" msprop:Generator_ColumnPropNameInTable="MikumFileGroupDescColumn" msprop:Generator_UserColumnName="MikumFileGroupDesc" type="xs:string" default="" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="PatientClinicsVisits" msprop:Generator_TableClassName="PatientClinicsVisitsDataTable" msprop:Generator_TableVarName="tablePatientClinicsVisits" msprop:Generator_RowChangedName="PatientClinicsVisitsRowChanged" msprop:Generator_TablePropName="PatientClinicsVisits" msprop:Generator_RowDeletingName="PatientClinicsVisitsRowDeleting" msprop:Generator_RowChangingName="PatientClinicsVisitsRowChanging" msprop:Generator_RowEvHandlerName="PatientClinicsVisitsRowChangeEventHandler" msprop:Generator_RowDeletedName="PatientClinicsVisitsRowDeleted" msprop:Generator_RowClassName="PatientClinicsVisitsRow" msprop:Generator_UserTableName="PatientClinicsVisits" msprop:Generator_RowEvArgName="PatientClinicsVisitsRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MainRowNumber" msprop:Generator_ColumnVarNameInTable="columnMainRowNumber" msprop:Generator_ColumnPropNameInRow="MainRowNumber" msprop:Generator_ColumnPropNameInTable="MainRowNumberColumn" msprop:Generator_UserColumnName="MainRowNumber" type="xs:int" minOccurs="0" />
+              <xs:element name="RowNumber" msdata:ReadOnly="true" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="-1" msdata:AutoIncrementStep="-1" msprop:Generator_ColumnVarNameInTable="columnRowNumber" msprop:Generator_ColumnPropNameInRow="RowNumber" msprop:Generator_ColumnPropNameInTable="RowNumberColumn" msprop:Generator_UserColumnName="RowNumber" type="xs:int" minOccurs="0" />
+              <xs:element name="VisitDate" msdata:Caption="EnterDate" msprop:Generator_ColumnVarNameInTable="columnVisitDate" msprop:Generator_ColumnPropNameInRow="VisitDate" msprop:Generator_ColumnPropNameInTable="VisitDateColumn" msprop:Generator_UserColumnName="VisitDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="PatientAbsent" msprop:Generator_ColumnVarNameInTable="columnPatientAbsent" msprop:Generator_ColumnPropNameInRow="PatientAbsent" msprop:Generator_ColumnPropNameInTable="PatientAbsentColumn" msprop:Generator_UserColumnName="PatientAbsent" type="xs:string" minOccurs="0" />
+              <xs:element name="VisitType" msprop:Generator_ColumnVarNameInTable="columnVisitType" msprop:Generator_ColumnPropNameInRow="VisitType" msprop:Generator_ColumnPropNameInTable="VisitTypeColumn" msprop:Generator_UserColumnName="VisitType" type="xs:int" minOccurs="0" />
+              <xs:element name="VisitTypeDesc" msprop:Generator_ColumnVarNameInTable="columnVisitTypeDesc" msprop:Generator_ColumnPropNameInRow="VisitTypeDesc" msprop:Generator_ColumnPropNameInTable="VisitTypeDescColumn" msprop:Generator_UserColumnName="VisitTypeDesc" type="xs:string" minOccurs="0" />
+              <xs:element name="DoctorProfessionCode" msprop:Generator_ColumnVarNameInTable="columnDoctorProfessionCode" msprop:Generator_ColumnPropNameInRow="DoctorProfessionCode" msprop:Generator_ColumnPropNameInTable="DoctorProfessionCodeColumn" msprop:Generator_UserColumnName="DoctorProfessionCode" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1">
+      <xs:selector xpath=".//mstns:PatientClinicsCommunity" />
+      <xs:field xpath="mstns:RowNumber" />
+    </xs:unique>
+    <xs:unique name="PatientClinicsVisits_Constraint1" msdata:ConstraintName="Constraint1">
+      <xs:selector xpath=".//mstns:PatientClinicsVisits" />
+      <xs:field xpath="mstns:RowNumber" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>

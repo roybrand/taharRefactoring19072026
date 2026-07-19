@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="Tahar_prod" Class="dlRequestsDBMLDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="AppSettings" ConnectionString="Data Source=MKSQLT117\INSTANCE03;Initial Catalog=Tahar_prod;Integrated Security=True" SettingsObjectName="DALLibrary.Properties.Settings" SettingsPropertyName="Tahar_prodConnectionString" Provider="System.Data.SqlClient" />
+  <Function Name="dbo.spUpdatePsycRestrictionRequestStatus" Method="spUpdatePsycRestrictionRequestStatus">
+    <Parameter Name="RequestID" Parameter="requestID" Type="System.Int64" DbType="BigInt" />
+    <Parameter Name="isPsycRestriction" Type="System.Byte" DbType="TinyInt" />
+    <Parameter Name="USerName" Parameter="uSerName" Type="System.String" DbType="VarChar(30)" />
+    <Return Type="System.Int32" />
+  </Function>
+</Database>

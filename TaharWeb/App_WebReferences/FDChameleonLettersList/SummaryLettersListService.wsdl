@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://www.clalit.org.il/SummaryLettersList/1.0" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://www.clalit.org.il/SummaryLettersList/1.0" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://www.clalit.org.il/SummaryLettersList/1.0">
+      <s:element name="SummaryLettersListRequest">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="MessageInfo" type="tns:SummaryLettersList.MessageInfo" />
+            <s:element minOccurs="0" maxOccurs="1" name="Parameters" type="tns:SummaryLettersList.Parameters" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="SummaryLettersList.MessageInfo">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="RequestID" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="RequestDatetime" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="RequestingApplication" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="ServingApplication" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="RequestingSite" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="ServingSite" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="SummaryLettersList.Parameters">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="IncludeAllFileTypes" nillable="true" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="Patients" type="tns:ArrayOfSummaryLettersListPatient" />
+          <s:element minOccurs="0" maxOccurs="1" name="DocumentTypes" type="tns:ArrayOfInt" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfSummaryLettersListPatient">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Patient" type="tns:SummaryLettersList.Patient" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="SummaryLettersList.Patient">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="PatientID" type="s:long" />
+          <s:element minOccurs="1" maxOccurs="1" name="FromDate" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="ToDate" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="FilteringType" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="BirthDate" type="s:date" />
+          <s:element minOccurs="0" maxOccurs="1" name="Gender" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfInt">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="DocumentTypeID" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SummaryLettersListResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="StatusCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="StatusDescription" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="MessageInfo" type="tns:SummaryLettersList.MessageInfo" />
+            <s:element minOccurs="0" maxOccurs="1" name="Results" type="tns:SummaryLettersList.Results" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="SummaryLettersList.Results">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Patients" type="tns:ArrayOfSummaryLettersListPatientInInstitute" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfSummaryLettersListPatientInInstitute">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Patient" type="tns:SummaryLettersList.PatientInInstitute" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="SummaryLettersList.PatientInInstitute">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="PatientID" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="InstituteID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="InstituteDesc" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Units" type="tns:ArrayOfSummaryLettersListUnit" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfSummaryLettersListUnit">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Unit" type="tns:SummaryLettersList.Unit" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="SummaryLettersList.Unit">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="UnitID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="UnitName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Documents" type="tns:ArrayOfSummaryLettersListDocument" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfSummaryLettersListDocument">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Document" type="tns:SummaryLettersList.Document" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="SummaryLettersList.Document">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="DocumentTypeID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="DocumentTypeDesc" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EventDate" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="DocumentStartDate" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="DocumentID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="EncounterNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EncounterTypeID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="EncounterTypeName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EncounterCategoryCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ProcedureNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DoctorFullName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DoctorLicenseNum" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="DoctorSignDate" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="SeniorFullName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SeniorLicenseNum" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="SeniorSignDate" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="DocumentFullPath" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="LoadDate" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="MediaTypeCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="MediaTypeDesc" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="SummaryLettersListQuerySoapIn">
+    <wsdl:part name="request" element="tns:SummaryLettersListRequest" />
+  </wsdl:message>
+  <wsdl:message name="SummaryLettersListQuerySoapOut">
+    <wsdl:part name="SummaryLettersListQueryResult" element="tns:SummaryLettersListResponse" />
+  </wsdl:message>
+  <wsdl:portType name="SummaryLettersListServiceContract">
+    <wsdl:operation name="SummaryLettersListQuery">
+      <wsdl:input message="tns:SummaryLettersListQuerySoapIn" />
+      <wsdl:output message="tns:SummaryLettersListQuerySoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="SummaryLettersListServiceContract" type="tns:SummaryLettersListServiceContract">
+    <wsdl:documentation>
+      <wsi:Claim conformsTo="http://ws-i.org/profiles/basic/1.1" xmlns:wsi="http://ws-i.org/schemas/conformanceClaim/" />
+    </wsdl:documentation>
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="SummaryLettersListQuery">
+      <soap:operation soapAction="http://www.clalit.org.il/SummaryLettersList/1.0/SummaryLettersListQuery" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="SummaryLettersListService">
+    <wsdl:port name="SummaryLettersListServiceContract" binding="tns:SummaryLettersListServiceContract">
+      <soap:address location="https://sonlinepreprod.clalit.org.il:4433/Clalit.SummaryLettersList/SummaryLettersListService.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsPatientFileLocation" targetNamespace="http://tempuri.org/dsPatientFileLocation.xsd" xmlns:mstns="http://tempuri.org/dsPatientFileLocation.xsd" xmlns="http://tempuri.org/dsPatientFileLocation.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsPatientFileLocation" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_DataSetName="dsPatientFileLocation" msprop:Generator_UserDSName="dsPatientFileLocation">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="FileLocations" msprop:Generator_TableClassName="FileLocationsDataTable" msprop:Generator_RowEvArgName="FileLocationsRowChangeEvent" msprop:Generator_TableVarName="tableFileLocations" msprop:Generator_TablePropName="FileLocations" msprop:Generator_RowDeletingName="FileLocationsRowDeleting" msprop:Generator_UserTableName="FileLocations" msprop:Generator_RowChangingName="FileLocationsRowChanging" msprop:Generator_RowDeletedName="FileLocationsRowDeleted" msprop:Generator_RowChangedName="FileLocationsRowChanged" msprop:Generator_RowEvHandlerName="FileLocationsRowChangeEventHandler" msprop:Generator_RowClassName="FileLocationsRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ArchiveCode" msprop:Generator_ColumnVarNameInTable="columnArchiveCode" msprop:Generator_ColumnPropNameInRow="ArchiveCode" msprop:Generator_ColumnPropNameInTable="ArchiveCodeColumn" msprop:Generator_UserColumnName="ArchiveCode" type="xs:int" minOccurs="0" />
+              <xs:element name="ArchiveDesc" msprop:Generator_ColumnVarNameInTable="columnArchiveDesc" msprop:Generator_ColumnPropNameInRow="ArchiveDesc" msprop:Generator_ColumnPropNameInTable="ArchiveDescColumn" msprop:Generator_UserColumnName="ArchiveDesc" type="xs:string" minOccurs="0" />
+              <xs:element name="FileType" msprop:Generator_ColumnVarNameInTable="columnFileType" msprop:Generator_ColumnPropNameInRow="FileType" msprop:Generator_ColumnPropNameInTable="FileTypeColumn" msprop:Generator_UserColumnName="FileType" type="xs:int" minOccurs="0" />
+              <xs:element name="FileTypeDesc" msprop:Generator_ColumnVarNameInTable="columnFileTypeDesc" msprop:Generator_ColumnPropNameInRow="FileTypeDesc" msprop:Generator_ColumnPropNameInTable="FileTypeDescColumn" msprop:Generator_UserColumnName="FileTypeDesc" type="xs:string" minOccurs="0" />
+              <xs:element name="LocationCode" msprop:Generator_ColumnVarNameInTable="columnLocationCode" msprop:Generator_ColumnPropNameInRow="LocationCode" msprop:Generator_ColumnPropNameInTable="LocationCodeColumn" msprop:Generator_UserColumnName="LocationCode" type="xs:int" minOccurs="0" />
+              <xs:element name="LocationDesc" msprop:Generator_ColumnVarNameInTable="columnLocationDesc" msprop:Generator_ColumnPropNameInRow="LocationDesc" msprop:Generator_ColumnPropNameInTable="LocationDescColumn" msprop:Generator_UserColumnName="LocationDesc" type="xs:string" minOccurs="0" />
+              <xs:element name="ReasonFileNotInPlaceCode" msprop:Generator_ColumnVarNameInTable="columnReasonFileNotInPlaceCode" msprop:Generator_ColumnPropNameInRow="ReasonFileNotInPlaceCode" msprop:Generator_ColumnPropNameInTable="ReasonFileNotInPlaceCodeColumn" msprop:Generator_UserColumnName="ReasonFileNotInPlaceCode" type="xs:string" minOccurs="0" />
+              <xs:element name="ReasonFileNotInPlaceDesc" msprop:Generator_ColumnVarNameInTable="columnReasonFileNotInPlaceDesc" msprop:Generator_ColumnPropNameInRow="ReasonFileNotInPlaceDesc" msprop:Generator_ColumnPropNameInTable="ReasonFileNotInPlaceDescColumn" msprop:Generator_UserColumnName="ReasonFileNotInPlaceDesc" type="xs:string" minOccurs="0" />
+              <xs:element name="SiteCode" msprop:Generator_ColumnVarNameInTable="columnSiteCode" msprop:Generator_ColumnPropNameInRow="SiteCode" msprop:Generator_ColumnPropNameInTable="SiteCodeColumn" msprop:Generator_UserColumnName="SiteCode" type="xs:int" minOccurs="0" />
+              <xs:element name="SiteDesc" msprop:Generator_ColumnVarNameInTable="columnSiteDesc" msprop:Generator_ColumnPropNameInRow="SiteDesc" msprop:Generator_ColumnPropNameInTable="SiteDescColumn" msprop:Generator_UserColumnName="SiteDesc" type="xs:string" minOccurs="0" />
+              <xs:element name="isChecked" msprop:Generator_ColumnVarNameInTable="columnisChecked" msprop:Generator_ColumnPropNameInRow="isChecked" msprop:Generator_ColumnPropNameInTable="isCheckedColumn" msprop:Generator_UserColumnName="isChecked" type="xs:boolean" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="FileLocationsForOrder" msprop:Generator_TableClassName="FileLocationsForOrderDataTable" msprop:Generator_TableVarName="tableFileLocationsForOrder" msprop:Generator_TablePropName="FileLocationsForOrder" msprop:Generator_RowDeletingName="FileLocationsForOrderRowDeleting" msprop:Generator_UserTableName="FileLocationsForOrder" msprop:Generator_RowChangingName="FileLocationsForOrderRowChanging" msprop:Generator_RowEvHandlerName="FileLocationsForOrderRowChangeEventHandler" msprop:Generator_RowDeletedName="FileLocationsForOrderRowDeleted" msprop:Generator_RowEvArgName="FileLocationsForOrderRowChangeEvent" msprop:Generator_RowChangedName="FileLocationsForOrderRowChanged" msprop:Generator_RowClassName="FileLocationsForOrderRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ArchiveCode" msprop:Generator_ColumnVarNameInTable="columnArchiveCode" msprop:Generator_ColumnPropNameInRow="ArchiveCode" msprop:Generator_ColumnPropNameInTable="ArchiveCodeColumn" msprop:Generator_UserColumnName="ArchiveCode" type="xs:int" minOccurs="0" />
+              <xs:element name="FileType" msprop:Generator_ColumnVarNameInTable="columnFileType" msprop:Generator_ColumnPropNameInRow="FileType" msprop:Generator_ColumnPropNameInTable="FileTypeColumn" msprop:Generator_UserColumnName="FileType" type="xs:int" minOccurs="0" />
+              <xs:element name="SiteCode" msprop:Generator_ColumnVarNameInTable="columnSiteCode" msprop:Generator_ColumnPropNameInRow="SiteCode" msprop:Generator_ColumnPropNameInTable="SiteCodeColumn" msprop:Generator_UserColumnName="SiteCode" type="xs:int" minOccurs="0" />
+              <xs:element name="RequirementID" msprop:Generator_ColumnVarNameInTable="columnRequirementID" msprop:Generator_ColumnPropNameInRow="RequirementID" msprop:Generator_ColumnPropNameInTable="RequirementIDColumn" msprop:Generator_UserColumnName="RequirementID" type="xs:long" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

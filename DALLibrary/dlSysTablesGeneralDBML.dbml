@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="Tahar2023_12_04" Class="dlSysTablesGeneralDBMLDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="AppSettings" ConnectionString="Data Source=TaharDBTest\INSTANCE01;Initial Catalog=Tahar2023_12_04;Integrated Security=True" SettingsObjectName="DALLibrary.Properties.Settings" SettingsPropertyName="Tahar_DevConnectionString1" Provider="System.Data.SqlClient" />
+  <Function Name="dbo.spOpenTZInBlackList" Method="spOpenTZInBlackList">
+    <Parameter Name="TZNumber" Parameter="tZNumber" Type="System.Int64" DbType="BigInt" />
+    <Parameter Name="UpdateUser" Parameter="updateUser" Type="System.String" DbType="VarChar(30)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spUpdateMorServices" Method="spUpdateMorServices">
+    <Parameter Name="ServiceCode" Parameter="serviceCode" Type="System.Int32" DbType="Int" />
+    <Parameter Name="ServiceName" Parameter="serviceName" Type="System.String" DbType="VarChar(100)" />
+    <Parameter Name="UserName" Parameter="userName" Type="System.String" DbType="VarChar(30)" />
+    <Parameter Name="isActive" Type="System.Byte" DbType="TinyInt" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spAddMorServicesCostForRequester" Method="spAddMorServicesCostForRequester">
+    <Parameter Name="ServiceCode" Parameter="serviceCode" Type="System.Int32" DbType="Int" />
+    <Parameter Name="RequesterRowID" Parameter="requesterRowID" Type="System.Int64" DbType="BigInt" />
+    <Parameter Name="ValidSince" Parameter="validSince" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="ServiceCost" Parameter="serviceCost" Type="System.Decimal" DbType="Decimal(12,2)" />
+    <Parameter Name="UserName" Parameter="userName" Type="System.String" DbType="VarChar(30)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spAddMOrServicesMosadToRequester" Method="spAddMOrServicesMosadToRequester">
+    <Parameter Name="RequesterRowID" Parameter="requesterRowID" Type="System.Int64" DbType="BigInt" />
+    <Parameter Name="ServiceCode" Parameter="serviceCode" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Mosad" Parameter="mosad" Type="System.Int32" DbType="Int" />
+    <Parameter Name="UserName" Parameter="userName" Type="System.String" DbType="VarChar(30)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spRemoveMorServicesMosadFromRequester" Method="spRemoveMorServicesMosadFromRequester">
+    <Parameter Name="RequesterRowID" Parameter="requesterRowID" Type="System.Int64" DbType="BigInt" />
+    <Parameter Name="ServiceCode" Parameter="serviceCode" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Mosad" Parameter="mosad" Type="System.Int32" DbType="Int" />
+    <Parameter Name="UserName" Parameter="userName" Type="System.String" DbType="VarChar(30)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.spDeleteMorServicesCostForRequester" Method="spDeleteMorServicesCostForRequester">
+    <Parameter Name="CostRowID" Parameter="costRowID" Type="System.Int64" DbType="BigInt" />
+    <Parameter Name="UserName" Parameter="userName" Type="System.String" DbType="VarChar(30)" />
+    <Return Type="System.Int32" />
+  </Function>
+</Database>

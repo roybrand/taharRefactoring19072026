@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsChild" targetNamespace="http://tempuri.org/dsChild.xsd" xmlns:mstns="http://tempuri.org/dsChild.xsd" xmlns="http://tempuri.org/dsChild.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsChild" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_DataSetName="dsChild" msprop:Generator_UserDSName="dsChild">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="ChildProps" msprop:Generator_TableClassName="ChildPropsDataTable" msprop:Generator_TableVarName="tableChildProps" msprop:Generator_TablePropName="ChildProps" msprop:Generator_RowDeletingName="ChildPropsRowDeleting" msprop:Generator_UserTableName="ChildProps" msprop:Generator_RowChangingName="ChildPropsRowChanging" msprop:Generator_RowEvHandlerName="ChildPropsRowChangeEventHandler" msprop:Generator_RowDeletedName="ChildPropsRowDeleted" msprop:Generator_RowEvArgName="ChildPropsRowChangeEvent" msprop:Generator_RowChangedName="ChildPropsRowChanged" msprop:Generator_RowClassName="ChildPropsRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TZNUmber" msprop:Generator_ColumnVarNameInTable="columnTZNUmber" msprop:Generator_ColumnPropNameInRow="TZNUmber" msprop:Generator_ColumnPropNameInTable="TZNUmberColumn" msprop:Generator_UserColumnName="TZNUmber" type="xs:long" minOccurs="0" />
+              <xs:element name="ChildFullName" msprop:Generator_ColumnVarNameInTable="columnChildFullName" msprop:Generator_ColumnPropNameInRow="ChildFullName" msprop:Generator_ColumnPropNameInTable="ChildFullNameColumn" msprop:Generator_UserColumnName="ChildFullName" type="xs:string" minOccurs="0" />
+              <xs:element name="BithDate" msprop:Generator_ColumnVarNameInTable="columnBithDate" msprop:Generator_ColumnPropNameInRow="BithDate" msprop:Generator_ColumnPropNameInTable="BithDateColumn" msprop:Generator_UserColumnName="BithDate" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

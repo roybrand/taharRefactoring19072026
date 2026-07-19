@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsSiteNavigation" targetNamespace="http://tempuri.org/dsSiteNavigation.xsd" xmlns:mstns="http://tempuri.org/dsSiteNavigation.xsd" xmlns="http://tempuri.org/dsSiteNavigation.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsSiteNavigation" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_DataSetName="dsSiteNavigation" msprop:Generator_UserDSName="dsSiteNavigation">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="NavigateURL" msprop:Generator_TableClassName="NavigateURLDataTable" msprop:Generator_TableVarName="tableNavigateURL" msprop:Generator_TablePropName="NavigateURL" msprop:Generator_RowDeletingName="NavigateURLRowDeleting" msprop:Generator_RowChangingName="NavigateURLRowChanging" msprop:Generator_RowEvHandlerName="NavigateURLRowChangeEventHandler" msprop:Generator_RowDeletedName="NavigateURLRowDeleted" msprop:Generator_UserTableName="NavigateURL" msprop:Generator_RowChangedName="NavigateURLRowChanged" msprop:Generator_RowEvArgName="NavigateURLRowChangeEvent" msprop:Generator_RowClassName="NavigateURLRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PageURL" msprop:Generator_ColumnVarNameInTable="columnPageURL" msprop:Generator_ColumnPropNameInRow="PageURL" msprop:Generator_ColumnPropNameInTable="PageURLColumn" msprop:Generator_UserColumnName="PageURL" type="xs:string" minOccurs="0" />
+              <xs:element name="PageNumber" msprop:Generator_ColumnVarNameInTable="columnPageNumber" msprop:Generator_ColumnPropNameInRow="PageNumber" msprop:Generator_ColumnPropNameInTable="PageNumberColumn" msprop:Generator_UserColumnName="PageNumber" type="xs:int" default="0" minOccurs="0" />
+              <xs:element name="ScrollPosition" msprop:Generator_ColumnVarNameInTable="columnScrollPosition" msprop:Generator_ColumnPropNameInRow="ScrollPosition" msprop:Generator_ColumnPropNameInTable="ScrollPositionColumn" msprop:Generator_UserColumnName="ScrollPosition" type="xs:string" minOccurs="0" />
+              <xs:element name="ToPageName" msprop:Generator_ColumnVarNameInTable="columnToPageName" msprop:Generator_ColumnPropNameInRow="ToPageName" msprop:Generator_ColumnPropNameInTable="ToPageNameColumn" msprop:Generator_UserColumnName="ToPageName" type="xs:string" minOccurs="0" />
+              <xs:element name="FromPageName" msprop:Generator_ColumnVarNameInTable="columnFromPageName" msprop:Generator_ColumnPropNameInRow="FromPageName" msprop:Generator_ColumnPropNameInTable="FromPageNameColumn" msprop:Generator_UserColumnName="FromPageName" type="xs:string" minOccurs="0" />
+              <xs:element name="GridRowIndex" msprop:Generator_ColumnVarNameInTable="columnGridRowIndex" msprop:Generator_ColumnPropNameInRow="GridRowIndex" msprop:Generator_ColumnPropNameInTable="GridRowIndexColumn" msprop:Generator_UserColumnName="GridRowIndex" type="xs:int" default="-1" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

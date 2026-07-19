@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<ClinicAndOrDoctorDetailsRequest xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <MessageInfo xmlns="http://www.clalit.org.il/ClinicAndOrDoctorDetails/1.0">
+    <RequestID>522da4e8-0c7e-477c-ae36-e341e59fd246</RequestID>
+    <RequestDatetime>2012-08-15T00:00:00+03:00</RequestDatetime>
+    <RequestingApplication>430</RequestingApplication>
+    <ServingApplication>645</ServingApplication>
+    <RequestingSite>1</RequestingSite>
+    <ServingSite>71</ServingSite>
+  </MessageInfo>
+  <Parameters xmlns="http://www.clalit.org.il/ClinicAndOrDoctorDetails/1.0">
+    <DoctorLicenseNo>23637</DoctorLicenseNo>
+  </Parameters>
+</ClinicAndOrDoctorDetailsRequest>

@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<MessagingService xmlns="http://www.clalit.org.il/EAI/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<MessageHeader>
+   <Sending_Application>
+      <identifier>430</identifier>
+    </Sending_Application>
+   <Sending_Facility>
+      <identifier>paramFacilityCode</identifier>
+    </Sending_Facility>
+   <Message_Type>
+     <Message_Type_ID>
+        <identifier>MSR</identifier>
+      </Message_Type_ID>
+      <Version_ID>1.10</Version_ID>
+    </Message_Type>
+    <Message_Control_ID>paramMessageID</Message_Control_ID>
+    <Date_Time_Of_Message>paramSendDateTime</Date_Time_Of_Message>
+    <MessagingService>
+      <identifier>TAHR01</identifier>
+    </MessagingService>
+   <ShipTo>
+     <ContactIdentifiers>
+        <Id>990000099</Id>
+     <IdentifierType>
+          <identifier>99</identifier>
+        </IdentifierType>
+      </ContactIdentifiers>
+     <PreferredMethodOfContact>
+       <CommunicationUseCode>
+          <identifier>030</identifier>
+        </CommunicationUseCode>
+        <Address>paramFaxNumber</Address>
+      </PreferredMethodOfContact>
+    </ShipTo>
+  </MessageHeader>
+ <UserAccount>
+    <Code>TAHR01_1</Code>
+  </UserAccount>
+  <Messages_Notes>
+    <Subject>paramSubject</Subject>
+    <Attachments MediaType="Html" Representation="B64" Attached="EMBD">paramBody</Attachments>
+    <Text></Text>
+  </Messages_Notes>
+</MessagingService>

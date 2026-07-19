@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsRequirementReminders" targetNamespace="http://tempuri.org/dsRequirementReminders.xsd" xmlns:mstns="http://tempuri.org/dsRequirementReminders.xsd" xmlns="http://tempuri.org/dsRequirementReminders.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsRequirementReminders" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_DataSetName="dsRequirementReminders" msprop:Generator_UserDSName="dsRequirementReminders">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Reminders" msprop:Generator_TableClassName="RemindersDataTable" msprop:Generator_RowEvArgName="RemindersRowChangeEvent" msprop:Generator_TablePropName="Reminders" msprop:Generator_TableVarName="tableReminders" msprop:Generator_RowEvHandlerName="RemindersRowChangeEventHandler" msprop:Generator_RowDeletingName="RemindersRowDeleting" msprop:Generator_RowChangingName="RemindersRowChanging" msprop:Generator_RowDeletedName="RemindersRowDeleted" msprop:Generator_UserTableName="Reminders" msprop:Generator_RowChangedName="RemindersRowChanged" msprop:Generator_RowClassName="RemindersRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="RequirementID" msprop:Generator_ColumnVarNameInTable="columnRequirementID" msprop:Generator_ColumnPropNameInRow="RequirementID" msprop:Generator_ColumnPropNameInTable="RequirementIDColumn" msprop:Generator_UserColumnName="RequirementID" type="xs:long" minOccurs="0" />
+              <xs:element name="Comment" msprop:Generator_ColumnVarNameInTable="columnComment" msprop:Generator_ColumnPropNameInRow="Comment" msprop:Generator_ColumnPropNameInTable="CommentColumn" msprop:Generator_UserColumnName="Comment" type="xs:string" minOccurs="0" />
+              <xs:element name="MerukazID" msprop:Generator_ColumnVarNameInTable="columnMerukazID" msprop:Generator_ColumnPropNameInRow="MerukazID" msprop:Generator_ColumnPropNameInTable="MerukazIDColumn" msprop:Generator_UserColumnName="MerukazID" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

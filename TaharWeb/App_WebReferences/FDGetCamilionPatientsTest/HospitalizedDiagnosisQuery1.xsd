@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://www.clalit.org.il/HospitalizedDemogAndDiagnosis/1.0" elementFormDefault="qualified" targetNamespace="http://www.clalit.org.il/HospitalizedDemogAndDiagnosis/1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://onlinepreprod.clalit.org.il:8199/HospitalizedDemogAndDiagnosis/HospitalizedDiagnosisQuery.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/HospitalizedDemogAndDiagnosis.DataContract" />
+  <xs:element name="GetHospitalizedDetails">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q1="http://schemas.datacontract.org/2004/07/HospitalizedDemogAndDiagnosis.DataContract" minOccurs="0" name="request" nillable="true" type="q1:ServiceRequest" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetHospitalizedDetailsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q2="http://schemas.datacontract.org/2004/07/HospitalizedDemogAndDiagnosis.DataContract" minOccurs="0" name="GetHospitalizedDetailsResult" nillable="true" type="q2:ServiceResponse" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

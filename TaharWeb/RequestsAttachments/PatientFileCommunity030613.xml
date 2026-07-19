@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<PatientCommunityVisitsRequest xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <MessageInfo xmlns="http://www.clalit.org.il/PatientCommunityVisits/1.0">
+    <RequestID>86585dd9-76df-4391-9d39-eb355410361a</RequestID>
+    <RequestDatetime>2013-06-03T00:00:00+03:00</RequestDatetime>
+    <RequestingApplication>430</RequestingApplication>
+    <ServingApplication>368</ServingApplication>
+    <RequestingSite>71</RequestingSite>
+    <ServingSite>71</ServingSite>
+  </MessageInfo>
+  <Parameters xmlns="http://www.clalit.org.il/PatientCommunityVisits/1.0">
+    <Patients>
+      <Patient>
+        <PatientID>5394760</PatientID>
+        <ToDate>2013-06-03T00:00:00</ToDate>
+      </Patient>
+    </Patients>
+  </Parameters>
+</PatientCommunityVisitsRequest>

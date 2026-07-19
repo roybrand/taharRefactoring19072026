@@ -1,0 +1,939 @@
+﻿body {
+}
+body {
+}
+
+.completionListElement 
+{  
+    visibility : hidden; 
+    margin : 0px! important; 
+    background-color : inherit; 
+    color : black; 
+    border : solid 1px gray; 
+    cursor : pointer; 
+    text-align : right; 
+    direction:rtl;
+    list-style-type : none; 
+    font-family : Arial; 
+    font-size: 12px; 
+    padding : 0; 
+} 
+.listItem 
+{ 
+    background-color: white; 
+    padding : 1px; 
+}      
+
+.result
+		{
+			font-size: 12px;
+		}
+		.keywords
+		{
+			font-size: 12px;
+		}
+		.listItem .keywords
+		{
+			color: black;
+		}
+		.listItem .result
+		{
+			color: black;
+		}
+
+.BODY_N
+{
+	background: url(../../sitepics/InsGreenL_White.jpg) no-repeat left bottom;
+	overflow: auto;
+	margin:0px;
+	background-repeat: no-repeat;
+	SCROLLBAR-FACE-COLOR:#000;
+	SCROLLBAR-HIGHLIGHT-COLOR: #ADC5AB;
+	SCROLLBAR-SHADOW-COLOR: #7F9DB9;
+	SCROLLBAR-3DLIGHT-COLOR: white;
+	SCROLLBAR-ARROW-COLOR: black;
+	SCROLLBAR-TRACK-COLOR: white;
+	SCROLLBAR-DARKSHADOW-COLOR: #7F9DB9;
+	SCROLLBAR-WIDTH:5px;
+}
+HR
+{
+    COLOR: white;
+    HEIGHT: 1px
+}
+.text
+{
+   border: 1px solid #c9c9c9;
+	margin-right: 0px;
+}
+.textblack
+{
+   BORDER-RIGHT:1px solid black;
+   BORDER-LEFT:1px solid black;
+   BORDER-TOP:1px solid black;
+   BORDER-BOTTOM:1px solid black 
+}
+.textHeb
+{
+   direction:rtl;
+   BORDER-RIGHT:1px solid #c9c9c9;
+   BORDER-LEFT:1px solid #c9c9c9;
+   BORDER-TOP:1px solid #c9c9c9;
+   BORDER-BOTTOM:1px solid #c9c9c9
+}
+.textRTL
+{
+	direction:rtl;	
+}
+.textbold
+{
+   BORDER-RIGHT:1px solid #c9c9c9;
+   BORDER-LEFT:1px solid #c9c9c9;
+   BORDER-TOP:1px solid #c9c9c9;
+   BORDER-BOTTOM:1px solid #c9c9c9;
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    COLOR: black;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none;
+}
+
+
+.newsIn
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    COLOR: black;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+.NewsHead
+{
+    font-weight: bolder;
+    font-size: 14px;
+    color: #000000;
+    font-family: Arial;
+    text-decoration: none;
+}
+.TextHead
+{
+	font-weight: bolder;
+	font-size: 14px;
+	color: #000000;
+	font-family: Arial;
+	text-decoration: none;
+}
+.NewsHeadUrgen
+{
+	font-weight: bolder;
+	font-size: 14px;
+	color: #000000;
+	font-family: Arial;
+	text-decoration: none;
+}
+.NewsAuthor
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 14px;
+    COLOR: black;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.NewsText1
+{
+   font-size: 14px;
+	color: #000000;
+	font-family: Arial;
+	text-decoration: none;
+	overflow: auto;
+}
+.NewsText
+{
+    FONT-SIZE: 12px;
+    COLOR: black;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none;
+    overflow: auto;
+}
+.NewsTextsmall
+{
+	font-size: 12px;
+	color: #000000;
+	font-family: Arial;
+	text-decoration: none;
+}
+.TextMainPage
+{
+	font-size: 14px;
+	color: #000000;
+	font-family: Arial;
+	text-decoration: none;
+}
+.NewsDate
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 10px;
+    COLOR: gray;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.txtHead
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    COLOR: #000000;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.NewsDateNote
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 10px;
+    COLOR: #000000;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.PageCount
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    COLOR: black;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.PageCountMove
+{
+    FONT-SIZE: 12px;
+    COLOR: #000000;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+.MapGrandfather
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 14px;
+    COLOR:##000000;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.headergrid
+{
+    background-color: #DFDFDF;
+    font-weight: bolder;
+    text-justify: inter-word;
+    font-size: 14px;
+    color: #000;
+    direction: rtl;
+    font-family: Arial;
+    text-decoration: none;
+    border :2px solid black;
+}
+.headergridgray
+{
+    background-color: #DFDFDF;
+    font-weight: bolder;
+    text-justify: inter-word;
+    font-size: 14px;
+    color: #000;
+    direction: rtl;
+    font-family: Arial;
+    text-decoration: none;
+}
+.MapFather
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    COLOR: #000;
+    FONT-FAMILY: Arial;
+    text-decoration: none;
+    
+}
+.MapFatherBlue
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    color: #000;
+    FONT-FAMILY: Arial;
+    text-decoration: none;
+    
+}
+
+.MapFatherHeb
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    COLOR: #000;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none;
+    direction:rtl
+}
+.NoteFather
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    COLOR: black;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+.SortFather
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 16px;
+    COLOR: #000;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+.MapSun
+{
+    FONT-SIZE: 13px;
+    COLOR:#000;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.MapSun:hover
+{
+    FONT-SIZE: 13px;
+    COLOR:#000;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: underline
+}
+.Hospital
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 18px;
+    COLOR: #000;
+    FONT-FAMILY: Arial;
+    height:20px;
+}
+
+.HospitalBlack
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 18px;
+    COLOR: Black;
+    FONT-FAMILY: Arial;
+    height:20px;
+}
+.Hospitalsmall
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 15px;
+    COLOR: #000;
+    FONT-FAMILY: Arial
+}
+.Description
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 16px;
+    COLOR: #000;;
+    FONT-FAMILY: Arial
+}
+.FormSback
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    COLOR: black;
+    FONT-FAMILY: Arial
+}
+
+.menu01
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 14px;
+    CURSOR: hand;
+    COLOR:#000;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR:#000;
+	height: 22px;
+}
+.menu01sub
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    CURSOR: hand;
+    COLOR:#000;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR:#000;
+}
+.menu01Over
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 14px;
+    CURSOR: hand;
+    COLOR:#000;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #000;
+}
+.menu02
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 14px;
+    CURSOR: hand;
+    COLOR:#000;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #ffffff;
+}
+.menu03
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 14px;
+    CURSOR: hand;
+    COLOR:#000;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #000;
+}
+.menu03sub
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    CURSOR: hand;
+    COLOR:#000;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #000;
+}
+.menu04
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 14px;
+    CURSOR: hand;
+    COLOR:#000;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #000;
+}
+.menu04over
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 14px;
+    CURSOR: hand;
+    COLOR:black;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #000;
+}
+.menu02Over
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 14px;
+    CURSOR: hand;
+    COLOR:#000;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #000;
+}
+.span1
+{
+    FONT-WEIGHT: bolder;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: 12px;
+    COLOR: #000;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.span1:hover
+{
+    FONT-WEIGHT: bolder;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: 12px;
+    COLOR: #000;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.span2
+{
+    FONT-WEIGHT: bolder;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: 12px;
+    COLOR: #000;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+.span0
+{
+    FONT-WEIGHT: normal;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: small;
+    COLOR: #000;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial
+}
+.td0
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    CURSOR: hand;
+    COLOR: #000;
+    FONT-FAMILY: Arial
+}
+.td1
+{
+    BORDER-TOP: #000 1px solid;
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 14px;
+    BORDER-LEFT: #000 1px solid;
+    CURSOR: hand;
+    COLOR:#000;
+    BORDER-BOTTOM: #000 1px solid;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #ffffff
+}
+.menuDiv
+{
+    BORDER-RIGHT: #000 1px solid;
+    BORDER-TOP: #000 1px solid;
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    Z-INDEX: 10;
+    MARGIN-LEFT: 12px;
+    BORDER-LEFT: #000 1px solid;
+    CURSOR: hand;
+    COLOR:#000;
+    BORDER-BOTTOM: #000 1px solid;
+    FONT-FAMILY: Arial;
+    POSITION: absolute;
+    BACKGROUND-COLOR: #ffffff;
+    TEXT-ALIGN: right
+}
+.ScroolBottom
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 10px;
+    CURSOR: hand;
+    COLOR:#000;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #ffffff;
+}
+.Smenu01
+{
+    FONT-WEIGHT: bolder;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: 13px;
+    COLOR:#000;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Smenu01:hover
+{
+    FONT-WEIGHT: bolder;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: 13px;
+    COLOR:#000;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Smenu02
+{
+    FONT-WEIGHT: bolder;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: 13px;
+    COLOR:#000;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Smenu02:hover
+{
+    FONT-WEIGHT: bolder;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: 13px;
+    COLOR:#000;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.submenu
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    COLOR:#000;
+    FONT-FAMILY: Arial;
+    HEIGHT: 19px;
+    TEXT-DECORATION: none
+}
+.submenu:hover
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 12px;
+    COLOR: black;
+    FONT-FAMILY: Arial;
+    HEIGHT: 19px;
+    TEXT-DECORATION: none
+}
+
+.menuM
+{
+    FONT-WEIGHT: bolder;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: 15px;
+    COLOR:#000;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.clickmenu
+{
+    FONT-WEIGHT: bolder;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: 13px;
+    COLOR:#000;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.clickmenu:hover
+{
+    FONT-WEIGHT: bolder;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: 13px;
+    COLOR:#000;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+
+.doctitle
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 20px;
+    COLOR: black;
+    FONT-FAMILY: Arial
+}
+.mdFtr
+{
+    FONT-WEIGHT: normal;
+    FONT-SIZE: 9pt;
+    COLOR: dimgray;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.mdFtr:hover
+{
+    FONT-WEIGHT: normal;
+    FONT-SIZE: 9pt;
+    COLOR: dimgray;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: underline
+}
+.txt
+{
+    FONT-SIZE: 13px;
+    COLOR: black;
+    FONT-FAMILY: Arial
+}
+.txtForSearch
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 16px;
+    COLOR: #000;
+    FONT-FAMILY: Arial
+}
+.txtForType
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 14px;
+    COLOR: slategray;
+    FONT-FAMILY: Arial
+}
+.txtphone
+{
+    FONT-WEIGHT: normal;
+    FONT-SIZE: 12px;
+    COLOR: black;
+    FONT-FAMILY: Arial
+}
+.txtsmall
+{
+    FONT-WEIGHT: normal;
+    FONT-SIZE: 13px;
+    COLOR: black;
+    FONT-FAMILY: Arial
+}
+.txtsmall:hover
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 13px;
+    COLOR: blue;
+    FONT-FAMILY: Arial
+}
+.tdtat
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 16px;
+    COLOR: darkblack;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.tdtat:hover
+{
+    FONT-SIZE: 15px;
+    CURSOR: hand;
+    COLOR: darkblue;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.tdtatbig
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 20px;
+    COLOR: darkblue;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.titles
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 13px;
+    COLOR: darkblue;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.titles:hover
+{
+    FONT-SIZE: 13px;
+    COLOR: darkblack;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.menutop
+{
+    FONT-SIZE: 18px;
+    HEIGHT: 18px;
+	border-right:1px solid black;
+    BACKGROUND-COLOR: #ffffff;
+}
+.menutop1
+{
+    FONT-SIZE: 16px;
+    HEIGHT: 16px;
+	border-right:1px solid black;
+	BACKGROUND-COLOR: #ffffff;
+	
+}
+.menutop2
+{
+    FONT-SIZE: 16px;
+    HEIGHT: 16px;
+	BACKGROUND-COLOR: #ffffff;
+}
+.menubottom
+{
+    FONT-SIZE: 16px;
+    HEIGHT: 16px;
+	border-right:1px solid black;
+   
+}
+.menubottom1
+{
+    FONT-SIZE: 16px;
+    HEIGHT: 16px;
+	border-right:1px solid black;
+	BACKGROUND-COLOR: #ffffff
+	
+}
+.menubottom2
+{
+    FONT-SIZE: 16px;
+    HEIGHT: 16px;
+	BACKGROUND-COLOR: #ffffff
+}
+.mark
+{
+    FONT-WEIGHT: bolder;
+    COLOR: black;
+    FONT-FAMILY: Arial
+}
+.middle{
+HEIGHT: 82px;
+FONT-SIZE: 18px
+}
+.stam {
+BACKGROUND-COLOR: #ffffff;
+
+}
+.menuline
+{
+    FONT-SIZE: 16px;
+    HEIGHT: 16px;
+	border-right:1px solid black;
+	
+	}
+td.general{
+	background-color : #ffffff;
+    FONT-WEIGHT: bolder;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: 16px;
+    COLOR:#000;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+td.subgeneral{
+	background-color : #ffffff;
+    FONT-WEIGHT: bolder;
+    TEXT-JUSTIFY: inter-word;
+    FONT-SIZE: 14px;
+    COLOR: black;
+    DIRECTION: rtl;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+
+td.pages {background-color : #ffffff;}
+
+.pager
+{
+    color: #000;
+    background-color: White;
+    direction: ltr;
+    font-weight: bold;
+    font-size:14px;
+    height:18px
+}
+	
+td.pagesA {background-color :#ffffff}
+
+
+input.Printer
+{
+	border:none;
+	background: url(../../sitepics/printer.gif) white fixed no-repeat center center;
+	CURSOR: hand;
+}
+
+Table.InputTextClassEng
+{
+	border-right: #000 1px solid;
+	border-top: #000 1px solid;
+	font-size: 12px;
+	border-left: #000 1px solid;
+	border-bottom: #000 1px solid;
+	font-family: Arial;
+	direction:ltr;
+	background-color:#ffffff;
+}
+Textarea.InputTextClass
+{
+	border-right: #000 1pt solid;
+	table-layout: auto;
+	border-top: #000 1pt solid;
+	font-size: 12px;
+	border-left: #000 1pt solid;
+	direction: rtl;
+	border-bottom: #000 1pt solid;
+	font-family: Arial;
+	background-color:#ffffff;
+}
+.InputGreenTextClass
+{
+	border-right: #000 1px solid;
+	border-top: #000 1px solid;
+	font-size: 12px;
+	border-left: #000 1px solid;
+	border-bottom: #000 1px solid;
+	font-family: Arial;
+	background-color:#ffffff;
+}
+.lnkNewsHead
+{
+	font-weight: lighter;
+	font-size: 12px;
+	color: #000;
+	font-family: Arial;
+	text-decoration: underline;
+}
+.lnkNewsHeadImg
+{
+	font-weight: bold;
+	font-size: 12px;
+	padding-bottom: 5px;
+	color: #3268c8;
+	font-family: Arial;
+	text-decoration: underline;
+}
+
+.MainHeader
+{
+    font-size: 35px;
+    font-weight: bold;
+    font-family: Arial;
+    color: #ffffff;
+}
+
+.tdpanelClass
+{
+    border: 1px solid #000;
+    padding:5px;
+    background-color:#ffffff; 
+    
+}
+.tdTopBottomClass
+{
+    border-top: 2px solid #000;
+    border-bottom: 2px solid #000
+    
+}
+.tdpanelClassGray
+{
+    border: 1px solid #000;
+    padding:5px;
+    background-color:#ffffff; 
+    
+}
+.messageBox
+{
+    border: 2px solid #000;
+    vertical-align: middle;
+    text-align: center;
+    width: 350px;
+    height: 198px;
+    background-color: #ffffff;
+   
+}
+.messageBoxInside
+{
+     background-color: #ffffff;
+     position: relative;
+     height: 198px;
+     vertical-align:middle;
+}
+.HeaderPass
+{
+    height: 20px;
+    background-color: #DDDDDD;
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 16px;
+    COLOR: #000;
+    FONT-FAMILY: Arial;
+    vertical-align:middle;
+    padding-right:5px
+    
+}
+INPUT.btnClassGreen
+{
+    font-weight: bold;
+    border:solid 1px #a3a3a3;
+    cursor: hand;
+    color: white;
+    font-family:arial,helvetica,clean,sans-serif;
+    font-size:small;
+    background: url(../../SitePics/sprite.png) #bfdaff repeat-x left -1410px;
+}
+.SecureText
+{
+    font-family: Arial;
+    font-size: 12px;
+    font-weight: bold;
+    font-style: normal;
+    color: #990000;
+    border: 2px solid darkred;
+    padding : 5px
+}

@@ -1,0 +1,1156 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="c:\program files\microsoft visual studio 10.0\team tools\static analysis tools\fxcop\Xml\CodeAnalysisReport.xsl"?>
+<FxCopReport Version="10.0">
+ <Targets>
+  <Target Name="C:\Documents and Settings\igormo\Local Settings\Temp\tmp901.tmp.cadir\bin\App_Code.dll">
+   <Modules>
+    <Module Name="app_code.dll">
+     <Namespaces>
+      <Namespace Name="">
+       <Types>
+        <Type Name="ATDPatientFileLocation" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetPatientFileLocation(System.Data.DataRow,System.Int32,System.Int32,System.Int32)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\App_Code" File="ATDPatientFileLocation.cs" Line="34">In method 'ATDPatientFileLocation.GetPatientFileLocation(DataRow, int, int, int)', object 'tblTemp' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'tblTemp' before all references to it are out of scope.</Issue>
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\App_Code" File="ATDPatientFileLocation.cs" Line="37">In method 'ATDPatientFileLocation.GetPatientFileLocation(DataRow, int, int, int)', call System.IDisposable.Dispose on object 'myService' before all references to it are out of scope.</Issue>
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\App_Code" File="ATDPatientFileLocation.cs" Line="65">In method 'ATDPatientFileLocation.GetPatientFileLocation(DataRow, int, int, int)', call System.IDisposable.Dispose on object 'vFileTypes' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="BindDataUtils" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#BuildAjaxComboBox(System.Data.DataTable,AjaxControlToolkit.ComboBox,System.String,System.String,System.String,System.String)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\App_Code" File="BindDataUtils.cs" Line="136">In method 'BindDataUtils.BuildAjaxComboBox(DataTable, ComboBox, string, string, string, string)', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#BuildComboBox(System.Data.DataTable,System.Web.UI.WebControls.DropDownList,System.String,System.String,System.String,System.String)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\App_Code" File="BindDataUtils.cs" Line="16">In method 'BindDataUtils.BuildComboBox(DataTable, DropDownList, string, string, string, string)', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#BuildDataList(System.Data.DataTable,System.Web.UI.WebControls.DataList,System.String,System.String)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\App_Code" File="BindDataUtils.cs" Line="74">In method 'BindDataUtils.BuildDataList(DataTable, DataList, string, string)', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#BuildGridView(System.Data.DataTable,System.Web.UI.WebControls.GridView,System.String,System.String)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\App_Code" File="BindDataUtils.cs" Line="62">In method 'BindDataUtils.BuildGridView(DataTable, GridView, string, string)', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#BuildListBox(System.Data.DataTable,System.Web.UI.WebControls.ListBox,System.String,System.String,System.String,System.String)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\App_Code" File="BindDataUtils.cs" Line="39">In method 'BindDataUtils.BuildListBox(DataTable, ListBox, string, string, string, string)', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="CitiesAutoComplite" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetCitiesSearch(System.String,System.Int32)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\App_Code" File="CitiesAutoComplite.cs" Line="38">In method 'CitiesAutoComplite.GetCitiesSearch(string, int)', call System.IDisposable.Dispose on object 'vClinics' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="ClinicsAutoComplite" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetClinicsSearch(System.String,System.Int32,System.String)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\App_Code" File="ClinicsAutoComplite.cs" Line="38">In method 'ClinicsAutoComplite.GetClinicsSearch(string, int, string)', call System.IDisposable.Dispose on object 'vClinics' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="DemographyInfo" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetPacientInformation(System.Int64,System.Int32,System.String)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\App_Code" File="DemographyInfo.cs" Line="35">In method 'DemographyInfo.GetPacientInformation(long, int, string)', call System.IDisposable.Dispose on object 'PacientRequest' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#UpdatePacientAccidents(System.Int64,System.Int32,System.String)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\App_Code" File="DemographyInfo.cs" Line="101">In method 'DemographyInfo.UpdatePacientAccidents(long, int, string)', call System.IDisposable.Dispose on object 'PatientAccidents' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="DoctorsAutoComlete" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetDoctorsSearch(System.String,System.Int32,System.String)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\App_Code" File="DoctorsAutoComlete.cs" Line="33">In method 'DoctorsAutoComlete.GetDoctorsSearch(string, int, string)', call System.IDisposable.Dispose on object 'vClinics' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="dsDTMs" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message TypeName="ImplementISerializableCorrectly" Category="Microsoft.Usage" CheckId="CA2240" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="NonBreaking">
+           <Issue Certainty="60" Level="Error">Add an implementation of GetObjectData to type 'dsDTMs'.</Issue>
+          </Message>
+         </Messages>
+        </Type>
+        <Type Name="dsDTMs+DTMsDataTable" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message TypeName="ImplementISerializableCorrectly" Category="Microsoft.Usage" CheckId="CA2240" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="NonBreaking">
+           <Issue Certainty="60" Level="Error">Add an implementation of GetObjectData to type 'dsDTMs.DTMsDataTable'.</Issue>
+          </Message>
+         </Messages>
+        </Type>
+        <Type Name="dsHospitalVisits" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message TypeName="ImplementISerializableCorrectly" Category="Microsoft.Usage" CheckId="CA2240" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="NonBreaking">
+           <Issue Certainty="60" Level="Error">Add an implementation of GetObjectData to type 'dsHospitalVisits'.</Issue>
+          </Message>
+         </Messages>
+        </Type>
+        <Type Name="dsNipukMerukaz" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message TypeName="ImplementISerializableCorrectly" Category="Microsoft.Usage" CheckId="CA2240" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="NonBreaking">
+           <Issue Certainty="60" Level="Error">Add an implementation of GetObjectData to type 'dsNipukMerukaz'.</Issue>
+          </Message>
+         </Messages>
+        </Type>
+        <Type Name="dsNipukMerukaz+NipukMerukazDataTable" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message TypeName="ImplementISerializableCorrectly" Category="Microsoft.Usage" CheckId="CA2240" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="NonBreaking">
+           <Issue Certainty="60" Level="Error">Add an implementation of GetObjectData to type 'dsNipukMerukaz.NipukMerukazDataTable'.</Issue>
+          </Message>
+         </Messages>
+        </Type>
+        <Type Name="dsPatientFileLocation" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message TypeName="ImplementISerializableCorrectly" Category="Microsoft.Usage" CheckId="CA2240" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="NonBreaking">
+           <Issue Certainty="60" Level="Error">Add an implementation of GetObjectData to type 'dsPatientFileLocation'.</Issue>
+          </Message>
+         </Messages>
+        </Type>
+        <Type Name="dsPatientFileLocation+FileLocationsDataTable" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message TypeName="ImplementISerializableCorrectly" Category="Microsoft.Usage" CheckId="CA2240" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="NonBreaking">
+           <Issue Certainty="60" Level="Error">Add an implementation of GetObjectData to type 'dsPatientFileLocation.FileLocationsDataTable'.</Issue>
+          </Message>
+         </Messages>
+        </Type>
+        <Type Name="dsPatientFileLocation+GeneralFilesDataDataTable" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message TypeName="ImplementISerializableCorrectly" Category="Microsoft.Usage" CheckId="CA2240" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="NonBreaking">
+           <Issue Certainty="60" Level="Error">Add an implementation of GetObjectData to type 'dsPatientFileLocation.GeneralFilesDataDataTable'.</Issue>
+          </Message>
+         </Messages>
+        </Type>
+        <Type Name="dsRequirementReminders" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message TypeName="ImplementISerializableCorrectly" Category="Microsoft.Usage" CheckId="CA2240" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="NonBreaking">
+           <Issue Certainty="60" Level="Error">Add an implementation of GetObjectData to type 'dsRequirementReminders'.</Issue>
+          </Message>
+         </Messages>
+        </Type>
+        <Type Name="dsRequirementReminders+RemindersDataTable" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message TypeName="ImplementISerializableCorrectly" Category="Microsoft.Usage" CheckId="CA2240" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="NonBreaking">
+           <Issue Certainty="60" Level="Error">Add an implementation of GetObjectData to type 'dsRequirementReminders.RemindersDataTable'.</Issue>
+          </Message>
+         </Messages>
+        </Type>
+        <Type Name="HospitalVisits" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetPatientHospitalVisits(System.Int64,System.DateTime,System.DateTime,System.Int32)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\App_Code" File="HospitalVisits.cs" Line="34">In method 'HospitalVisits.GetPatientHospitalVisits(long, DateTime, DateTime, int)', object 'tblTemp' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'tblTemp' before all references to it are out of scope.</Issue>
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\App_Code" File="HospitalVisits.cs" Line="37">In method 'HospitalVisits.GetPatientHospitalVisits(long, DateTime, DateTime, int)', call System.IDisposable.Dispose on object 'myService' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="SendMail" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#Sending(System.String,System.String)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\App_Code" File="SendMail.cs" Line="35">In method 'SendMail.Sending(string, string)', call System.IDisposable.Dispose on object 'Message' before all references to it are out of scope.</Issue>
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\App_Code" File="SendMail.cs" Line="32">In method 'SendMail.Sending(string, string)', call System.IDisposable.Dispose on object 'myClient' before all references to it are out of scope.</Issue>
+            </Message>
+            <Message TypeName="RethrowToPreserveStackDetails" Category="Microsoft.Usage" CheckId="CA2200" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="NonBreaking">
+             <Issue Certainty="95" Level="Error" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\App_Code" File="SendMail.cs" Line="47">'SendMail.Sending(string, string)' rethrows a caught exception and specifies it explicitly as an argument. Use 'throw' without an argument instead, in order to preserve the stack location where the exception was initially raised.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+      <Namespace Name="AjaxControlToolkit.HTMLEditor.CustomPopups">
+       <Types>
+        <Type Name="InsertIconPopup" Kind="Class" Accessibility="Assembly" ExternallyVisible="False">
+         <Members>
+          <Member Name="#CreateChildControls()" Kind="Method" Static="False" Accessibility="Family" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\App_Code" File="HTMLEditor.CustomButtonsAndPopups.cs" Line="196">In method 'InsertIconPopup.CreateChildControls()', object 'cell' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'cell' before all references to it are out of scope.</Issue>
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\App_Code" File="HTMLEditor.CustomButtonsAndPopups.cs" Line="197">In method 'InsertIconPopup.CreateChildControls()', object 'image' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'image' before all references to it are out of scope.</Issue>
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\App_Code" File="HTMLEditor.CustomButtonsAndPopups.cs" Line="170">In method 'InsertIconPopup.CreateChildControls()', object 'table' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'table' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+      <Namespace Name="AppControls">
+       <Types>
+        <Type Name="HTMLEditor" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#FillTopToolbar()" Kind="Method" Static="False" Accessibility="Family" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\App_Code" File="HTMLEditor.cs" Line="164">In method 'HTMLEditor.FillTopToolbar()', object 'btn' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'btn' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+     </Namespaces>
+    </Module>
+   </Modules>
+  </Target>
+  <Target Name="C:\Documents and Settings\igormo\Local Settings\Temp\tmp901.tmp.cadir\bin\App_Web_0oaq2eqx.dll">
+   <Modules>
+    <Module Name="app_web_0oaq2eqx.dll">
+     <Namespaces>
+      <Namespace Name="">
+       <Types>
+        <Type Name="Controls_RequestDemographyInfo" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#SetSendingAddress()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="RequestDemographyInfo.ascx.cs" Line="97">In method 'Controls_RequestDemographyInfo.SetSendingAddress()', call System.IDisposable.Dispose on object 'vGlobals' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Controls_RequirementInfo" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#CalulateTarif()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="RequirementInfo.ascx.cs" Line="239">In method 'Controls_RequirementInfo.CalulateTarif()', call System.IDisposable.Dispose on object 'vTarifs' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetFileTypeBySystemType(System.Boolean)" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="RequirementInfo.ascx.cs" Line="374">In method 'Controls_RequirementInfo.GetFileTypeBySystemType(bool)', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#inpUrgency_SelectedIndexChanged(System.Object,System.EventArgs)" Kind="Method" Static="False" Accessibility="Family" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="RequirementInfo.ascx.cs" Line="450">In method 'Controls_RequirementInfo.inpUrgency_SelectedIndexChanged(object, EventArgs)', call System.IDisposable.Dispose on object 'vTarifs' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SetDataOnPage(System.Boolean)" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="RequirementInfo.ascx.cs" Line="120">In method 'Controls_RequirementInfo.SetDataOnPage(bool)', call System.IDisposable.Dispose on object 'dsResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SetINternalRequirement()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="RequirementInfo.ascx.cs" Line="403">In method 'Controls_RequirementInfo.SetINternalRequirement()', call System.IDisposable.Dispose on object 'vGlobals' before all references to it are out of scope.</Issue>
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="RequirementInfo.ascx.cs" Line="406">In method 'Controls_RequirementInfo.SetINternalRequirement()', call System.IDisposable.Dispose on object 'vMosdot' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+     </Namespaces>
+    </Module>
+   </Modules>
+  </Target>
+  <Target Name="C:\Documents and Settings\igormo\Local Settings\Temp\tmp901.tmp.cadir\bin\App_Web_252cgthx.dll">
+   <Modules>
+    <Module Name="app_web_252cgthx.dll">
+     <Namespaces>
+      <Namespace Name="">
+       <Types>
+        <Type Name="SysTablesManage_SysTablesGeneral_CopiersManage" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\SysTablesManage\SysTablesGeneral" File="CopiersManage.aspx.cs" Line="29">In method 'SysTablesManage_SysTablesGeneral_CopiersManage.GetData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="SysTablesManage_SysTablesGeneral_LettersManage" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetLetters()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\SysTablesManage\SysTablesGeneral" File="LettersManage.aspx.cs" Line="35">In method 'SysTablesManage_SysTablesGeneral_LettersManage.GetLetters()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="SysTablesManage_SysTablesGeneral_RequestReasonsManage" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\SysTablesManage\SysTablesGeneral" File="RequestReasonsManage.aspx.cs" Line="36">In method 'SysTablesManage_SysTablesGeneral_RequestReasonsManage.GetData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="SysTablesManage_SysTablesGeneral_SmallSysTablesManage" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetDataForTable()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\SysTablesManage\SysTablesGeneral" File="SmallSysTablesManage.aspx.cs" Line="58">In method 'SysTablesManage_SysTablesGeneral_SmallSysTablesManage.GetDataForTable()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="SysTablesManage_SysTablesGeneral_UnitsMailsManagment" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\SysTablesManage\SysTablesGeneral" File="UnitsMailsManagment.aspx.cs" Line="31">In method 'SysTablesManage_SysTablesGeneral_UnitsMailsManagment.GetData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+     </Namespaces>
+    </Module>
+   </Modules>
+  </Target>
+  <Target Name="C:\Documents and Settings\igormo\Local Settings\Temp\tmp901.tmp.cadir\bin\App_Web_40ikiopn.dll">
+   <Modules>
+    <Module Name="app_web_40ikiopn.dll">
+     <Namespaces>
+      <Namespace Name="">
+       <Types>
+        <Type Name="ManageRequesters" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#SetDataOnGrid()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\SysTablesManage\SysTablesRequests" File="ManageRequesters.aspx.cs" Line="75">In method 'ManageRequesters.SetDataOnGrid()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="SysTablesManage_SysTablesRequests_PrintManageRequesters" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\SysTablesManage\SysTablesRequests" File="PrintManageRequesters.aspx.cs" Line="37">In method 'SysTablesManage_SysTablesRequests_PrintManageRequesters.GetData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="SysTablesManage_SysTablesRequests_Tbl_RequesterGroupsManage" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\SysTablesManage\SysTablesRequests" File="Tbl_RequesterGroupsManage.aspx.cs" Line="38">In method 'SysTablesManage_SysTablesRequests_Tbl_RequesterGroupsManage.GetData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetSuperGroupsData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\SysTablesManage\SysTablesRequests" File="Tbl_RequesterGroupsManage.aspx.cs" Line="57">In method 'SysTablesManage_SysTablesRequests_Tbl_RequesterGroupsManage.GetSuperGroupsData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+     </Namespaces>
+    </Module>
+   </Modules>
+  </Target>
+  <Target Name="C:\Documents and Settings\igormo\Local Settings\Temp\tmp901.tmp.cadir\bin\App_Web_axhn5qbs.dll">
+   <Modules>
+    <Module Name="app_web_axhn5qbs.dll">
+     <Namespaces>
+      <Namespace Name="">
+       <Types>
+        <Type Name="MainSite_Default" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="Default.aspx.cs" Line="20">In method 'MainSite_Default.GetData()', call System.IDisposable.Dispose on object 'dsResult' before all references to it are out of scope.</Issue>
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="Default.aspx.cs" Line="24">In method 'MainSite_Default.GetData()', call System.IDisposable.Dispose on object 'sbc' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#sltTables_SelectedIndexChanged(System.Object,System.EventArgs)" Kind="Method" Static="False" Accessibility="Family" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="Default.aspx.cs" Line="42">In method 'MainSite_Default.sltTables_SelectedIndexChanged(object, EventArgs)', call System.IDisposable.Dispose on object 'dsResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+     </Namespaces>
+    </Module>
+   </Modules>
+  </Target>
+  <Target Name="C:\Documents and Settings\igormo\Local Settings\Temp\tmp901.tmp.cadir\bin\App_Web_du0enc45.dll">
+   <Modules>
+    <Module Name="app_web_du0enc45.dll">
+     <Namespaces>
+      <Namespace Name="">
+       <Types>
+        <Type Name="SysTablesManage_Security_UserGroupsAndRightsManage" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\SysTablesManage\Security" File="UserGroupsAndRightsManage.aspx.cs" Line="38">In method 'SysTablesManage_Security_UserGroupsAndRightsManage.GetData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetGroupsData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\SysTablesManage\Security" File="UserGroupsAndRightsManage.aspx.cs" Line="46">In method 'SysTablesManage_Security_UserGroupsAndRightsManage.GetGroupsData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+     </Namespaces>
+    </Module>
+   </Modules>
+  </Target>
+  <Target Name="C:\Documents and Settings\igormo\Local Settings\Temp\tmp901.tmp.cadir\bin\App_Web_duzvqemf.dll">
+   <Modules>
+    <Module Name="app_web_duzvqemf.dll">
+     <Namespaces>
+      <Namespace Name="">
+       <Types>
+        <Type Name="Controls_DTMRequiremetsList" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="DTMRequiremetsList.ascx.cs" Line="51">In method 'Controls_DTMRequiremetsList.GetData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Controls_PacientAccidents" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetAccidentInfo()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="PacientAccidents.ascx.cs" Line="66">In method 'Controls_PacientAccidents.GetAccidentInfo()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="PacientAccidents.ascx.cs" Line="57">In method 'Controls_PacientAccidents.GetAccidentInfo()', call System.IDisposable.Dispose on object 'objDemographyInfo' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Controls_PrintRequestAttachments" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="PrintRequestAttachments.ascx.cs" Line="42">In method 'Controls_PrintRequestAttachments.GetData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Controls_PrintRequestGeneralInfo" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#SetDataOnPage()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="PrintRequestGeneralInfo.ascx.cs" Line="37">In method 'Controls_PrintRequestGeneralInfo.SetDataOnPage()', call System.IDisposable.Dispose on object 'tblResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Controls_RequestAttachments" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="RequestAttachments.ascx.cs" Line="50">In method 'Controls_RequestAttachments.GetData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Controls_RequesterProp" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#CheckEnabledFields(System.Boolean)" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="RequesterProp.ascx.cs" Line="100">In method 'Controls_RequesterProp.CheckEnabledFields(bool)', call System.IDisposable.Dispose on object 'vResultGroups' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SetDataOnPage(System.Boolean)" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="RequesterProp.ascx.cs" Line="51">In method 'Controls_RequesterProp.SetDataOnPage(bool)', call System.IDisposable.Dispose on object 'dsResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Controls_RequestThreatmentSteps" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetStepsForRequirement()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="RequestThreatmentSteps.ascx.cs" Line="68">In method 'Controls_RequestThreatmentSteps.GetStepsForRequirement()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SetDataOnPage()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="RequestThreatmentSteps.ascx.cs" Line="46">In method 'Controls_RequestThreatmentSteps.SetDataOnPage()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Controls_RequirementListForDiscount" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="RequirementListForDiscount.ascx.cs" Line="51">In method 'Controls_RequirementListForDiscount.GetData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+     </Namespaces>
+    </Module>
+   </Modules>
+  </Target>
+  <Target Name="C:\Documents and Settings\igormo\Local Settings\Temp\tmp901.tmp.cadir\bin\App_Web_g5j4xxkc.dll">
+   <Modules>
+    <Module Name="app_web_g5j4xxkc.dll">
+     <Namespaces>
+      <Namespace Name="">
+       <Types>
+        <Type Name="BugSystem_TaskProps" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#BuildCombos()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\BugSystem" File="TaskProps.aspx.cs" Line="43">In method 'BugSystem_TaskProps.BuildCombos()', call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+     </Namespaces>
+    </Module>
+   </Modules>
+  </Target>
+  <Target Name="C:\Documents and Settings\igormo\Local Settings\Temp\tmp901.tmp.cadir\bin\App_Web_hb3izhej.dll">
+   <Modules>
+    <Module Name="app_web_hb3izhej.dll">
+     <Namespaces>
+      <Namespace Name="">
+       <Types>
+        <Type Name="MainSite_LetterForPrint" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#BuilDLetter(System.Data.DataSet)" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="LetterForPrint.aspx.cs" Line="137">In method 'MainSite_LetterForPrint.BuilDLetter(DataSet)', call System.IDisposable.Dispose on object 'sw' before all references to it are out of scope.</Issue>
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="LetterForPrint.aspx.cs" Line="120">In method 'MainSite_LetterForPrint.BuilDLetter(DataSet)', call System.IDisposable.Dispose on object 'tblResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#BuildPDF()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="LetterForPrint.aspx.cs" Line="214">In method 'MainSite_LetterForPrint.BuildPDF()', call System.IDisposable.Dispose on object 'new FileStream(this.Server.MapPath("../PDFFolder") + "\\parsetest.pdf", FileMode.Create)' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#BuildPreview(System.Data.DataSet)" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="LetterForPrint.aspx.cs" Line="91">In method 'MainSite_LetterForPrint.BuildPreview(DataSet)', call System.IDisposable.Dispose on object 'sw' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="MainSite_PrintRequestMainForm" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#SetDataOnPage(System.Boolean)" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="PrintRequestMainForm.aspx.cs" Line="39">In method 'MainSite_PrintRequestMainForm.SetDataOnPage(bool)', call System.IDisposable.Dispose on object 'dsResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="MainSite_RequestsManagePrint" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="PrintRequestsManage.aspx.cs" Line="41">In method 'MainSite_RequestsManagePrint.GetData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="MainSite_RequirementMainForm" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#SetDataOnPage(System.Boolean)" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="RequirementMainForm.aspx.cs" Line="77">In method 'MainSite_RequirementMainForm.SetDataOnPage(bool)', call System.IDisposable.Dispose on object 'dsResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="MainSite_RequirementUnitReminder" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetReminders()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="RequirementUnitReminder.aspx.cs" Line="73">In method 'MainSite_RequirementUnitReminder.GetReminders()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetRequirements()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="RequirementUnitReminder.aspx.cs" Line="83">In method 'MainSite_RequirementUnitReminder.GetRequirements()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SetMainData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="RequirementUnitReminder.aspx.cs" Line="63">In method 'MainSite_RequirementUnitReminder.SetMainData()', call System.IDisposable.Dispose on object 'dsResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="PropsRequester" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetCity()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="PropsRequester.aspx.cs" Line="246">In method 'PropsRequester.GetCity()', call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetCompletionList(System.String,System.Int32,System.String)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="PropsRequester.aspx.cs" Line="182">In method 'PropsRequester.GetCompletionList(string, int, string)', call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+     </Namespaces>
+    </Module>
+   </Modules>
+  </Target>
+  <Target Name="C:\Documents and Settings\igormo\Local Settings\Temp\tmp901.tmp.cadir\bin\App_Web_ianfq5ei.dll">
+   <Modules>
+    <Module Name="app_web_ianfq5ei.dll">
+     <Namespaces>
+      <Namespace Name="">
+       <Types>
+        <Type Name="Controls_PrintRequestDeptsInfo" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="PrintRequestDeptsInfo.ascx.cs" Line="59">In method 'Controls_PrintRequestDeptsInfo.GetData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Controls_PrintRequestRequirementsList" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="PrintRequestRequirementsList.ascx.cs" Line="46">In method 'Controls_PrintRequestRequirementsList.GetData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Controls_RequestAddtionalRequests" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="RequestAddtionalRequests.ascx.cs" Line="71">In method 'Controls_RequestAddtionalRequests.GetData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetRequirementData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="RequestAddtionalRequests.ascx.cs" Line="92">In method 'Controls_RequestAddtionalRequests.GetRequirementData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Controls_RequestDeptsInfo" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="RequestDeptsInfo.ascx.cs" Line="61">In method 'Controls_RequestDeptsInfo.GetData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Controls_RequestGeneralInfo" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#SetDataOnPage(System.Boolean)" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="RequestGeneralInfo.ascx.cs" Line="86">In method 'Controls_RequestGeneralInfo.SetDataOnPage(bool)', call System.IDisposable.Dispose on object 'tblResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Controls_RequestRequirementsList" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="RequestRequirementsList.ascx.cs" Line="74">In method 'Controls_RequestRequirementsList.GetData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Controls_RequestStatusHistory" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="RequestStatusHistory.ascx.cs" Line="80">In method 'Controls_RequestStatusHistory.GetData()', object 'lstTemp' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'lstTemp' before all references to it are out of scope.</Issue>
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="RequestStatusHistory.ascx.cs" Line="64">In method 'Controls_RequestStatusHistory.GetData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="RequestStatusHistory.ascx.cs" Line="65">In method 'Controls_RequestStatusHistory.GetData()', call System.IDisposable.Dispose on object 'vResultResons' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetRequirementsData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="RequestStatusHistory.ascx.cs" Line="96">In method 'Controls_RequestStatusHistory.GetRequirementsData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+     </Namespaces>
+    </Module>
+   </Modules>
+  </Target>
+  <Target Name="C:\Documents and Settings\igormo\Local Settings\Temp\tmp901.tmp.cadir\bin\App_Web_lmszyu25.dll">
+   <Modules>
+    <Module Name="app_web_lmszyu25.dll">
+     <Namespaces>
+      <Namespace Name="">
+       <Types>
+        <Type Name="SysTablesManage_SysTableFiles_Tbl_SugDeliveryManage" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetActivityData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\SysTablesManage\SysTableFiles" File="Tbl_SugDeliveryManage.aspx.cs" Line="46">In method 'SysTablesManage_SysTableFiles_Tbl_SugDeliveryManage.GetActivityData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\SysTablesManage\SysTableFiles" File="Tbl_SugDeliveryManage.aspx.cs" Line="38">In method 'SysTablesManage_SysTableFiles_Tbl_SugDeliveryManage.GetData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="SysTablesManage_SysTableFiles_Tbl_SugFileManage" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetDataForTable()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\SysTablesManage\SysTableFiles" File="Tbl_SugFileManage.aspx.cs" Line="36">In method 'SysTablesManage_SysTableFiles_Tbl_SugFileManage.GetDataForTable()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+     </Namespaces>
+    </Module>
+   </Modules>
+  </Target>
+  <Target Name="C:\Documents and Settings\igormo\Local Settings\Temp\tmp901.tmp.cadir\bin\App_Web_obmijk4h.dll">
+   <Modules>
+    <Module Name="app_web_obmijk4h.dll">
+     <Namespaces>
+      <Namespace Name="">
+       <Types>
+        <Type Name="MainSite_DTMManagment" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#SetDataOnGrid()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="DTMManagment.aspx.cs" Line="92">In method 'MainSite_DTMManagment.SetDataOnGrid()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="MainSite_PDFListManage" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#SetDataOnGrid()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="PDFListManage.aspx.cs" Line="73">In method 'MainSite_PDFListManage.SetDataOnGrid()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="MainSite_RequestMainForm" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#inpRequesterGroup_SelectedIndexChanged(System.Object,System.EventArgs)" Kind="Method" Static="False" Accessibility="Family" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="RequestMainForm.aspx.cs" Line="235">In method 'MainSite_RequestMainForm.inpRequesterGroup_SelectedIndexChanged(object, EventArgs)', call System.IDisposable.Dispose on object 'vGlobals' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#inpTZNumber_TextChanged(System.Object,System.EventArgs)" Kind="Method" Static="False" Accessibility="Family" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="RequestMainForm.aspx.cs" Line="352">In method 'MainSite_RequestMainForm.inpTZNumber_TextChanged(object, EventArgs)', call System.IDisposable.Dispose on object 'objDemographyInfo' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#PrepareToCopy()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="RequestMainForm.aspx.cs" Line="134">In method 'MainSite_RequestMainForm.PrepareToCopy()', call System.IDisposable.Dispose on object 'objDemographyInfo' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SetDataOnPage(System.Boolean)" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="RequestMainForm.aspx.cs" Line="149">In method 'MainSite_RequestMainForm.SetDataOnPage(bool)', call System.IDisposable.Dispose on object 'dsResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="MainSite_RequestsManage" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#SetDataOnGrid()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="RequestsManage.aspx.cs" Line="113">In method 'MainSite_RequestsManage.SetDataOnGrid()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="MainSite_RequirementsConcentratedReminders" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#SetDataOnGrid()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="RequirementsConcentratedReminders.aspx.cs" Line="96">In method 'MainSite_RequirementsConcentratedReminders.SetDataOnGrid()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="MainSite_RequirementsNipukMerukaz" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#SetDataOnGrid()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\MainSite" File="RequirementsNipukMerukaz.aspx.cs" Line="88">In method 'MainSite_RequirementsNipukMerukaz.SetDataOnGrid()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+     </Namespaces>
+    </Module>
+   </Modules>
+  </Target>
+  <Target Name="C:\Documents and Settings\igormo\Local Settings\Temp\tmp901.tmp.cadir\bin\App_Web_q4zy3nlq.dll">
+   <Modules>
+    <Module Name="app_web_q4zy3nlq.dll">
+     <Namespaces>
+      <Namespace Name="">
+       <Types>
+        <Type Name="BugSystem_BugAttachments" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\BugSystem" File="BugAttachments.ascx.cs" Line="48">In method 'BugSystem_BugAttachments.GetData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="BugSystem_Default" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#BuildCombos()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\BugSystem" File="MainForm.aspx.cs" Line="31">In method 'BugSystem_Default.BuildCombos()', call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SetDataOnGrid()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\BugSystem" File="MainForm.aspx.cs" Line="101">In method 'BugSystem_Default.SetDataOnGrid()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+     </Namespaces>
+    </Module>
+   </Modules>
+  </Target>
+  <Target Name="C:\Documents and Settings\igormo\Local Settings\Temp\tmp901.tmp.cadir\bin\App_Web_snd5ij2v.dll">
+   <Modules>
+    <Module Name="app_web_snd5ij2v.dll">
+     <Namespaces>
+      <Namespace Name="">
+       <Types>
+        <Type Name="Controls_PaymentPanel" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetPaymentsForRequirement()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="PaymentPanel.ascx.cs" Line="75">In method 'Controls_PaymentPanel.GetPaymentsForRequirement()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Controls_PrintRequestAddtionalRequests" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="PrintRequestAddtionalRequests.ascx.cs" Line="56">In method 'Controls_PrintRequestAddtionalRequests.GetData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Controls_PrintRequestThreatmentSteps" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="PrintRequestThreatmentSteps.ascx.cs" Line="47">In method 'Controls_PrintRequestThreatmentSteps.GetData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Controls_PrintRequirementsListForPay" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#BuildData()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="PrintRequirementsListForPay.ascx.cs" Line="58">In method 'Controls_PrintRequirementsListForPay.BuildData()', object 'vResult' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'vResult' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Controls_TopMenu" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#BuildMenu()" Kind="Method" Static="False" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2011-10-04 12:04:05Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="TopMenu.ascx.cs" Line="35">In method 'Controls_TopMenu.BuildMenu()', call System.IDisposable.Dispose on object 'vLevel2' before all references to it are out of scope.</Issue>
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="c:\Projects\TiudRafui\TiudRafui\TaharWeb\Controls" File="TopMenu.ascx.cs" Line="36">In method 'Controls_TopMenu.BuildMenu()', call System.IDisposable.Dispose on object 'vLevel3' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+     </Namespaces>
+    </Module>
+   </Modules>
+  </Target>
+ </Targets>
+ <Rules>
+  <Rule TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000">
+   <Name>Dispose objects before losing scope</Name>
+   <Description>If a disposable object is not explicitly disposed before all references to it are out of scope, the object will be disposed at some indeterminate time when the garbage collector runs the finalizer of the object. Because an exceptional event might occur that will prevent the finalizer of the object from running, the object should be explicitly disposed instead.</Description>
+   <Resolution Name="ExceptionEdge">In method {0}, object {1} is not disposed along all exception paths. Call System.IDisposable.Dispose on object {1} before all references to it are out of scope.</Resolution>
+   <Resolution Name="NonExceptionEdge">In method {0}, call System.IDisposable.Dispose on object {1} before all references to it are out of scope.</Resolution>
+   <Owner>RuleOwner</Owner>
+   <Url>http://msdn.microsoft.com/library/ms182289(VS.100).aspx</Url>
+   <Email />
+   <MessageLevel Certainty="75">Warning</MessageLevel>
+   <File Name="dataflowrules.dll" Version="10.0.0.0" />
+  </Rule>
+  <Rule TypeName="ImplementISerializableCorrectly" Category="Microsoft.Usage" CheckId="CA2240">
+   <Name>Implement ISerializable correctly</Name>
+   <Description>If a type is assignable to ISerializable, it should implement GetObjectData. For unsealed types, the GetObjectData method should be callable and overridable by derived types.</Description>
+   <Resolution Name="Default">Add an implementation of GetObjectData to type {0}.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182342(VS.100).aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="60">Error</MessageLevel>
+   <File Name="usagerules.dll" Version="10.0.0.0" />
+  </Rule>
+  <Rule TypeName="RethrowToPreserveStackDetails" Category="Microsoft.Usage" CheckId="CA2200">
+   <Name>Rethrow to preserve stack details</Name>
+   <Description>Use the IL rethrow instruction to preserve original stack details when re-raising a caught exception.</Description>
+   <Resolution Name="Default">{0} rethrows a caught exception and specifies it explicitly as an argument. Use 'throw' without an argument instead, in order to preserve the stack location where the exception was initially raised.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182363(VS.100).aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="95">Error</MessageLevel>
+   <File Name="usagerules.dll" Version="10.0.0.0" />
+  </Rule>
+ </Rules>
+ <Localized>
+  <String Key="Category">Category</String>
+  <String Key="Certainty">Certainty</String>
+  <String Key="CollapseAll">Collapse All</String>
+  <String Key="CheckId">Check Id</String>
+  <String Key="Error">Error</String>
+  <String Key="Errors">error(s)</String>
+  <String Key="ExpandAll">Expand All</String>
+  <String Key="Help">Help</String>
+  <String Key="Line">Line</String>
+  <String Key="Messages">message(s)</String>
+  <String Key="LocationNotStoredInPdb">[Location not stored in Pdb]</String>
+  <String Key="Project">Project</String>
+  <String Key="Resolution">Resolution</String>
+  <String Key="Rule">Rule</String>
+  <String Key="RuleFile">Rule File</String>
+  <String Key="RuleDescription">Rule Description</String>
+  <String Key="Source">Source</String>
+  <String Key="Status">Status</String>
+  <String Key="Target">Target</String>
+  <String Key="Warning">Warning</String>
+  <String Key="Warnings">warning(s)</String>
+  <String Key="ReportTitle">Code Analysis Report</String>
+ </Localized>
+</FxCopReport>

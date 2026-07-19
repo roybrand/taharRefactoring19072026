@@ -1,0 +1,6 @@
+@PdfRequirementAssignment_HostAddress = http://localhost:5228
+
+GET https://localhost:5001/api/requirment
+Accept: application/json
+
+###

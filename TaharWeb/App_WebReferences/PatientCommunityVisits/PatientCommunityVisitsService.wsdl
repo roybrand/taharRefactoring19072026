@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://www.clalit.org.il/PatientCommunityVisits/1.0" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://www.clalit.org.il/PatientCommunityVisits/1.0" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://www.clalit.org.il/PatientCommunityVisits/1.0">
+      <s:element name="PatientCommunityVisitsRequest">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="MessageInfo" type="tns:PatientCommunityVisits.MessageInfo" />
+            <s:element minOccurs="0" maxOccurs="1" name="Parameters" type="tns:PatientCommunityVisits.Parameters" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="PatientCommunityVisits.MessageInfo">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="RequestID" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="RequestDatetime" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="RequestingApplication" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="ServingApplication" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="RequestingSite" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="ServingSite" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="PatientCommunityVisits.Parameters">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Patients" type="tns:ArrayOfPatientCommunityVisitsPatientInput" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfPatientCommunityVisitsPatientInput">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Patient" type="tns:PatientCommunityVisits.PatientInput" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="PatientCommunityVisits.PatientInput">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="PatientID" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="FromDate" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="ToDate" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="ClinicCode" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="PatientCommunityVisitsQueryResult">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="StatusCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="StatusDescription" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="MessageInfo" type="tns:PatientCommunityVisits.MessageInfo" />
+            <s:element minOccurs="0" maxOccurs="1" name="Results" type="tns:PatientCommunityVisits.Results" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="PatientCommunityVisits.Results">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Patients" type="tns:ArrayOfPatientCommunityVisitsPatient" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfPatientCommunityVisitsPatient">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Patient" type="tns:PatientCommunityVisits.Patient" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="PatientCommunityVisits.Patient">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="PatientID" nillable="true" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="ClinicCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="StateCode" nillable="true" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="StateDescription" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Visits" type="tns:ArrayOfPatientCommunityVisitsVisit" />
+          <s:element minOccurs="0" maxOccurs="1" name="NurseVisits" type="tns:ArrayOfPatientCommunityVisitsNurseVisit" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfPatientCommunityVisitsVisit">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Visit" type="tns:PatientCommunityVisits.Visit" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="PatientCommunityVisits.Visit">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="VisitID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VisitDateTime" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="ClinicCode" nillable="true" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="DistrictCode" nillable="true" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="DoctorLicense" nillable="true" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="DoctorFullName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DoctorProfessionCode" nillable="true" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="DoctorProfessionDesc" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ProfessionTypeCode" nillable="true" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="VisitTypeCode" nillable="true" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="VisitEssenceCode" nillable="true" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="VisitEssenceDesc" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PatientAbsent" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfPatientCommunityVisitsNurseVisit">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="NurseVisit" type="tns:PatientCommunityVisits.NurseVisit" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="PatientCommunityVisits.NurseVisit">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="VisitID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VisitDateTime" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="ClinicCode" nillable="true" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="DistrictCode" nillable="true" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="NurseFullName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="VisitTypeCode" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VisitTypeDesc" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="PatientCommunityVisitsQuerySoapIn">
+    <wsdl:part name="PatientCommunityVisitsRequest" element="tns:PatientCommunityVisitsRequest" />
+  </wsdl:message>
+  <wsdl:message name="PatientCommunityVisitsQuerySoapOut">
+    <wsdl:part name="PatientCommunityVisitsQueryResult" element="tns:PatientCommunityVisitsQueryResult" />
+  </wsdl:message>
+  <wsdl:portType name="PatientCommunityVisitsServiceContract">
+    <wsdl:operation name="PatientCommunityVisitsQuery">
+      <wsdl:input message="tns:PatientCommunityVisitsQuerySoapIn" />
+      <wsdl:output message="tns:PatientCommunityVisitsQuerySoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="PatientCommunityVisitsServiceContract" type="tns:PatientCommunityVisitsServiceContract">
+    <wsdl:documentation>
+      <wsi:Claim conformsTo="http://ws-i.org/profiles/basic/1.1" xmlns:wsi="http://ws-i.org/schemas/conformanceClaim/" />
+    </wsdl:documentation>
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="PatientCommunityVisitsQuery">
+      <soap:operation soapAction="http://www.clalit.org.il/PatientCommunityVisits/1.0/PatientCommunityVisitsQuery" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="PatientCommunityVisitsService">
+    <wsdl:port name="PatientCommunityVisitsServiceContract" binding="tns:PatientCommunityVisitsServiceContract">
+      <soap:address location="http://onlinetest.clalit.org.il:8089/Clalit.PatientCommunityVisits/PatientCommunityVisitsService.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>
